@@ -1,9 +1,4 @@
 {
-  "name_label": {
-    "ru": "Имя",
-    "en": "Name",
-    "zh": "姓名"
-  },
   "email_label": {
     "ru": "Email",
     "en": "Email",
@@ -13,26 +8,6 @@
     "ru": "Телефон",
     "en": "Phone",
     "zh": "电话"
-  },
-  "company_label": {
-    "ru": "Компания",
-    "en": "Company",
-    "zh": "公司"
-  },
-  "message_label": {
-    "ru": "Комментарий",
-    "en": "Message",
-    "zh": "留言"
-  },
-  "draft_label": {
-    "ru": "Открыть письмо",
-    "en": "Open email draft",
-    "zh": "打开邮件草稿"
-  },
-  "draft_hint": {
-    "ru": "Заявка откроется в вашей почтовой программе. Отправьте письмо на projectmanager@cyberneva.ru.",
-    "en": "Your email app will open a draft. Send it to projectmanager@cyberneva.ru.",
-    "zh": "系统将打开您的邮件应用。请将邮件发送至 projectmanager@cyberneva.ru。"
   },
   "menu_label": {
     "ru": "Меню",
@@ -63,5 +38,60 @@
     "ru": "Следующие партнёры",
     "en": "Next partners",
     "zh": "下一组合作伙伴"
+  },
+  "contact_title": {
+    "ru": "Контакты",
+    "en": "Contact us",
+    "zh": "联系我们"
+  },
+  "company_name": {
+    "ru": "ООО «КИБЕР НЕВА»",
+    "en": "Cyber Neva LLC",
+    "zh": "赛博涅瓦有限责任公司"
+  },
+  "company_details": {
+    "ru": "Реквизиты компании",
+    "en": "Company details",
+    "zh": "公司登记信息"
+  },
+  "inn_label": {
+    "ru": "ИНН",
+    "en": "Tax ID (INN)",
+    "zh": "纳税人识别号（ИНН）"
+  },
+  "kpp_label": {
+    "ru": "КПП",
+    "en": "Tax registration code (KPP)",
+    "zh": "税务登记代码（КПП）"
+  },
+  "ogrn_label": {
+    "ru": "ОГРН",
+    "en": "State registration number (OGRN)",
+    "zh": "国家注册号（ОГРН）"
+  },
+  "address_label": {
+    "ru": "Юридический адрес",
+    "en": "Registered address",
+    "zh": "注册地址"
+  },
+  "company_address": {
+    "ru": "198096, г. Санкт-Петербург, вн. тер. г. муниципальный округ Автово, ул. Зайцева, д. 4, корп. 2, литера А, офис 517",
+    "en": "Zaytseva Str., 4/2, litera A, office 517, St. Petersburg, 198096, Russia",
+    "zh": "俄罗斯，圣彼得堡市，阿夫托沃市辖区，扎伊采瓦街 4 号 2 栋 A 座，517 室，邮编 198096"
+  },
+  "privacy_label": {
+    "ru": "Политика конфиденциальности",
+    "en": "Privacy policy",
+    "zh": "隐私政策"
+  },
+  "legal_name_label": {
+    "ru": "Полное наименование",
+    "en": "Registered name",
+    "zh": "注册名称"
+  },
+  "legal_name": {
+    "ru": "Общество с ограниченной ответственностью «КИБЕР НЕВА»",
+    "en": "CYBER NEVA LIMITED LIABILITY COMPANY",
+    "zh": "Общество с ограниченной ответственностью «КИБЕР НЕВА»"
   }
 }

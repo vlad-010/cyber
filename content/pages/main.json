@@ -316,53 +316,6 @@
         "zh": "企业动态",
         "ru": "Новости компании"
       }
-    },
-    "contact": {
-      "title": {
-        "en": "<strong>Contacts</strong>",
-        "zh": "联系我们",
-        "ru": "Наши контакты"
-      },
-      "descr": {
-        "en": "<br><br>Phone:<strong> +7 (996) 795-36-09</strong><br>Email:<strong> </strong><strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>",
-        "zh": "<br><br>电话：<strong> +7 (996) 795-36-09</strong><br>邮箱：<strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>",
-        "ru": "<br><br>Телефон:<strong> +7 (996) 795-36-09</strong><br>Email:<strong> </strong><strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>"
-      },
-      "text": {
-        "ru": "Отправляя письмо, я соглашаюсь на обработку персональных данных согласно <a href=\"/privacy\">политике конфиденциальности</a>.",
-        "en": "By sending the email, I consent to the processing of my personal data as described in the <a href=\"/privacy\">privacy policy</a>.",
-        "zh": "发送邮件即表示本人同意依照<a href=\"/privacy\">隐私政策</a>处理个人数据。"
-      },
-      "button1": {
-        "en": "Send request",
-        "zh": "发送请求",
-        "ru": "Отправить"
-      },
-      "placeholder_name": {
-        "en": "Name",
-        "zh": "姓名",
-        "ru": "Имя"
-      },
-      "placeholder_email": {
-        "en": "Email",
-        "zh": "邮箱",
-        "ru": "Email"
-      },
-      "placeholder_phone": {
-        "en": "+1(000)000-0000",
-        "zh": "+1(000)000-0000",
-        "ru": "+1(000)000-0000"
-      },
-      "placeholder_input": {
-        "en": "Company",
-        "zh": "公司名称",
-        "ru": "Компания"
-      },
-      "placeholder_textarea": {
-        "en": " Comment",
-        "zh": " 备注",
-        "ru": "Комментарий "
-      }
     }
   }
 }

@@ -1,0 +1,32 @@
+{
+  "date": "2026-05-06",
+  "translations": {
+    "ru": {
+      "title": "«КИБЕР НЕВА» готовит MG460 и MG900 к сертификации вместе с китайским производителем",
+      "summary": "После встреч на верфях Шанхая партнёры перешли к проверке двух устройств для судовых сетей.",
+      "body": "<p>Китайский производитель и «КИБЕР НЕВА» начали готовить к сертификации управляемый коммутатор MG460 Switch и судовой компьютер MG900. Рабочие встречи продолжили переговоры на верфях Jiangnan и Hudong-Zhonghua в Шанхае.</p><p>Специалисты сопоставили функции защиты устройств с правилами Российского морского регистра судоходства и требованиями Китайского классификационного общества (CCS). Для производителя составили план заводских приёмочных испытаний и подготовки протоколов.</p><figure><img src=\"/news/china-marine-equipment.jpg\" width=\"480\" alt=\"Выставочный стенд с образцами судового сетевого оборудования\"><figcaption>Фото предоставлено ООО «КИБЕР НЕВА».</figcaption></figure>",
+      "image": "/news/china-marine-equipment.jpg",
+      "imageAlt": "Выставочный стенд с образцами судового сетевого оборудования",
+      "route": "/tpost/china-equipment-certification-ru",
+      "source": "https://www.korabel.ru/news/comments/ooo_kiber_neva_tehnologicheskoe_partnerstvo_s_kitayskim_proizvoditelem_oborudovaniya_vyhodit_na_etap_sertifikacii.html"
+    },
+    "en": {
+      "title": "Cyber Neva and Chinese manufacturer prepare MG460 and MG900 for certification",
+      "summary": "Following meetings at Shanghai shipyards, the partners began reviewing two devices for shipboard networks.",
+      "body": "<p>Cyber Neva and its Chinese manufacturing partner began preparing the MG460 managed switch and the MG900 marine computer for certification. The work followed talks at Shanghai’s Jiangnan and Hudong-Zhonghua shipyards.</p><p>The team reviewed the devices’ security features against the requirements of the Russian Maritime Register of Shipping and the China Classification Society (CCS). It also drew up a plan for factory acceptance tests and the accompanying test reports.</p><figure><img src=\"/news/china-marine-equipment.jpg\" width=\"480\" alt=\"Marine networking equipment on a display stand\"><figcaption>Photo courtesy of Cyber Neva.</figcaption></figure>",
+      "image": "/news/china-marine-equipment.jpg",
+      "imageAlt": "Marine networking equipment on a display stand",
+      "route": "/tpost/china-equipment-certification-en",
+      "source": "https://www.korabel.ru/news/comments/ooo_kiber_neva_tehnologicheskoe_partnerstvo_s_kitayskim_proizvoditelem_oborudovaniya_vyhodit_na_etap_sertifikacii.html"
+    },
+    "zh": {
+      "title": "赛博涅瓦与中国制造商启动 MG460 和 MG900 认证准备工作",
+      "summary": "继上海船厂会谈后，双方开始审查两款用于船载网络的设备。",
+      "body": "<p>赛博涅瓦与中国制造商开始为 MG460 Switch 网管型交换机和 MG900 船用计算机准备认证。这项合作延续了双方在上海江南造船和沪东中华造船会谈的成果。</p><p>技术团队依据俄罗斯海事船级社和中国船级社（CCS）的要求审查了设备的网络安全功能，并为制造商制定了工厂验收试验及试验报告编制计划。</p><figure><img src=\"/news/china-marine-equipment.jpg\" width=\"480\" alt=\"展台上的船用网络设备\"><figcaption>图片由赛博涅瓦提供。</figcaption></figure>",
+      "image": "/news/china-marine-equipment.jpg",
+      "imageAlt": "展台上的船用网络设备",
+      "route": "/tpost/china-equipment-certification-zh",
+      "source": "https://www.korabel.ru/news/comments/ooo_kiber_neva_tehnologicheskoe_partnerstvo_s_kitayskim_proizvoditelem_oborudovaniya_vyhodit_na_etap_sertifikacii.html"
+    }
+  }
+}

@@ -7,6 +7,7 @@
 .company-news button:disabled { opacity: .38; cursor: default; }
 #news-list { margin: 0; padding: 2px 1px 15px; list-style: none; display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 80px) / 3); gap: 40px; overflow-x: auto; overscroll-behavior-inline: contain; scroll-snap-type: x mandatory; scrollbar-width: thin; scrollbar-color: #8ca7b8 #002038; }
 #news-list li { min-width:0; scroll-snap-align:start; background:#001525; border-radius:10px }
+#allrecords #news-list { padding-inline:1px; scroll-padding-inline:1px }
 #news-list a { display:flex; flex-direction:column; height:100%; color:inherit; text-decoration:none }
 #news-list a:focus-visible { outline:2px solid #ff8585; outline-offset:-2px }
 #news-list img { display:block; width:100%; aspect-ratio:1.8; object-fit:cover; border-radius:10px 10px 0 0 }

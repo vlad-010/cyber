@@ -1,0 +1,33 @@
+<div class="power-catalog">
+  <section class="catalog-hero">
+    <div class="catalog-intro">
+      <h1><span>{{catalog.heading}}</span> <strong>{{catalog.series}}</strong></h1>
+      <p>{{catalog.intro}}</p>
+      <a class="catalog-action" href="#models">{{catalog.compare}} <span aria-hidden="true">↓</span></a>
+    </div>
+    <div class="catalog-viewer">
+      <div class="catalog-figures" aria-live="polite">{{model_figures}}</div>
+      <div class="catalog-picker" role="group" aria-label="{{catalog.current}}" hidden>{{model_choices}}</div>
+    </div>
+  </section>
+  <section id="models" class="catalog-models">{{model_table}}</section>
+  <div class="catalog-details">
+    <section>
+      <h2>{{catalog.specs}}</h2>
+      <dl>
+        <div><dt>{{catalog.input}}</dt><dd>{{catalog.input_value}}</dd></div>
+        <div><dt>{{catalog.output}}</dt><dd>{{catalog.output_value}}</dd></div>
+        <div><dt>{{catalog.temperature}}</dt><dd>{{catalog.temp_value}}</dd></div>
+        <div><dt>{{catalog.housing}}</dt><dd>IP20</dd></div>
+      </dl>
+    </section>
+    <section class="catalog-docs">
+      <h2>{{catalog.docs}}</h2>
+      <a class="catalog-action" href="{{catalog_pdf}}" download hreflang="ru">{{catalog.pdf}} <span aria-hidden="true">↓</span></a>
+      <p>{{catalog.pdf_note}}</p>
+      <a href="/tpost/ipiv-mr-power-supplies-{{lang}}/">{{catalog.certificate}}</a>
+    </section>
+  </div>
+</div>
+{{contact_block}}
+<script src="/js/power-catalog.js" defer></script>

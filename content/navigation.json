@@ -79,6 +79,11 @@
     "zh": "客户门户",
     "ru": "Личный кабинет"
   },
+  "menu_17": {
+    "ru": "Судовые источники питания ИПИВ-МР",
+    "en": "IPIV-MR marine power supplies",
+    "zh": "ИПИВ-МР 船用电源"
+  },
   "copyright": {
     "ru": "© 2025 CyberNeva",
     "en": "© 2025 CyberNeva",

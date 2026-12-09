@@ -1,13 +1,12 @@
 // The original desktop layout animates headings, calls to action and rows of cards.
 const motionRules = [
-  { selector: '.t997__title, .t489__title, .t842 .t-section__title, #news-title, .t712__title', x: -100, duration: 1200 },
+  { selector: '.t997__title, .t489__title, .t842 .t-section__title, #news-title', x: -100, duration: 1200 },
   { selector: '.t997__descr', x: -100, duration: 700 },
   { selector: '.t997__buttons .t-btnflex_type_button', x: -100, duration: 1000 },
   { selector: '.t997__buttons .t-btnflex_type_button2', x: -100, duration: 1000, delay: 300 },
   { selector: '.t489__descr', x: 100, duration: 700, delay: 500 },
   { selector: '.t851__col, .t842__col', y: 100, duration: 500, stagger: 160 },
-  { selector: '.t712__descr', x: -100, duration: 700, delay: 300 },
-  { selector: '.t712__formwrapper', x: 100, duration: 1000, delay: 700 },
+  { selector: '.contact-top, .catalog-intro', y: 14, duration: 450 },
 ];
 
 if ('IntersectionObserver' in window && 'animate' in Element.prototype) {

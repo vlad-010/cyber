@@ -258,48 +258,6 @@
         "ru": "Помощь в подборе и обслуживании",
         "zh": "选型与维护支持"
       }
-    },
-    "contact": {
-      "title": {
-        "en": "Contact us",
-        "ru": "Свяжитесь с нами",
-        "zh": "联系我们"
-      },
-      "descr": {
-        "en": "\"CYBER NEVA LLC\" – comprehensive cyber resilience solutions for shipboard IT and OT systems.<br><br>Phone:<strong> +7 (996) 795-36-09</strong><br>Email:<strong> </strong><strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>",
-        "ru": "«КИБЕР НЕВА» – комплексные решения по киберустойчивости судовых ИТ- и ОТ-систем.<br><br><br>Телефон:<strong> +7 (996) 795-36-09</strong><br>Email:<strong> </strong><strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>",
-        "zh": "赛博 涅瓦 - <strong>船用与港口不间断电源系统</strong><br><br>电话：<strong> +7 (996) 795-36-09</strong><br>邮箱：<strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>"
-      },
-      "text": {
-        "ru": "Отправляя письмо, я соглашаюсь на обработку персональных данных согласно <a href=\"/privacy\">политике конфиденциальности</a>.",
-        "en": "By sending the email, I consent to the processing of my personal data as described in the <a href=\"/privacy\">privacy policy</a>.",
-        "zh": "发送邮件即表示本人同意依照<a href=\"/privacy\">隐私政策</a>处理个人数据。"
-      },
-      "button1": {
-        "en": "Send request",
-        "ru": "Отправить",
-        "zh": "发送请求"
-      },
-      "placeholder_name": {
-        "en": "Name",
-        "ru": "Имя",
-        "zh": "姓名"
-      },
-      "placeholder_email": {
-        "en": "Email",
-        "ru": "Email",
-        "zh": "邮箱"
-      },
-      "placeholder_phone": {
-        "en": "Phone",
-        "ru": "Phone",
-        "zh": "+1(000)000-0000"
-      },
-      "placeholder_input": {
-        "en": "Company",
-        "ru": "Компания",
-        "zh": "公司名称"
-      }
     }
   }
 }

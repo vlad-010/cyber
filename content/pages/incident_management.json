@@ -208,48 +208,6 @@
         "en": "Assistance with selection and maintenance",
         "ru": "Помощь в подборе и обслуживании"
       }
-    },
-    "contact": {
-      "title": {
-        "zh": "联系我们",
-        "en": "Contact us",
-        "ru": "Свяжитесь с нами"
-      },
-      "descr": {
-        "zh": "赛博 涅瓦 - <strong>船用与港口不间断电源系统</strong><br><br>电话：<strong> +7 (996) 795-36-09</strong><br>邮箱：<strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>",
-        "en": "\"CYBER NEVA LLC\" – comprehensive cyber resilience solutions for shipboard IT and OT systems.<br><br>Phone:<strong> +7 (996) 795-36-09</strong><br>Email:<strong> </strong><strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>",
-        "ru": "«КИБЕР НЕВА» – комплексные решения по киберустойчивости судовых ИТ- и ОТ-систем.<br><br><br>Телефон:<strong> +7 (996) 795-36-09</strong><br>Email:<strong> </strong><strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>"
-      },
-      "text": {
-        "ru": "Отправляя письмо, я соглашаюсь на обработку персональных данных согласно <a href=\"/privacy\">политике конфиденциальности</a>.",
-        "en": "By sending the email, I consent to the processing of my personal data as described in the <a href=\"/privacy\">privacy policy</a>.",
-        "zh": "发送邮件即表示本人同意依照<a href=\"/privacy\">隐私政策</a>处理个人数据。"
-      },
-      "button1": {
-        "zh": "发送请求",
-        "en": "Send request",
-        "ru": "Отправить"
-      },
-      "placeholder_name": {
-        "zh": "姓名",
-        "en": "Name",
-        "ru": "Имя"
-      },
-      "placeholder_email": {
-        "zh": "邮箱",
-        "en": "Email",
-        "ru": "Email"
-      },
-      "placeholder_phone": {
-        "zh": "+1(000)000-0000",
-        "en": "Phone",
-        "ru": "Phone"
-      },
-      "placeholder_input": {
-        "zh": "公司名称",
-        "en": "Company",
-        "ru": "Компания"
-      }
     }
   }
 }

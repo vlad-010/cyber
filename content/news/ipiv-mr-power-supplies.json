@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-10",
+  "translations": {
+    "ru": {
+      "title": "«КИБЕР НЕВА» и «ПК ОПТИ» сертифицировали судовые источники питания ИПИВ-МР",
+      "summary": "Типовое одобрение РМРС получили четыре модели на 24 В с выходным током от 5 до 40 А.",
+      "body": "<p>«КИБЕР НЕВА» совместно с производственной компанией «ПК ОПТИ» завершила сертификацию серии ИПИВ-МР в Российском морском регистре судоходства. Источники питания предназначены для судовых систем и оборудования.</p><p>В серию входят четыре однофазные модели с выходным напряжением 24 В. Версия на 5 А рассчитана на 120 Вт, на 10 А — на 240 Вт, на 20 А — на 480 Вт, на 40 А — на 960 Вт.</p>{{model_table}}<p><a href=\"{{catalog_pdf}}\" type=\"application/pdf\" hreflang=\"ru\">Презентация «Источники питания ОПТИ-МР» (PDF, на русском)</a></p><p><a href=\"{{catalog_url}}\">Открыть каталог ИПИВ-МР</a></p>",
+      "image": "/news/ipiv-mr-range.png",
+      "imageAlt": "Источники питания ИПИВ-МР и модули судовой системы электропитания",
+      "route": "/tpost/ipiv-mr-power-supplies-ru",
+      "source": "https://www.korabel.ru/news/comments/kiber_neva_i_pk_opti_sertificirovali_lineyku_sudovyh_istochnikov_pitaniya_ipiv.html"
+    },
+    "en": {
+      "title": "Cyber Neva and PK OPTI certify IPIV-MR marine power supplies",
+      "summary": "Four 24 V models with output currents from 5 to 40 A received RS type approval.",
+      "body": "<p>Cyber Neva and manufacturer PK OPTI completed certification of the IPIV-MR series with the Russian Maritime Register of Shipping. The power supplies are designed for shipboard systems and equipment.</p><p>All four single-phase models supply 24 V DC. The 5, 10, 20 and 40 A versions deliver 120, 240, 480 and 960 W respectively.</p>{{model_table}}<p><a href=\"{{catalog_pdf}}\" type=\"application/pdf\" hreflang=\"ru\">OPTI-MR power supplies presentation (PDF, in Russian)</a></p><p><a href=\"{{catalog_url}}\">Explore the IPIV-MR range</a></p>",
+      "image": "/news/ipiv-mr-range.png",
+      "imageAlt": "IPIV-MR power supplies and modules for a shipboard power system",
+      "route": "/tpost/ipiv-mr-power-supplies-en",
+      "source": "https://www.korabel.ru/news/comments/kiber_neva_i_pk_opti_sertificirovali_lineyku_sudovyh_istochnikov_pitaniya_ipiv.html"
+    },
+    "zh": {
+      "title": "赛博涅瓦与 ПК ОПТИ 完成 ИПИВ-МР 系列船用电源认证",
+      "summary": "四款 24 V 电源获俄罗斯海事船级社型式认可，额定输出电流为 5 至 40 A。",
+      "body": "<p>赛博涅瓦与制造商 ПК ОПТИ 共同完成了 ИПИВ-МР 系列船用电源的俄罗斯海事船级社型式认可。这些电源用于船载系统和设备。</p><p>四款产品均采用单相输入，输出为 24 V 直流电。5、10、20 和 40 A 型号的额定功率分别为 120、240、480 和 960 W。</p>{{model_table}}<p><a href=\"{{catalog_pdf}}\" type=\"application/pdf\" hreflang=\"ru\">ОПТИ-МР 船用电源产品介绍（PDF，俄文）</a></p><p><a href=\"{{catalog_url}}\">查看 ИПИВ-МР 产品系列</a></p>",
+      "image": "/news/ipiv-mr-range.png",
+      "imageAlt": "ИПИВ-МР 系列船用电源及配套供电模块",
+      "route": "/tpost/ipiv-mr-power-supplies-zh",
+      "source": "https://www.korabel.ru/news/comments/kiber_neva_i_pk_opti_sertificirovali_lineyku_sudovyh_istochnikov_pitaniya_ipiv.html"
+    }
+  }
+}

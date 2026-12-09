@@ -1,0 +1,32 @@
+{
+  "date": "2026-10-13",
+  "translations": {
+    "ru": {
+      "title": "Судовой коммутатор MG460 Switch получил типовое одобрение РМРС",
+      "summary": "«КИБЕР НЕВА» сопровождала испытания и оформление свидетельства на десятипортовый коммутатор.",
+      "body": "<p>11 августа 2026 года в Гуанчжоу Российский морской регистр судоходства выдал на MG460 Switch свидетельство о типовом одобрении № 26.44.01.03877.269. Команда «КИБЕР НЕВА» подготовила документацию и координировала испытания с производителем и Регистром.</p><p>MG460 — управляемый гигабитный Ethernet-коммутатор с восемью портами RJ45 с поддержкой PoE и двумя слотами SFP. Для питания требуется 24 В постоянного тока.</p><figure><img src=\"/news/mg460-switch.jpg\" width=\"210\" alt=\"Коммутатор MG460 Switch\"></figure><figure><img src=\"/news/mg460-network.jpg\" alt=\"Схема судовой сети с коммутатором MG460\"><figcaption>Фото предоставлено ООО «КИБЕР НЕВА».</figcaption></figure>",
+      "image": "/news/mg460-network.jpg",
+      "imageAlt": "Схема судовой сети с коммутатором MG460",
+      "route": "/tpost/mg460-type-approval-ru",
+      "source": "https://www.korabel.ru/news/comments/ooo_kiber_neva_obespechilo_poluchenie_sto_rmrs_na_kommutator_mg460_switch_dlya_morskoy_kiberbezopasnosti.html"
+    },
+    "en": {
+      "title": "MG460 marine Ethernet switch receives RS type approval",
+      "summary": "Cyber Neva coordinated testing and documentation for the ten-port shipboard switch.",
+      "body": "<p>The Russian Maritime Register of Shipping issued Type Approval Certificate No. 26.44.01.03877.269 for the MG460 Switch in Guangzhou on 11 August 2026. Cyber Neva prepared the documentation and coordinated testing with the manufacturer and RS.</p><p>The managed Gigabit Ethernet switch has eight RJ45 ports supporting Power over Ethernet and two SFP slots. It runs on a 24 V DC supply.</p><figure><img src=\"/news/mg460-switch.jpg\" width=\"210\" alt=\"MG460 Switch\"></figure><figure><img src=\"/news/mg460-network.jpg\" alt=\"Shipboard network diagram showing the MG460 switch\"><figcaption>Photo courtesy of Cyber Neva.</figcaption></figure>",
+      "image": "/news/mg460-network.jpg",
+      "imageAlt": "Shipboard network diagram showing the MG460 switch",
+      "route": "/tpost/mg460-type-approval-en",
+      "source": "https://www.korabel.ru/news/comments/ooo_kiber_neva_obespechilo_poluchenie_sto_rmrs_na_kommutator_mg460_switch_dlya_morskoy_kiberbezopasnosti.html"
+    },
+    "zh": {
+      "title": "MG460 船用交换机获俄罗斯海事船级社型式认可",
+      "summary": "赛博涅瓦为这款十端口船用交换机协调了试验和证书文件准备工作。",
+      "body": "<p>2026年8月11日，俄罗斯海事船级社在广州为 MG460 Switch 签发了编号为 26.44.01.03877.269 的型式认可证书。赛博涅瓦准备了技术文件，并与制造商和船级社协调试验。</p><p>这款网管型千兆以太网交换机配有八个支持以太网供电（PoE）的 RJ45 端口和两个 SFP 插槽，采用 24 V 直流电源。</p><figure><img src=\"/news/mg460-switch.jpg\" width=\"210\" alt=\"MG460 船用交换机\"></figure><figure><img src=\"/news/mg460-network.jpg\" alt=\"标示 MG460 交换机的船载网络示意图\"><figcaption>图片由赛博涅瓦提供。</figcaption></figure>",
+      "image": "/news/mg460-network.jpg",
+      "imageAlt": "标示 MG460 交换机的船载网络示意图",
+      "route": "/tpost/mg460-type-approval-zh",
+      "source": "https://www.korabel.ru/news/comments/ooo_kiber_neva_obespechilo_poluchenie_sto_rmrs_na_kommutator_mg460_switch_dlya_morskoy_kiberbezopasnosti.html"
+    }
+  }
+}

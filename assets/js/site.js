@@ -14,18 +14,6 @@ if (menu && toggle) {
     if (event.key === 'Escape') { for (const group of menu.querySelectorAll('details')) group.open = false; close(); toggle.focus(); }
   });
 }
-for (const form of document.querySelectorAll('form.enquiry')) {
-  form.addEventListener('submit', event => {
-    event.preventDefault();
-    const data = new FormData(form);
-    const lines = Array.from(form.querySelectorAll('label'), label => {
-      const field = label.querySelector('input, textarea');
-      return label.firstChild.textContent.trim() + ': ' + data.get(field.name);
-    });
-    const subject = document.title + ' — ' + data.get('name');
-    window.location.href = 'mailto:projectmanager@cyberneva.ru?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\r\n'));
-  });
-}
 const portalButton = document.querySelector('.portal-screen button');
 if (portalButton) portalButton.addEventListener('click', () => {
   const note = document.getElementById('access-note');

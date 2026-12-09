@@ -1,0 +1,32 @@
+{
+  "date": "2026-07-07",
+  "translations": {
+    "ru": {
+      "title": "«КИБЕР НЕВА» прошла ежегодное освидетельствование РС по судовой кибербезопасности",
+      "summary": "Российский морской регистр судоходства подтвердил статус компании в реестре одобренных организаций.",
+      "body": "<p>По итогам ежегодного освидетельствования «КИБЕР НЕВА» сохранила одобрение Российского морского регистра судоходства на работы по кибербезопасности судовых компьютеризированных систем и сетей.</p><p>В ходе проверки специалисты Регистра оценили технические средства компании, порядок управления рисками и квалификацию сотрудников.</p><p><a href=\"https://lk.rs-class.org/regbook/industryDetails?d=6AB08DE2-62C1-E79F-DA4F-9FD5E797EEDA\">Запись о компании в реестре РС</a></p><img src=\"/news/korabel-logo.jpg\" width=\"120\" alt=\"Логотип издания «Корабел.ру»\">",
+      "image": "/news/korabel-logo.jpg",
+      "imageAlt": "Логотип издания «Корабел.ру»",
+      "route": "/tpost/rs-annual-survey-ru",
+      "source": "https://www.korabel.ru/news/comments/ooo_kiber_neva_podtverdilo_kompetencii_v_oblasti_sudovoy_kiberbezopasnosti_po_standartam_rs.html"
+    },
+    "en": {
+      "title": "Cyber Neva passes annual RS survey for shipboard cybersecurity",
+      "summary": "The Russian Maritime Register of Shipping confirmed the company’s status as an approved organisation.",
+      "body": "<p>Cyber Neva retained its approval for cybersecurity work on shipboard computer systems and networks after its annual survey by the Russian Maritime Register of Shipping (RS).</p><p>RS surveyors reviewed the technical tools used by the company, its risk management procedures and the qualifications of its staff.</p><p><a href=\"https://lk.rs-class.org/regbook/industryDetails?d=6AB08DE2-62C1-E79F-DA4F-9FD5E797EEDA\">Company entry in the RS register</a></p><img src=\"/news/korabel-logo.jpg\" width=\"120\" alt=\"Korabel.ru publication logo\">",
+      "image": "/news/korabel-logo.jpg",
+      "imageAlt": "Korabel.ru publication logo",
+      "route": "/tpost/rs-annual-survey-en",
+      "source": "https://www.korabel.ru/news/comments/ooo_kiber_neva_podtverdilo_kompetencii_v_oblasti_sudovoy_kiberbezopasnosti_po_standartam_rs.html"
+    },
+    "zh": {
+      "title": "赛博涅瓦通过俄罗斯海事船级社船舶网络安全年度检验",
+      "summary": "俄罗斯海事船级社确认，公司继续列入其认可机构名录。",
+      "body": "<p>赛博涅瓦通过了俄罗斯海事船级社（RS）的年度检验，继续具备为船载计算机系统和网络开展网络安全检查的认可资质。</p><p>验船师审查了公司使用的技术设备、风险管理程序和人员资质。</p><p><a href=\"https://lk.rs-class.org/regbook/industryDetails?d=6AB08DE2-62C1-E79F-DA4F-9FD5E797EEDA\">查看俄罗斯海事船级社名录中的公司记录</a></p><img src=\"/news/korabel-logo.jpg\" width=\"120\" alt=\"Korabel.ru 媒体标志\">",
+      "image": "/news/korabel-logo.jpg",
+      "imageAlt": "Korabel.ru 媒体标志",
+      "route": "/tpost/rs-annual-survey-zh",
+      "source": "https://www.korabel.ru/news/comments/ooo_kiber_neva_podtverdilo_kompetencii_v_oblasti_sudovoy_kiberbezopasnosti_po_standartam_rs.html"
+    }
+  }
+}

@@ -1,3 +1,4 @@
+@import url("/css/product-models.css");
 * { box-sizing:border-box }
 body { margin:0; background:#002038; color:#fff; font:300 18px/1.55 var(--site-font) }
 .reading-bar { position:sticky; top:0; z-index:2; height:55px; background:#002038; border-bottom:1px solid rgba(255,255,255,.1) }

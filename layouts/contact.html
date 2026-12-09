@@ -1,9 +1,26 @@
-<form class="enquiry" action="mailto:projectmanager@cyberneva.ru" method="post" enctype="text/plain">
-  <label><span class="field-name">{{name_label}}</span><input placeholder="{{name_label}}" name="name" autocomplete="name" maxlength="120" required></label>
-  <label><span class="field-name">{{email_label}}</span><input placeholder="{{email_label}}" name="email" type="email" autocomplete="email" maxlength="254" required></label>
-  <label><span class="field-name">{{phone_label}}</span><input placeholder="{{phone_label}}" name="phone" type="tel" autocomplete="tel" maxlength="40"></label>
-  <label><span class="field-name">{{company_label}}</span><input placeholder="{{company_label}}" name="company" autocomplete="organization" maxlength="180"></label>
-  <label class="full"><span class="field-name">{{message_label}}</span><textarea placeholder="{{message_label}}" name="message" rows="3" maxlength="4000"></textarea></label>
-  <button type="submit">{{draft_label}}</button>
-  <p class="mail-hint">{{draft_hint}}</p>
-</form>
+<section class="contact-strip" id="contacts" aria-labelledby="contact-heading">
+  <div class="contact-inner">
+    <div class="contact-top">
+      <div>
+        <h2 id="contact-heading">{{contact_title}}</h2>
+        <p>{{company_name}}</p>
+      </div>
+      <a class="contact-link" href="tel:+79967953609">
+        <small>{{phone_label}}</small><strong>+7 (996) 795-36-09</strong>
+      </a>
+      <a class="contact-link" href="mailto:projectmanager@cyberneva.ru">
+        <small>{{email_label}}</small><strong>projectmanager@cyberneva.ru</strong>
+      </a>
+    </div>
+    <details class="contact-register">
+      <summary>{{company_details}}</summary>
+      <dl>
+        <div class="registered-name"><dt>{{legal_name_label}}</dt><dd>{{legal_name}}</dd></div>
+        <div><dt>{{inn_label}}</dt><dd>7810971885</dd></div>
+        <div><dt>{{kpp_label}}</dt><dd>780501001</dd></div>
+        <div><dt>{{ogrn_label}}</dt><dd>1237800021260</dd></div>
+        <div class="address"><dt>{{address_label}}</dt><dd>{{company_address}}</dd></div>
+      </dl>
+    </details>
+  </div>
+</section>

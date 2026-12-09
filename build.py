@@ -54,7 +54,9 @@ def plain(markup):
 def page_meta(routes, lang, title, description):
     links = ''.join(f'<link rel="alternate" hreflang="{key}" href="{BASE}{quote(path_url(routes[key]))}">' for key in LANGS)
     links += f'<link rel="alternate" hreflang="x-default" href="{BASE}{quote(path_url(routes["ru"]))}">'
-    return dict(lang=lang, page_title=escape(title), meta_description=escape(plain(description)),
+    brand = {'ru': 'Логотип КИБЕР НЕВА', 'en': 'Cyber Neva logo', 'zh': '赛博涅瓦标志'}
+    share = render(layout('share'), {'share_url': BASE + '/images/cyber-neva-share.jpg', 'share_alt': brand[lang]})
+    return dict(lang=lang, page_title=escape(title), meta_description=escape(plain(description)), social_image=share,
                 canonical=BASE + quote(path_url(routes[lang])), alternates=links)
 
 
@@ -82,7 +84,6 @@ def article_html(routes, lang, item, home, day=None):
     data.update(home=home, back_url=home + ('#news' if day else ''), back_label=NEWS[lang] if day else HOME[lang],
                 language_label=LANG_LABEL[lang], language_links=''.join(nav),
                 date_line=f'<time datetime="{day}">{date.fromisoformat(day):%d.%m.%Y}</time>' if day else '',
-                social_image=f'<meta property="og:image" content="{BASE}{escape(image)}">' if image else '',
                 cover=cover, summary='<div class="summary">'+item['summary']+'</div>' if item['summary'] and (not body or not day) else '',
                 body=body, byline=f'<p class="byline">{author}</p>' if author else '',
                 source=f'<p><a href="{escape(source)}">{SOURCE[lang]} · {escape(urlsplit(source).netloc)}</a></p>' if source else '')
@@ -147,9 +148,36 @@ def navbar(pages, lang, nav):
     def links(labels):
         return ''.join(f'<a href="{path_url(pages[key]["routes"][lang])}">{nav["menu_"+str(number)][lang]}</a>' for key,number in labels)
     return {
+        'privacy_url':path_url(pages['privacy']['routes'][lang]),
         'service_links':links([('audit',3),('cyber_defense',4),('incident_management',5),('crew_and_it_team_training',6)]),
-        'product_links':links([('ups',8),('segmentators_gateways',9),('cyber_firewalls',10),('vpn',11),('siem_soc',12),('uba',13)])
+        'product_links':links([('ups',8),('ipiv-mr',17),('segmentators_gateways',9),('cyber_firewalls',10),('vpn',11),('siem_soc',12),('uba',13)])
     }
+
+
+def power_catalog(page, lang):
+    labels = {key: value[lang] for key, value in page['sections']['catalog'].items()}
+    rows, choices, figures = [], [], []
+    for model in page['models']:
+        amps, sku = model['amps'], escape(model['sku'])
+        name = escape(model['model'])
+        group = escape(labels['group_pattern'].format(amps=amps))
+        power = f'{model["watts"]} {labels["watt"]}'
+        rows.append(f'<tr><th scope="row" data-label="{escape(labels["sku"])}">{sku}</th>'
+                    f'<td lang="ru">{name.replace("/", "/<wbr>")}</td><td>{group}</td>'
+                    f'<td data-label="{escape(labels["power"])}">{power}</td></tr>')
+        selected = amps == 20
+        choices.append(f'<button type="button" data-model="{amps}" aria-pressed="{str(selected).lower()}">'
+                       f'{amps} {labels["amp"]}</button>')
+        hidden = '' if selected else ' hidden'
+        figures.append(f'<figure data-amps="{amps}"{hidden}><img src="{escape(model["image"])}" alt="{name}">'
+                       f'<figcaption><strong>{amps} {labels["amp"]} · {power}</strong>'
+                       f'<span>{labels["sku"]} {sku}</span></figcaption></figure>')
+    table = (f'<table class="product-models"><caption>{labels["table"]}</caption><thead><tr>' +
+             ''.join(f'<th scope="col">{labels[k]}</th>' for k in ('sku', 'name', 'group', 'power')) +
+             '</tr></thead><tbody>' + ''.join(rows) + '</tbody></table>')
+    return dict(model_table=table, model_choices=''.join(choices), model_figures=''.join(figures),
+                catalog_url=path_url(page['routes'][lang]), catalog_label=labels['catalog_link'],
+                catalog_pdf=page['document'])
 
 
 def build(out):
@@ -157,6 +185,7 @@ def build(out):
     pages = {p.stem: read_json(p) for p in sorted((ROOT/'content/pages').glob('*.json'))}
     nav = read_json(ROOT/'content/navigation.json')
     ui = read_json(ROOT/'content/interface.json')
+    catalogs = {lang: power_catalog(pages['ipiv-mr'], lang) for lang in LANGS}
     portal_routes = {'ru':'/members/login','en':'/en/members/login','zh':'/zh/members/login'}
     localized = {r: page['routes'] for page in pages.values() for r in page['routes'].values()}
     written = set()
@@ -188,6 +217,8 @@ def build(out):
             translated({lang:item.get(field,'') for lang,item in items.items()},key+'.'+field)
         # A link-only publication needs a destination. A new article needs content in each language.
         for lang,item in items.items():
+            if '{{model_table}}' in item.get('body', ''):
+                item = {**item, 'body': render(item['body'], catalogs[lang])}
             if not item.get('body') and not item.get('source') and not article.get('summaryOnly',False):
                 raise ValueError(f'{key}/{lang}: body or source is required')
             for image in [item.get('image',''), *re.findall(r'<img\b[^>]*\bsrc="([^"]+)"',item.get('body',''))]:
@@ -229,9 +260,10 @@ def build(out):
             values.update(page_meta(routes,lang,page['title'][lang],page['description'][lang]))
             values.update({k:translated(v,k)[lang] for k,v in ui.items()})
             values.update(navbar(pages,lang,nav))
+            values.update(catalogs[lang])
             values.update(home=path_url(pages['main']['routes'][lang]), portal=path_url(portal_routes[lang]),
                           language_links=language_links(routes,lang), stylesheet=key)
-            values['contact_form'] = render(layout('contact'),values)
+            values['contact_block'] = render(layout('contact'),values)
             for i,l in enumerate(k for k in LANGS if k!=lang):
                 values['switch_url_'+str(i)]=path_url(routes[l])
                 values['switch_label_'+str(i)]=NAMES[l]

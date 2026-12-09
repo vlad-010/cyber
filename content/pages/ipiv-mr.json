@@ -1,0 +1,182 @@
+{
+  "routes": {
+    "ru": "/ipiv-mr",
+    "en": "/en/ipiv-mr",
+    "zh": "/zh/ipiv-mr"
+  },
+  "title": {
+    "ru": "Судовые источники питания ИПИВ-МР | КИБЕР НЕВА",
+    "en": "IPIV-MR marine power supplies | Cyber Neva",
+    "zh": "ИПИВ-МР 船用电源 | 赛博涅瓦"
+  },
+  "description": {
+    "ru": "Судовые источники питания ИПИВ-МР на 24 В с типовым одобрением РМРС. Модели на 5, 10, 20 и 40 А, артикулы, характеристики и документация.",
+    "en": "RS type-approved 24 V marine power supplies. Compare the 5, 10, 20 and 40 A models, look up part numbers and download the product documentation.",
+    "zh": "获俄罗斯海事船级社型式认可的 24 V 船用电源。比较 5、10、20 和 40 A 型号，查询物料编号并下载产品资料。"
+  },
+  "document": "/documents/opti-mr-power-supplies.pdf",
+  "models": [
+    {
+      "sku": "5299084",
+      "model": "ИПИВ–5–ОПТИ/1AC/24В/МР",
+      "amps": 5,
+      "watts": 120,
+      "image": "/images/ipiv-mr/5a.webp"
+    },
+    {
+      "sku": "5299097",
+      "model": "ИПИВ–10–ОПТИ/1AC/24В/МР",
+      "amps": 10,
+      "watts": 240,
+      "image": "/images/ipiv-mr/10a.webp"
+    },
+    {
+      "sku": "5299000",
+      "model": "ИПИВ–20–ОПТИ/1AC/24В/МР",
+      "amps": 20,
+      "watts": 480,
+      "image": "/images/ipiv-mr/20a.webp"
+    },
+    {
+      "sku": "5299123",
+      "model": "ИПИВ–40–ОПТИ/1AC/24В/МР",
+      "amps": 40,
+      "watts": 960,
+      "image": "/images/ipiv-mr/40a.webp"
+    }
+  ],
+  "sections": {
+    "catalog": {
+      "heading": {
+        "ru": "Судовые источники питания",
+        "en": "Marine power supplies",
+        "zh": "船用电源"
+      },
+      "series": {
+        "ru": "ИПИВ-МР",
+        "en": "IPIV-MR",
+        "zh": "ИПИВ-МР"
+      },
+      "intro": {
+        "ru": "Однофазные источники питания «ПК ОПТИ» для судовых систем. Четыре модели с выходом 24 В постоянного тока и типовым одобрением РМРС.",
+        "en": "Single-phase power supplies from PK OPTI for shipboard systems. All four models deliver 24 V DC and hold Russian Maritime Register of Shipping type approval.",
+        "zh": "ПК ОПТИ 的单相电源适用于船载系统。四款型号均输出 24 V 直流电，并已获得俄罗斯海事船级社型式认可。"
+      },
+      "compare": {
+        "ru": "Сравнить модели",
+        "en": "Compare models",
+        "zh": "比较型号"
+      },
+      "current": {
+        "ru": "Выходной ток",
+        "en": "Output current",
+        "zh": "输出电流"
+      },
+      "amp": {
+        "ru": "А",
+        "en": "A",
+        "zh": "A"
+      },
+      "watt": {
+        "ru": "Вт",
+        "en": "W",
+        "zh": "W"
+      },
+      "table": {
+        "ru": "Модели и артикулы",
+        "en": "Models and part numbers",
+        "zh": "型号与物料编号"
+      },
+      "sku": {
+        "ru": "Артикул",
+        "en": "Part number",
+        "zh": "物料编号"
+      },
+      "name": {
+        "ru": "Наименование",
+        "en": "Model designation",
+        "zh": "型号"
+      },
+      "group": {
+        "ru": "Группа",
+        "en": "Product group",
+        "zh": "产品类别"
+      },
+      "group_pattern": {
+        "ru": "Источник питания, 1 фаза, 24 В, {amps} А, с СТО РМРС",
+        "en": "Single-phase power supply, 24 V, {amps} A, RS type-approved",
+        "zh": "单相电源，24 V，{amps} A，经俄罗斯海事船级社型式认可"
+      },
+      "power": {
+        "ru": "Мощность",
+        "en": "Rated power",
+        "zh": "额定功率"
+      },
+      "specs": {
+        "ru": "Характеристики серии",
+        "en": "Series specifications",
+        "zh": "系列规格"
+      },
+      "input": {
+        "ru": "Входное напряжение",
+        "en": "Input voltage",
+        "zh": "输入电压"
+      },
+      "input_value": {
+        "ru": "85–264 В AC / 90–370 В DC",
+        "en": "85–264 V AC / 90–370 V DC",
+        "zh": "85–264 V AC / 90–370 V DC"
+      },
+      "output": {
+        "ru": "Регулировка выхода",
+        "en": "Output adjustment",
+        "zh": "输出调节范围"
+      },
+      "output_value": {
+        "ru": "23–28,5 В DC",
+        "en": "23–28.5 V DC",
+        "zh": "23–28.5 V DC"
+      },
+      "temperature": {
+        "ru": "Рабочая температура",
+        "en": "Operating temperature",
+        "zh": "工作温度"
+      },
+      "temp_value": {
+        "ru": "от −40 до +70 °C",
+        "en": "−40 to +70 °C",
+        "zh": "−40 至 +70 °C"
+      },
+      "housing": {
+        "ru": "Степень защиты",
+        "en": "Enclosure rating",
+        "zh": "防护等级"
+      },
+      "docs": {
+        "ru": "Документация",
+        "en": "Documentation",
+        "zh": "产品资料"
+      },
+      "pdf": {
+        "ru": "Скачать презентацию",
+        "en": "Download presentation",
+        "zh": "下载产品介绍"
+      },
+      "pdf_note": {
+        "ru": "PDF · 15 страниц · 3,1 МБ · на русском",
+        "en": "PDF · 15 pages · 3.1 MB · Russian",
+        "zh": "PDF · 15 页 · 3.1 MB · 俄文"
+      },
+      "certificate": {
+        "ru": "О сертификации серии",
+        "en": "About the series approval",
+        "zh": "了解系列认证"
+      },
+      "catalog_link": {
+        "ru": "Судовые источники питания ИПИВ-МР",
+        "en": "IPIV-MR marine power supplies",
+        "zh": "ИПИВ-МР 船用电源"
+      }
+    }
+  }
+}
