@@ -1,0 +1,57 @@
+{
+  "name_label": {
+    "ru": "Имя",
+    "en": "Name",
+    "zh": "姓名"
+  },
+  "email_label": {
+    "ru": "Email",
+    "en": "Email",
+    "zh": "邮箱"
+  },
+  "phone_label": {
+    "ru": "Телефон",
+    "en": "Phone",
+    "zh": "电话"
+  },
+  "company_label": {
+    "ru": "Компания",
+    "en": "Company",
+    "zh": "公司"
+  },
+  "message_label": {
+    "ru": "Комментарий",
+    "en": "Message",
+    "zh": "留言"
+  },
+  "draft_label": {
+    "ru": "Открыть письмо",
+    "en": "Open email draft",
+    "zh": "打开邮件草稿"
+  },
+  "draft_hint": {
+    "ru": "Заявка откроется в вашей почтовой программе. Отправьте письмо на projectmanager@cyberneva.ru.",
+    "en": "Your email app will open a draft. Send it to projectmanager@cyberneva.ru.",
+    "zh": "系统将打开您的邮件应用。请将邮件发送至 projectmanager@cyberneva.ru。"
+  },
+  "menu_label": {
+    "ru": "Меню",
+    "en": "Menu",
+    "zh": "菜单"
+  },
+  "password_label": {
+    "ru": "Пароль",
+    "en": "Password",
+    "zh": "密码"
+  },
+  "login_label": {
+    "ru": "Войти",
+    "en": "Sign in",
+    "zh": "登录"
+  },
+  "invite": {
+    "ru": "Вход по приглашению. По вопросам доступа напишите на",
+    "en": "Access is by invitation. For access enquiries, email",
+    "zh": "本系统仅限受邀用户使用。有关访问权限，请联系"
+  }
+}

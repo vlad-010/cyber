@@ -1,0 +1,38 @@
+{
+  "date": "2025-07-14",
+  "translations": {
+    "ru": {
+      "title": "Источники бесперебойного питания серии MPX-W010AS-TR для морских судов",
+      "summary": "ООО \"КИБЕР НЕВА\", официальный дистрибьютор ООО \"ЗИТ\" (торговая марка ЭНТЕЛ), сообщает о выпуске новых морских ИБП серии MPX-W010AS-TR, соответствующих требованиям Российского морского регистра судоходства (РМРС).",
+      "body": "",
+      "image": "/news/9460aa5aa-image.png",
+      "route": "/tpost/marine-ups-ru",
+      "source": "https://www.korabel.ru/news/comments/istochniki_bespereboynogo_pitaniya_serii_mpx-w010as-tr_dlya_morskih_sudov.html",
+      "author": "",
+      "authorUrl": "",
+      "imageAlt": ""
+    },
+    "en": {
+      "title": "MPX-W010AS-TR uninterruptible power supply series for marine vessels",
+      "summary": "CYBER NEVA LLC, an official distributor of ZIT LLC (ENTEL trademark), announces the release of the new marine UPS series MPX-W010AS-TR, which complies with the requirements of the Russian Maritime Register of Shipping (RMRS).",
+      "body": "",
+      "image": "/news/9460aa5aa-image.png",
+      "route": "/tpost/marine-ups-en",
+      "source": "https://www.korabel.ru/news/comments/istochniki_bespereboynogo_pitaniya_serii_mpx-w010as-tr_dlya_morskih_sudov.html",
+      "author": "",
+      "authorUrl": "",
+      "imageAlt": ""
+    },
+    "zh": {
+      "title": "MPX-W010AS-TR 船用不间断电源系列",
+      "summary": "<br />赛博涅瓦有限责任公司作为泽特有限责任公司（ENTEL商标）官方经销商，正式发布符合俄罗斯海事船级社（RMRS）规范的新型船用不间断电源系列MPX-W010AS-TR。<br /><br />",
+      "body": "",
+      "image": "/news/9460aa5aa-image.png",
+      "route": "/tpost/marine-ups-zh",
+      "source": "https://www.korabel.ru/news/comments/istochniki_bespereboynogo_pitaniya_serii_mpx-w010as-tr_dlya_morskih_sudov.html",
+      "author": "",
+      "authorUrl": "",
+      "imageAlt": ""
+    }
+  }
+}

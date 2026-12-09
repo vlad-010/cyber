@@ -1,0 +1,240 @@
+{
+  "routes": {
+    "en": "/siem_soc_en",
+    "ru": "/siem_soc_ru",
+    "zh": "/siem_soc_cn"
+  },
+  "legacyPages": {
+    "en": "page81511026.html",
+    "ru": "page79948476.html",
+    "zh": "page92254116.html"
+  },
+  "anchors": {
+    "en": {
+      "rec1357987831": "rec1333873241",
+      "rec1357981381": "rec1333873251",
+      "rec1357981391": "rec1333873261",
+      "rec1357981401": "rec1333873271",
+      "rec1357989251": "rec1333873281",
+      "rec1357989261": "rec1333873291"
+    },
+    "ru": {},
+    "zh": {
+      "rec1518395621": "rec1333873241",
+      "rec1518395651": "rec1333873251",
+      "rec1518395661": "rec1333873261",
+      "rec1518395671": "rec1333873271",
+      "rec1518604311": "rec1333873281",
+      "rec1518569221": "rec1333873291"
+    }
+  },
+  "title": {
+    "en": "SIEM / Turnkey SOC Services",
+    "ru": "SIEM / SOC-сервисы под ключ",
+    "zh": "SIEM（安全信息与事件管理）与交钥匙SOC（安全运营中心）服务"
+  },
+  "description": {
+    "en": "Centralized log collection, event analysis, and incident response. Options include on-premise deployments and 24/7 cloud-based Security Operations Center (SOC) services. Helps meet CYBER-class requirements and IMO/IACS standards.",
+    "ru": "Централизованный сбор логов, анализ событий и реагирование на инциденты. Варианты: локальные установки и облачный SOC 24/7. Помогают соответствовать требованиям CYBER-классов и стандартов IMO/IACS.",
+    "zh": "集中式日志采集、事件分析与应急响应。提供本地化部署与7×24小时云端安全运营中心（SOC）服务双选项，助力满足CYBER船级符号及IMO/IACS标准合规要求。"
+  },
+  "sections": {
+    "hero": {
+      "title": {
+        "en": "SIEM / Turnkey SOC Services",
+        "ru": "SIEM / SOC-сервисы под ключ",
+        "zh": "SIEM（安全信息与事件管理）与交钥匙SOC（安全运营中心）服务"
+      },
+      "descr": {
+        "en": "Centralized log collection, event analysis, and incident response. Options include on-premise deployments and 24/7 cloud-based Security Operations Center (SOC) services. Helps meet CYBER-class requirements and IMO/IACS standards.",
+        "ru": "Централизованный сбор логов, анализ событий и реагирование на инциденты. Варианты: локальные установки и облачный SOC 24/7. Помогают соответствовать требованиям CYBER-классов и стандартов IMO/IACS.",
+        "zh": "集中式日志采集、事件分析与应急响应。提供本地化部署与7×24小时云端安全运营中心（SOC）服务双选项，助力满足CYBER船级符号及IMO/IACS标准合规要求。"
+      },
+      "button1": {
+        "en": "Get a consultation",
+        "ru": "Получить консультацию",
+        "zh": "获取咨询"
+      }
+    },
+    "intro": {
+      "title": {
+        "en": "Comprehensive 24/7 monitoring and protection of vessel systems",
+        "ru": "Комплексный мониторинг и защита судовых систем 24/7",
+        "zh": "船舶系统全天候全方位监控与防护体系"
+      },
+      "text": {
+        "en": "Proactive cyber threat detection and prompt response to security incidents. Compliance with international IMO and IACS requirements, as well as maritime vessel cybersecurity rules.",
+        "ru": "Проактивное обнаружение киберугроз и оперативное реагирование на инциденты безопасности. Соответствие международным требованиям IMO, IACS и правилам кибербезопасности морских судов.",
+        "zh": "主动式网络威胁检测与安全事件快速响应，全面符合国际海事组织（IMO）及国际船级社协会（IACS）要求，并满足各类船舶网络安全规则。"
+      }
+    },
+    "features": {
+      "btitle": {
+        "en": "Why is centralized security monitoring necessary?",
+        "ru": "Почему необходим централизованный мониторинг безопасности?",
+        "zh": "为什么需要集中式安全监控"
+      },
+      "bdescr": {
+        "en": "Key advantages of SIEM/SOC solutions",
+        "ru": "Ключевые преимущества SIEM/SOC-решений",
+        "zh": "<strong>SIEM/SOC 解决方案的主要优势</strong>"
+      },
+      "item_title1": {
+        "en": "<strong>Unified real-time security overview of the entire fleet</strong>",
+        "ru": "<strong>Единая картина безопасности всего флота в режиме реального времени</strong>",
+        "zh": "统一的实时安全概览，涵盖整个车队"
+      },
+      "item_descr1": {
+        "en": "Centralized collection and analysis of data from all vessel and shore-based systems on a single platform. Provides complete visibility of fleet cybersecurity, enabling rapid threat identification and analysis across the entire infrastructure.",
+        "ru": "Централизованный сбор и анализ данных со всех судовых и береговых систем на единой платформе. Обеспечивает полную видимость кибербезопасности флота, позволяя оперативно выявлять и анализировать угрозы across всей инфраструктуры.",
+        "zh": "集中在一个平台上采集和分析来自所有船舶及岸基系统的数据。提供船队网络安全的完整可视化，实现对整个基础设施中威胁的快速识别与分析。"
+      },
+      "item_title2": {
+        "en": "<strong>Early detection of cyber attacks and anomalous activity</strong>",
+        "ru": "<strong>Раннее обнаружение кибератак и аномальной активности</strong>",
+        "zh": "早期网络攻击和异常活动检测"
+      },
+      "item_descr2": {
+        "en": "Application of advanced behavioral analysis algorithms (UEBA) and event correlation for proactive threat identification before they materialize. Machine learning identifies deviations from normal system operation, minimizing attack detection time.",
+        "ru": "Применение продвинутых алгоритмов анализа поведения (UEBA) и корреляции событий для проактивного выявления угроз до их реализации. Машинное обучение идентифицирует отклонения от нормальной работы систем, минимизируя время обнаружения атак.",
+        "zh": "应用先进的行为分析算法（UEBA）和事件关联技术，在威胁形成前进行主动识别。机器学习能够识别系统正常运行的偏差，从而最大限度缩短攻击检测时间。"
+      },
+      "item_title3": {
+        "en": "<strong>Automated incident response</strong>",
+        "ru": "<strong>Автоматизированное реагирование на инциденты</strong>",
+        "zh": "自动化事件响应"
+      },
+      "item_descr3": {
+        "en": "Pre-configured scenarios (playbooks) and automated response procedures reduce incident mitigation time. Integration with protection systems allows for automatic threat blocking and isolation of compromised systems.",
+        "ru": "Предварительно настроенные сценарии (playbooks) и автоматизированные процедуры реагирования сокращают время mitigation инцидентов. Интеграция с системами защиты позволяет автоматически блокировать угрозы и изолировать compromised системы.",
+        "zh": "预配置场景（应对方案）与自动化响应流程可缩短事件处置时间。通过与防护系统集成，实现自动威胁阻断和受感染系统隔离。"
+      },
+      "item_title4": {
+        "en": "<strong>Compliance with international regulatory requirements</strong>",
+        "ru": "<strong>Соответствие требованиям международных регуляторов</strong>",
+        "zh": "符合国际监管要求"
+      },
+      "item_descr4": {
+        "en": "Automated monitoring of compliance with IMO, IACS, RMRS, and other standards. Generation of necessary reports and audit logs to confirm compliance during inspections and certification checks.",
+        "ru": "Автоматизированный контроль выполнения требований IMO, IACS, РМРС и других стандартов. Генерация необходимых отчетов и аудиторских логов для подтверждения соответствия during инспекций и сертификационных проверок.",
+        "zh": "自动化监控是否符合国际海事组织（IMO）、国际船级社协会（IACS）、俄罗斯海事船级社（RMRS）及其他相关标准。生成必要报告与审计日志，以便在检验与认证审核期间确认合规性。"
+      }
+    },
+    "equipment": {
+      "btitle": {
+        "en": "Protection technologies",
+        "ru": "Технологии защиты",
+        "zh": "保护技术"
+      },
+      "item_title1": {
+        "en": "On-Premise Deployment",
+        "ru": "<strong>Локальная установка</strong>",
+        "zh": "本地部署"
+      },
+      "item_descr1": {
+        "en": "<ul><li data-list=\"bullet\">Deployment on the customer's shore-based infrastructure</li><li data-list=\"bullet\">Full control over data and systems</li><li data-list=\"bullet\">Integration with existing IT infrastructure</li></ul>",
+        "ru": "<ul><li data-list=\"bullet\">Размещение на береговой инфраструктуре заказчика</li><li data-list=\"bullet\">Полный контроль над данными и системами</li><li data-list=\"bullet\">Интеграция с существующей ИТ-инфраструктурой</li></ul>",
+        "zh": "<ul><li data-list=\"bullet\">基于客户岸上基础设施的部署</li><li data-list=\"bullet\">对数据和系统的完全控制</li><li data-list=\"bullet\">与现有IT基础设施的集成</li></ul>"
+      },
+      "item_title2": {
+        "en": "Cloud-based SOC 24/7",
+        "ru": "<strong>Облачный SOC 24/7</strong>",
+        "zh": "基于云的24/7安全运营中心"
+      },
+      "item_descr2": {
+        "en": "<ul><li data-list=\"bullet\">Полностью управляемый сервис</li><li data-list=\"bullet\">Круглосуточный мониторинг экспертами</li><li data-list=\"bullet\">Регулярное обновление и обслуживание</li></ul>",
+        "ru": "<ul><li data-list=\"bullet\">Полностью управляемый сервис</li><li data-list=\"bullet\">Круглосуточный мониторинг экспертами</li><li data-list=\"bullet\">Регулярное обновление и обслуживание</li></ul>",
+        "zh": "<ul><li data-list=\"bullet\">全托管服务</li><li data-list=\"bullet\">专家全天候监控</li><li data-list=\"bullet\">定期更新与维护</li></ul>"
+      }
+    },
+    "advantages": {
+      "btitle": {
+        "en": "<strong>Why clients choose us?</strong>",
+        "ru": "<strong>Почему выбирают нас?</strong>",
+        "zh": "客户为何选择我们？"
+      },
+      "item_title1": {
+        "en": "<strong style=\"color: rgb(255, 255, 255);\">Certified Equipment</strong>",
+        "ru": "Сертифицированное оборудование",
+        "zh": "<strong style=\"color: rgb(255, 255, 255);\">认证设备</strong>"
+      },
+      "item_descr1": {
+        "en": "<span style=\"color: rgb(255, 255, 255);\">Compliance with RMRS requirements and international standards</span>",
+        "ru": "Соответствие требованиям РМРС и международным стандартам",
+        "zh": "<span style=\"color: rgb(255, 255, 255);\">符合俄罗斯海事船级社（RMRS）及国际标准要求</span>"
+      },
+      "item_title2": {
+        "en": "<strong>Wide range</strong>",
+        "ru": "Широкий ассортимент",
+        "zh": "<strong>产品系列齐全</strong>"
+      },
+      "item_descr2": {
+        "en": "Solutions for any task",
+        "ru": "Решения для любых задач",
+        "zh": "全方位解决方案"
+      },
+      "item_title3": {
+        "en": "<strong>Durability and reliability</strong>",
+        "ru": "Долговечность и надежность",
+        "zh": "<strong>持久耐用，可靠保障</strong>"
+      },
+      "item_descr3": {
+        "en": "Resistance to harsh marine conditions",
+        "ru": "Устойчивость к агрессивным морским условиям",
+        "zh": "抵御严苛海事环境"
+      },
+      "item_title4": {
+        "en": "<strong>Technical support</strong>",
+        "ru": "Техническая поддержка",
+        "zh": "技术支持"
+      },
+      "item_descr4": {
+        "en": "Assistance with selection and maintenance",
+        "ru": "Помощь в подборе и обслуживании",
+        "zh": "选型与维护支持"
+      }
+    },
+    "contact": {
+      "title": {
+        "en": "Contact us",
+        "ru": "Свяжитесь с нами",
+        "zh": "联系我们"
+      },
+      "descr": {
+        "en": "\"CYBER NEVA LLC\" – comprehensive cyber resilience solutions for shipboard IT and OT systems.<br><br>Phone:<strong> +7 (996) 795-36-09</strong><br>Email:<strong> </strong><strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>",
+        "ru": "«КИБЕР НЕВА» – системы бесперебойного питания для морских и портовых систем! <br><br><br>Телефон:<strong> +7 (996) 795-36-09</strong><br>Email:<strong> </strong><strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>",
+        "zh": "赛博 涅瓦 - <strong>船用与港口不间断电源系统</strong><br><br>电话：<strong> +7 (996) 795-36-09</strong><br>邮箱：<strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>"
+      },
+      "text": {
+        "ru": "Отправляя письмо, я соглашаюсь на обработку персональных данных согласно <a href=\"/privacy\">политике конфиденциальности</a>.",
+        "en": "By sending the email, I consent to the processing of my personal data as described in the <a href=\"/privacy\">privacy policy</a>.",
+        "zh": "发送邮件即表示本人同意依照<a href=\"/privacy\">隐私政策</a>处理个人数据。"
+      },
+      "button1": {
+        "en": "Send request",
+        "ru": "Отправить",
+        "zh": "发送请求"
+      },
+      "placeholder_name": {
+        "en": "Name",
+        "ru": "Имя",
+        "zh": "姓名"
+      },
+      "placeholder_email": {
+        "en": "Email",
+        "ru": "Email",
+        "zh": "邮箱"
+      },
+      "placeholder_phone": {
+        "en": "Phone",
+        "ru": "Phone",
+        "zh": "+1(000)000-0000"
+      },
+      "placeholder_input": {
+        "en": "Company",
+        "ru": "Компания",
+        "zh": "公司名称"
+      }
+    }
+  }
+}

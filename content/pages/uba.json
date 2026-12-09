@@ -1,0 +1,250 @@
+{
+  "routes": {
+    "en": "/uba_en",
+    "ru": "/uba_ru",
+    "zh": "/uba_cn"
+  },
+  "legacyPages": {
+    "en": "page81511046.html",
+    "ru": "page79951026.html",
+    "zh": "page92254126.html"
+  },
+  "anchors": {
+    "en": {
+      "rec1357995411": "rec1333909861",
+      "rec1357981511": "rec1333909871",
+      "rec1357981521": "rec1333909881",
+      "rec1357981531": "rec1333909891",
+      "rec1357995771": "rec1333909901",
+      "rec1357995781": "rec1333909911"
+    },
+    "ru": {},
+    "zh": {
+      "rec1518395771": "rec1333909861",
+      "rec1518395801": "rec1333909871",
+      "rec1518395811": "rec1333909881",
+      "rec1518395821": "rec1333909891",
+      "rec1518604541": "rec1333909901",
+      "rec1518569701": "rec1333909911"
+    }
+  },
+  "title": {
+    "en": "UBA and behavioral auditing",
+    "ru": "UBA и поведенческий аудит",
+    "zh": "用户行为分析（UBA）与行为审计"
+  },
+  "description": {
+    "en": "Systems for analyzing user and crew behavior. Detection of anomalies, deviations from standard operations, and unauthorized access attempts. An effective tool for identifying internal threats.",
+    "ru": "Системы анализа поведения пользователей и экипажа. Обнаружение аномалий, отклонений от штатных действий, попыток несанкционированного доступа. Эффективный инструмент выявления внутренних угроз.",
+    "zh": "用户及船员行为分析系统。能够检测异常行为、标准操作偏差及未授权访问尝试。是识别内部威胁的有效工具。"
+  },
+  "sections": {
+    "hero": {
+      "title": {
+        "en": "UBA and behavioral auditing",
+        "ru": "UBA и поведенческий аудит",
+        "zh": "用户行为分析（UBA）与行为审计"
+      },
+      "descr": {
+        "en": "Systems for analyzing user and crew behavior. Detection of anomalies, deviations from standard operations, and unauthorized access attempts. An effective tool for identifying internal threats.",
+        "ru": "Системы анализа поведения пользователей и экипажа. Обнаружение аномалий, отклонений от штатных действий, попыток несанкционированного доступа. Эффективный инструмент выявления внутренних угроз.",
+        "zh": "用户及船员行为分析系统。能够检测异常行为、标准操作偏差及未授权访问尝试。是识别内部威胁的有效工具。"
+      },
+      "button1": {
+        "en": "Get a consultation",
+        "ru": "Получить консультацию",
+        "zh": "获取咨询"
+      }
+    },
+    "intro": {
+      "title": {
+        "en": "User behavior analysis systems for threat and anomaly detection",
+        "ru": "Системы анализа поведения для выявления угроз и аномалий",
+        "zh": "用户行为分析系统，用于威胁与异常检测"
+      },
+      "text": {
+        "en": "Modern solutions for analyzing user and crew behavior, ensuring maritime vessel security through anomaly detection and unauthorized access prevention. Compliance with international standards IMO, IACS, and RMRS.",
+        "ru": "Современные решения для поведенческого анализа пользователей и экипажа, обеспечивающие безопасность морских судов через обнаружение аномалий и несанкционированного доступа. Соответствие международным стандартам IMO, IACS и РМРС.",
+        "zh": "用于分析用户和船员行为的现代解决方案，通过异常检测和未授权访问防护保障海上船舶安全。符合国际海事组织（IMO）、国际船级社协会（IACS）和俄罗斯海事船级社（RMRS）标准。"
+      }
+    },
+    "features": {
+      "btitle": {
+        "en": "Why are specialized marine firewalls necessary?",
+        "ru": "Почему необходимы специализированные морские фаерволы?",
+        "zh": "为什么需要专用的船用防火墙?"
+      },
+      "bdescr": {
+        "en": "A modern vessel is a complex cyber-physical system where navigation, engine control, and cargo management systems are interconnected with commercial and information networks. This creates vulnerabilities that require specialized protection:",
+        "ru": "Современное судно представляет собой сложный киберфизический комплекс, где системы навигации, управления двигателем и грузовыми операциями связаны с коммерческими и информационными системами. Это создает уязвимости, требующие специализированной защиты",
+        "zh": "现代船舶是一个复杂的网络物理系统，其中导航、发动机控制和货物管理系统与商业及信息网络相互连接。这就形成了需要专门防护的漏洞："
+      },
+      "item_title1": {
+        "en": "<strong>Risks of cyber attacks on critical control systems</strong>",
+        "ru": "<strong>Риски кибератак на критические системы управления</strong>",
+        "zh": "关键控制系统的网络攻击风险"
+      },
+      "item_descr1": {
+        "en": "Targeted attacks on main engine control, steering gear, or cargo operations can lead to full or partial loss of vessel control, posing a direct threat to maritime safety.",
+        "ru": "Попытки целенаправленного воздействия на системы управления главным двигателем, рулевым устройством или грузовыми операциями, которые могут привести к полной или частичной потере управляемости судном, создавая прямую угрозу безопасности мореплавания.",
+        "zh": "针对主机控制、舵机或货物操作系统的定向攻击可能导致船舶完全或部分失控，直接威胁海上安全。"
+      },
+      "item_title2": {
+        "en": "<strong>Unauthorized access to vessel control systems</strong>",
+        "ru": "<strong>Несанкционированный доступ к системам управления судном</strong>",
+        "zh": "对船舶控制系统的未授权访问"
+      },
+      "item_descr2": {
+        "en": "Intruders can gain control of critical systems through network infrastructure vulnerabilities, potentially leading to altered equipment parameters, data manipulation, and disruption of normal operations.",
+        "ru": "Нарушители могут получить контроль над критически важными системами через уязвимости в сетевой инфраструктуре, что способно привести к изменению рабочих параметров оборудования, манипуляциям с данными и нарушению штатной эксплуатации.",
+        "zh": "入侵者可通过网络基础设施漏洞控制关键系统，可能导致设备参数被篡改、数据遭操纵以及正常运行中断。"
+      },
+      "item_title3": {
+        "en": "<strong>Malware propagation between networks</strong>",
+        "ru": "<strong>Распространение вредоносного ПО между сетями</strong>",
+        "zh": "网络间的恶意软件传播"
+      },
+      "item_descr3": {
+        "en": "Lack of segmentation between IT and OT networks facilitates the spread of malware from office systems to operational technology, which can cause equipment failures and disruption of processes.",
+        "ru": "Отсутствие сегментации между ИТ- и ОТ-сетями facilitates перемещение вредоносных программ из офисных систем в технологические, что может вызвать сбои в работе оборудования и нарушение производственных процессов.",
+        "zh": "信息技术网络与操作技术网络之间缺乏隔离，使得恶意软件能够从办公系统扩散至运营技术系统，可能导致设备故障和流程中断。"
+      },
+      "item_title4": {
+        "en": "<strong>Non-compliance with international regulations (IMO, IACS, RMRS)</strong>",
+        "ru": "<strong>Нарушение требований международных регуляторов (IMO, IACS, РМРС)</strong>",
+        "zh": "不符合国际法规（国际海事组织、国际船级社协会、俄罗斯海事船级社）"
+      },
+      "item_descr4": {
+        "en": "Failure to meet current cybersecurity standards leads to legal liability, financial penalties, vessel detentions in ports, and potential suspension of classification certificates.",
+        "ru": "Несоответствие действующим стандартам кибербезопасности ведет к юридической ответственности, финансовым санкциям, задержкам судов в портах и возможной приостановке действия классификационных сертификатов.",
+        "zh": "未能符合现行网络安全标准将导致法律责任、经济处罚、船舶在港扣留以及船级证书可能被暂停。<br><br>"
+      }
+    },
+    "equipment": {
+      "btitle": {
+        "en": "<strong>Protection technologies</strong>",
+        "ru": "Технологии защиты",
+        "zh": "保护技术"
+      },
+      "item_title1": {
+        "en": "<strong>Deep traffic filtering (DPI)</strong>",
+        "ru": "<strong>Глубокая фильтрация трафика (DPI)</strong>",
+        "zh": "深度流量过滤（DPI)"
+      },
+      "item_descr1": {
+        "en": "<ul><li data-list=\"bullet\">Analysis of both packet headers and their content, starting from the second layer of the OSI model.</li><li data-list=\"bullet\">Signature analysis – comparison with a database of known attacks.</li><li data-list=\"bullet\">Protocol anomaly detection – blocking non-compliant traffic.</li><li data-list=\"bullet\">Heuristic analysis – detection of unknown threats.</li><li data-list=\"bullet\">Support for industrial protocols: Modbus TCP, OPC UA, PROFINET, IEC 61850.</li></ul>",
+        "ru": "Анализ не только заголовков пакетов, но и их содержимого, начиная со второго уровня модели OSI.<br><ul><li data-list=\"bullet\"><strong>Сигнатурный анализ</strong> - сравнение с базой известных атак</li><li data-list=\"bullet\"><strong>Выявление аномалий протоколов</strong> - блокировка несоответствующего трафика</li><li data-list=\"bullet\"><strong>Эвристический анализ</strong> - обнаружение неизвестных угроз</li><li data-list=\"bullet\"><strong>Поддержка промышленных протоколов</strong>: Modbus TCP, OPC UA, PROFINET, IEC 61850</li></ul>",
+        "zh": "<ul><li data-list=\"bullet\">对数据包头及其内容进行分析（从OSI模型的第二层开始）。</li><li data-list=\"bullet\">签名分析——与已知攻击数据库进行比对。</li><li data-list=\"bullet\">协议异常检测——阻断违规流量。</li><li data-list=\"bullet\">启发式分析——检测未知威胁。</li><li data-list=\"bullet\">支持工业协议：Modbus TCP、OPC UA、PROFINET、IEC 61850。</li></ul>"
+      },
+      "item_title2": {
+        "en": "<strong>Access control and authentication</strong>",
+        "ru": "<strong>Контроль доступа и аутентификация</strong>",
+        "zh": "访问控制与身份验证"
+      },
+      "item_descr2": {
+        "en": "<ul><li data-list=\"bullet\">Role-Based Access Control (RBAC) – granular control of user permissions.</li><li data-list=\"bullet\">Multi-Factor Authentication (MFA) – enhanced access security.</li><li data-list=\"bullet\">GOST-VPN – secure remote connectivity.</li></ul><br><br><br><br>",
+        "ru": "<ul><li data-list=\"bullet\"><strong>Ролевой доступ (RBAC)</strong> - granular-контроль прав пользователей</li><li data-list=\"bullet\"><strong>Многофакторная аутентификация</strong> - повышение безопасности доступа</li><li data-list=\"bullet\"><strong>ГОСТ-VPN</strong> - безопасное удаленное подключение</li></ul><br><br><br><br>",
+        "zh": "<ul><li data-list=\"bullet\">基于角色的访问控制（RBAC）——精细化的用户权限管理。</li><li data-list=\"bullet\">多因素认证（MFA）——增强型访问安全。</li><li data-list=\"bullet\">国标VPN（GOST-VPN）——安全远程连接。</li></ul><br><br><br><br>"
+      },
+      "item_title3": {
+        "en": "<strong>Monitoring</strong>",
+        "ru": "<strong>Мониторинг</strong>",
+        "zh": "监控"
+      },
+      "item_descr3": {
+        "en": "<ul><li data-list=\"bullet\">Centralized log collection – integration with SIEM systems.</li><li data-list=\"bullet\">Security event auditing – detailed recording of all activities.</li><li data-list=\"bullet\">Real-time monitoring – immediate threat detection.</li></ul>",
+        "ru": "<ul><li data-list=\"bullet\"><strong>Централизованный сбор логов</strong> - интеграция с SIEM-системами</li><li data-list=\"bullet\"><strong>Аудит событий безопасности</strong> - детальная регистрация всех действий</li><li data-list=\"bullet\"><strong>Мониторинг в реальном времени</strong> - немедленное обнаружение угроз</li></ul>",
+        "zh": "集中式日志收集——与SIEM系统集成。<br>安全事件审计——详细记录所有活动。<br><ul><li data-list=\"bullet\">实时监控——即时威胁检测。</li></ul>"
+      }
+    },
+    "advantages": {
+      "btitle": {
+        "en": "<strong>Why clients choose us?</strong>",
+        "ru": "<strong>Почему выбирают нас?</strong>",
+        "zh": "客户为何选择我们？"
+      },
+      "item_title1": {
+        "en": "<strong style=\"color: rgb(255, 255, 255);\">Certified Equipment</strong>",
+        "ru": "Сертифицированное оборудование",
+        "zh": "<strong style=\"color: rgb(255, 255, 255);\">认证设备</strong>"
+      },
+      "item_descr1": {
+        "en": "<span style=\"color: rgb(255, 255, 255);\">Compliance with RMRS requirements and international standards</span>",
+        "ru": "Соответствие требованиям РМРС и международным стандартам",
+        "zh": "<span style=\"color: rgb(255, 255, 255);\">符合俄罗斯海事船级社（RMRS）及国际标准要求</span>"
+      },
+      "item_title2": {
+        "en": "<strong>Wide range</strong>",
+        "ru": "Широкий ассортимент",
+        "zh": "<strong>产品系列齐全</strong>"
+      },
+      "item_descr2": {
+        "en": "Solutions for any task",
+        "ru": "Решения для любых задач",
+        "zh": "全方位解决方案"
+      },
+      "item_title3": {
+        "en": "<strong>Durability and reliability</strong>",
+        "ru": "Долговечность и надежность",
+        "zh": "<strong>持久耐用，可靠保障</strong>"
+      },
+      "item_descr3": {
+        "en": "Resistance to harsh marine conditions",
+        "ru": "Устойчивость к агрессивным морским условиям",
+        "zh": "抵御严苛海事环境"
+      },
+      "item_title4": {
+        "en": "<strong>Technical support</strong>",
+        "ru": "Техническая поддержка",
+        "zh": "技术支持"
+      },
+      "item_descr4": {
+        "en": "Assistance with selection and maintenance",
+        "ru": "Помощь в подборе и обслуживании",
+        "zh": "选型与维护支持"
+      }
+    },
+    "contact": {
+      "title": {
+        "en": "Contact us",
+        "ru": "Свяжитесь с нами",
+        "zh": "联系我们"
+      },
+      "descr": {
+        "en": "\"CYBER NEVA LLC\" – comprehensive cyber resilience solutions for shipboard IT and OT systems.<br><br>Phone:<strong> +7 (996) 795-36-09</strong><br>Email:<strong> </strong><strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>",
+        "ru": "«КИБЕР НЕВА» – системы бесперебойного питания для морских и портовых систем! <br><br><br>Телефон:<strong> +7 (996) 795-36-09</strong><br>Email:<strong> </strong><strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>",
+        "zh": "赛博 涅瓦 - <strong>船用与港口不间断电源系统</strong><br><br>电话：<strong> +7 (996) 795-36-09</strong><br>邮箱：<strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>"
+      },
+      "text": {
+        "ru": "Отправляя письмо, я соглашаюсь на обработку персональных данных согласно <a href=\"/privacy\">политике конфиденциальности</a>.",
+        "en": "By sending the email, I consent to the processing of my personal data as described in the <a href=\"/privacy\">privacy policy</a>.",
+        "zh": "发送邮件即表示本人同意依照<a href=\"/privacy\">隐私政策</a>处理个人数据。"
+      },
+      "button1": {
+        "en": "Send request",
+        "ru": "Отправить",
+        "zh": "发送请求"
+      },
+      "placeholder_name": {
+        "en": "Name",
+        "ru": "Имя",
+        "zh": "姓名"
+      },
+      "placeholder_email": {
+        "en": "Email",
+        "ru": "Email",
+        "zh": "邮箱"
+      },
+      "placeholder_phone": {
+        "en": "Phone",
+        "ru": "Phone",
+        "zh": "+1(000)000-0000"
+      },
+      "placeholder_input": {
+        "en": "Company",
+        "ru": "Компания",
+        "zh": "公司名称"
+      }
+    }
+  }
+}

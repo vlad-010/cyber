@@ -1,0 +1,87 @@
+{
+  "menu_1": {
+    "en": "About Us",
+    "zh": "关于我们",
+    "ru": "О компании"
+  },
+  "menu_2": {
+    "en": "Services",
+    "zh": "服务项目",
+    "ru": "Услуги"
+  },
+  "menu_3": {
+    "en": "Audit and cyber risk assessment",
+    "zh": "审计与网络风险评估",
+    "ru": "Аудит и оценка киберрисков"
+  },
+  "menu_4": {
+    "en": "Cybersecurity systems implementation",
+    "zh": "网络安全系统实施",
+    "ru": "Внедрение систем киберзащиты"
+  },
+  "menu_5": {
+    "en": "Incident management",
+    "zh": "事件应急管理",
+    "ru": "Инцидент-менеджмент"
+  },
+  "menu_6": {
+    "en": "Crew and IT team training",
+    "zh": "船员及IT团队培训",
+    "ru": "Обучение экипажа и ИТ-команд"
+  },
+  "menu_7": {
+    "en": "Cybersecurity &amp; equipment",
+    "zh": "网络安全与设备",
+    "ru": "Киберзащита и оборудование"
+  },
+  "menu_8": {
+    "en": "Marine-Grade UPS",
+    "zh": "船用级不间断电源",
+    "ru": "ИБП морского исполнения"
+  },
+  "menu_9": {
+    "en": "OT Network segmenters and gateways",
+    "zh": "OT网络分段器与安全网关",
+    "ru": "Сегментаторы и шлюзы OT-сетей"
+  },
+  "menu_10": {
+    "en": "Cyber Firewalls",
+    "zh": "工业级防火墙",
+    "ru": "Киберфайерволы"
+  },
+  "menu_11": {
+    "en": "VPN",
+    "zh": "VPN 安全接入",
+    "ru": "VPN"
+  },
+  "menu_12": {
+    "en": "SIEM/SOC Services",
+    "zh": "SIEM/SOC 服务",
+    "ru": "SIEM / SOC-сервисы"
+  },
+  "menu_13": {
+    "en": "UBA and behavioral audit",
+    "zh": "用户行为分析与行为审计",
+    "ru": "UBA и поведенческий аудит"
+  },
+  "menu_14": {
+    "en": "Partners",
+    "zh": "合作伙伴",
+    "ru": "Партнеры"
+  },
+  "menu_15": {
+    "en": "News",
+    "zh": "新闻",
+    "ru": "Новости"
+  },
+  "menu_16": {
+    "en": "Client portal",
+    "zh": "客户门户",
+    "ru": "Личный кабинет"
+  },
+  "copyright": {
+    "ru": "© 2025 CyberNeva",
+    "en": "© 2025 CyberNeva",
+    "zh": "© 2025 赛博 涅瓦"
+  }
+}

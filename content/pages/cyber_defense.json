@@ -1,0 +1,354 @@
+{
+  "routes": {
+    "zh": "/cyber_defense_cn",
+    "ru": "/cyber_defense_ru",
+    "en": "/cyber_defense_en"
+  },
+  "legacyPages": {
+    "zh": "page92253916.html",
+    "ru": "page71600867.html",
+    "en": "page79922016.html"
+  },
+  "anchors": {
+    "zh": {
+      "rec1518393241": "rec1133729101",
+      "rec1518393271": "rec1133729106",
+      "rec1518393281": "rec1133739896",
+      "rec1518393291": "rec1133729111",
+      "rec1518393311": "rec1133781086",
+      "rec1518600991": "rec1133729116",
+      "rec1518566461": "rec1133729121"
+    },
+    "ru": {},
+    "en": {
+      "rec1356758831": "rec1133729101",
+      "rec1333500731": "rec1133729106",
+      "rec1333500741": "rec1133739896",
+      "rec1333500751": "rec1133729111",
+      "rec1333500771": "rec1133781086",
+      "rec1356758841": "rec1133729116",
+      "rec1356758851": "rec1133729121"
+    }
+  },
+  "title": {
+    "zh": "网络安全防护系统实施",
+    "ru": "Внедрение систем киберзащиты",
+    "en": "Implementation of cyber protection systems"
+  },
+  "description": {
+    "zh": "防火墙、深度包检测(DPI)、网络分段器、虚拟专用网络(VPN)及安全信息事件管理(SIEM)系统",
+    "ru": "Firewall, DPI, сегментаторы, VPN, SIEM",
+    "en": "Firewall, DPI, segmentation devices, VPN, SIEM"
+  },
+  "sections": {
+    "hero": {
+      "title": {
+        "zh": "网络安全防护系统实施",
+        "ru": "Внедрение систем киберзащиты",
+        "en": "<strong>Implementation of cyber protection systems</strong>"
+      },
+      "descr": {
+        "zh": "防火墙、深度包检测(DPI)、网络分段器、虚拟专用网络(VPN)及安全信息事件管理(SIEM)系统",
+        "ru": "Firewall, DPI, сегментаторы, VPN, SIEM",
+        "en": "<ul><li data-list=\"bullet\">Firewall, DPI, segmentation devices, VPN, SIEM</li></ul>"
+      },
+      "button1": {
+        "zh": "获取咨询",
+        "ru": "Получить консультацию",
+        "en": "Get a consultation"
+      }
+    },
+    "intro": {
+      "title": {
+        "zh": "船舶网络安全三大支柱：完整性、机密性及可用性保障",
+        "ru": "Защита судовых сетей: целостность, конфиденциальность и доступность 24/7",
+        "en": "Protection of shipboard networks: integrity, confidentiality, and 24/7 availability"
+      },
+      "text": {
+        "zh": "<div style=\"font-size: 18px;\" data-customstyle=\"yes\">我们通过部署现代网络安全解决方案，确保持续维护船舶网络系统的完整性、机密性与可用性。具体包括：全面流量管控、关键节点防护、安全接入机制及实时监控体系。<br><br></div>",
+        "ru": "<div style=\"font-size: 18px;\" data-customstyle=\"yes\">Обеспечиваем <strong>целостность, конфиденциальность и доступность</strong> судовых сетевых систем через внедрение современных решений киберзащиты. Подразумевает всесторонний контроль трафика, защиту критически важных узлов, безопасный доступ и мониторинг в реальном времени.</div>",
+        "en": "<div style=\"font-size: 18px;\" data-customstyle=\"yes\">We ensure the integrity, confidentiality, and availability of shipboard network systems through the implementation of modern cybersecurity solutions. This includes comprehensive traffic control, protection of critical nodes, secure access, and real-time monitoring.</div>"
+      }
+    },
+    "equipment": {
+      "btitle": {
+        "zh": "解决方案清单",
+        "ru": "Перечень решений",
+        "en": "List of solutions"
+      },
+      "item_title1": {
+        "zh": "<a href=\"/\" class=\"t-card__link\" id=\"cardtitle_1518393281\" aria-labelledby=\"cardtitle_1518393281 cardbtn_1518393281\">\nOT网络分段器与安全网关\n</a>",
+        "ru": "<a href=\"/\" class=\"t-card__link\" id=\"cardtitle_1133739896\" aria-labelledby=\"cardtitle_1133739896 cardbtn_1133739896\">\nСегментаторы и шлюзы OT-сетей\n</a>",
+        "en": "<a href=\"/\" class=\"t-card__link\" id=\"cardtitle_1333500741\" aria-labelledby=\"cardtitle_1333500741 cardbtn_1333500741\">\nOT network segmenters and gateways\n</a>"
+      },
+      "item_descr1": {
+        "zh": "专为船舶关键基础设施防护设计的硬件解决方案，有效隔离与过滤IT与OT系统间流量，防止未经授权访问和内部威胁扩散，保障船载核心系统安全。",
+        "ru": "Аппаратные решения для изоляции и фильтрации трафика между ИТ и ОТ-системами. Защита критической инфраструктуры судна от несанкционированного доступа и распространения угроз внутри бортовой сети.",
+        "en": "Hardware solutions for isolating and filtering traffic between IT and OT systems. Protects the vessel's critical infrastructure from unauthorized access and internal threat propagation. Designed for critical infrastructure protection onboard vessels."
+      },
+      "item_title2": {
+        "zh": "<a href=\"/\" class=\"t-card__link\" id=\"cardtitle_1518393281\" aria-labelledby=\"cardtitle_1518393281 cardbtn_1518393281\">\n认证级网络安全防火墙\n</a>",
+        "ru": "<a href=\"/\" class=\"t-card__link\" id=\"cardtitle_1133739896\" aria-labelledby=\"cardtitle_1133739896 cardbtn_1133739896\">\nКиберфайерволы (сертифицированные)\n</a>",
+        "en": "<a href=\"/\" class=\"t-card__link\" id=\"cardtitle_1333500741\" aria-labelledby=\"cardtitle_1333500741 cardbtn_1333500741\"> <strong>Cyber firewalls (Certified)</strong> </a>"
+      },
+      "item_descr2": {
+        "zh": "工业级船用网络防火墙，配备深度包检测(DPI)、访问控制及日志记录功能，适用于船舶作业环境，符合IACS UR E26/E27统一规范和俄罗斯海事船级社(RMRS)要求。",
+        "ru": "Морские сетевые экраны промышленного уровня. Глубокая фильтрация трафика, DPI, контроль доступа и журналирование. Подходят для эксплуатации на судах, соответствуют требованиям IACS UR E26/E27 и РМРС.",
+        "en": "Industrial-grade marine network firewalls with deep packet inspection (DPI), access control, and logging. Suitable for vessel operation. IACS UR E26/E27, RMRS (Russian Maritime Register of Shipping)"
+      },
+      "item_title3": {
+        "zh": "<a href=\"/\" class=\"t-card__link\" id=\"cardtitle_1518393281\" aria-labelledby=\"cardtitle_1518393281 cardbtn_1518393281\">\nVPN与安全远程接入\n</a>",
+        "ru": "<a href=\"/\" class=\"t-card__link\" id=\"cardtitle_1133739896\" aria-labelledby=\"cardtitle_1133739896 cardbtn_1133739896\">\nVPN и защищённый удалённый доступ\n</a>",
+        "en": "<a href=\"/\" class=\"t-card__link\" id=\"cardtitle_1333500741\" aria-labelledby=\"cardtitle_1333500741 cardbtn_1333500741\"> <strong>VPN and secure remote access</strong> </a>"
+      },
+      "item_descr3": {
+        "zh": "为船舶远程维护与管理提供安全通信信道，实现岸基至船舶导航及技术系统的可靠连接，确保远程接入无数据泄露或干扰风险。<br><br>",
+        "ru": "Безопасные каналы связи для обслуживания судов и удалённого управления. Используются для подключения с берега к навигационным и техническим системам без риска утечки или вмешательства.",
+        "en": "Secure communication channels for remote vessel maintenance and management. Enables safe shore-to-ship connections for navigation and technical systems. Secure remote access without data leakage or interference"
+      },
+      "item_title4": {
+        "zh": "<a href=\"/\" class=\"t-card__link\" id=\"cardtitle_1518393281\" aria-labelledby=\"cardtitle_1518393281 cardbtn_1518393281\">\nSIEM及全托管式SOC服务\n</a>",
+        "ru": "<a href=\"/\" class=\"t-card__link\" id=\"cardtitle_1133739896\" aria-labelledby=\"cardtitle_1133739896 cardbtn_1133739896\">\nSIEM / SOC-сервисы под ключ\n</a>",
+        "en": "<a href=\"/\" class=\"t-card__link\" id=\"cardtitle_1333500741\" aria-labelledby=\"cardtitle_1333500741 cardbtn_1333500741\"> <strong>SIEM / turnkey SOC services</strong> </a>"
+      },
+      "item_descr4": {
+        "zh": "集中式日志采集、事件分析与应急响应。提供本地化部署与云端7×24小时安全运营中心(SOC)两种模式，满足IMO/IACS标准及CYBER船级符号合规要求。",
+        "ru": "Централизованный сбор логов, анализ событий и реагирование на инциденты. Варианты: локальные установки и облачный SOC 24/7. Помогают соответствовать требованиям CYBER-классов и стандартов IMO/IACS.",
+        "en": "Centralized log collection, event analysis, and incident response. Options include on-premise deployments and cloud-based 24/7 Security Operations Center (SOC). IMO/IACS standards, CYBER-class requirements"
+      },
+      "button1": {
+        "zh": "了解更多",
+        "ru": "Подробнее",
+        "en": "Learn more"
+      },
+      "button2": {
+        "zh": "了解更多",
+        "ru": "Подробнее",
+        "en": "Learn more"
+      },
+      "button3": {
+        "zh": "了解更多",
+        "ru": "Подробнее",
+        "en": "Learn more"
+      },
+      "button4": {
+        "zh": "了解更多",
+        "ru": "Подробнее",
+        "en": "Learn more"
+      }
+    },
+    "services": {
+      "btitle": {
+        "zh": "安装与配置服务涵盖内容",
+        "ru": "Что включает установка и настройка",
+        "en": "What the installation and configuration includes"
+      },
+      "item_title1": {
+        "zh": "基础设施审计与网络架构设计",
+        "ru": "Аудит инфраструктуры и проектирование сети",
+        "en": "<strong>Infrastructure audit and network design</strong>"
+      },
+      "item_descr1": {
+        "zh": "网络拓扑测绘、设备互联分析、IT/OT融合适配及IMO/IACS目标对齐",
+        "ru": "Карта сети, анализ взаимосвязей устройств, адаптация к IT/OT-интеграции и целям IMO/IACS .",
+        "en": "Network mapping, analysis of device interconnections, adaptation for IT/OT integration and IMO/IACS objectives."
+      },
+      "item_title2": {
+        "zh": "软硬件系统实施",
+        "ru": "Внедрение оборудования / ПО",
+        "en": "<strong>Hardware/software implementation</strong>"
+      },
+      "item_descr2": {
+        "zh": "下一代防火墙(NGFW)与深度包检测(DPI)系统、虚拟局域网(VLAN)分段器、VPN服务器及SIEM平台的集成部署<br><br>",
+        "ru": "Установка NGFW с DPI, VLAN‑сегментаторов, VPN-серверов и SIEM‑платформ.",
+        "en": "Installation of NGFW with DPI, VLAN segmenters, VPN servers, and SIEM platforms."
+      },
+      "item_title3": {
+        "zh": "安全策略与日志记录配置",
+        "ru": "Настройка политик безопасности и логирования",
+        "en": "<strong>Security policy and logging configuration</strong>"
+      },
+      "item_descr3": {
+        "zh": "全阻断默认防火墙策略、白名单机制、深度包检测(DPI)规则及跨网段通信加密",
+        "ru": "Блокировка всего нежелательного по умолчанию на firewall, белые списки, DPI‑правила, шифрование межсегментных связей.",
+        "en": "Block-all-by-default firewall policies, whitelists, DPI rules, and encryption for intersegment communications."
+      },
+      "item_title4": {
+        "zh": "全组件与SIEM系统集成",
+        "ru": "Интеграция всех компонентов с SIEM",
+        "en": "<strong>Integration of all components with SIEM</strong>"
+      },
+      "item_descr4": {
+        "zh": "SIEM系统集中采集来自防火墙、深度包检测(DPI)、虚拟专用网络(VPN)及网络分段器等全系统日志与事件",
+        "ru": "SIEM централизует логи и события со всех систем, включая firewall, DPI, VPN и сегментаторы",
+        "en": "SIEM centralizes logs and events from all systems, including firewalls, DPI, VPN, and segmenters."
+      },
+      "item_title5": {
+        "zh": "测试验收与运维支持交接",
+        "ru": "Тестирование и передача технологии в сопровождение",
+        "en": "<strong>Testing and handover to support</strong>"
+      },
+      "item_descr5": {
+        "zh": "规则正确性验证、告警生成机制与系统容错能力测试",
+        "ru": "Проверка корректности правил, генерации оповещений, устойчивости системы к отказам",
+        "en": "Verification of rule correctness, alert generation, and system failure resilience."
+      },
+      "item_title6": {
+        "zh": "人员培训（安全官员、信息技术团队与船舶船员）",
+        "ru": "Обучение персонала (SO, IT, судовая команда)",
+        "en": "<strong>Personnel training (SO, IT, vessel crew)</strong>"
+      },
+      "item_descr6": {
+        "zh": "培训课程包含：SIEM仪表盘操作、事件应急响应、配置更新管理及安全最佳实践。",
+        "ru": "Тренинги: работа с dashboard SIEM, реагирование на инциденты, обновление конфигураций, безопасные практики.",
+        "en": "Training sessions: working with SIEM dashboard, incident response, configuration updates, and security best practices."
+      }
+    },
+    "results": {
+      "btitle": {
+        "zh": "客户获得成果",
+        "ru": "Результаты для заказчика",
+        "en": "Results for the customer"
+      },
+      "item_title1": {
+        "zh": "实时流量管控与威胁防护",
+        "ru": "Контроль трафика и защита от угроз в реальном времени",
+        "en": "<strong>Real-time traffic control and threat protection</strong>"
+      },
+      "item_descr1": {
+        "zh": "异常流量与恶意连接阻断",
+        "ru": "Блокировка аномалий и вредоносных соединений.",
+        "en": "Blocking of anomalies and malicious connections."
+      },
+      "item_title2": {
+        "zh": "受侵系统隔离",
+        "ru": "Изоляция аварийных систем",
+        "en": "<strong>Isolation of compromised systems</strong>"
+      },
+      "item_descr2": {
+        "zh": "威胁实现精准遏制与传播阻断",
+        "ru": "Угрозы локализуются и не распространяются.",
+        "en": "Threats are contained and prevented from spreading."
+      },
+      "item_title3": {
+        "zh": "无漏洞安全接入",
+        "ru": "Защищённый доступ без уязвимостей",
+        "en": "<strong>Secure access without vulnerabilities</strong>"
+      },
+      "item_descr3": {
+        "zh": "AES/TLS加密传输与证书/MFA双重认证",
+        "ru": "Шифрование AES/TLS, авторизация через сертификаты/MFA.",
+        "en": "AES/TLS encryption, certificate/MFA authorization."
+      },
+      "item_title4": {
+        "zh": "集中化监控与快速响应",
+        "ru": "Централизованный мониторинг и быстрое реагирование",
+        "en": "<strong>Centralized monitoring and rapid response</strong>"
+      },
+      "item_descr4": {
+        "zh": "告警生成、事件关联与溯源调查",
+        "ru": "Алерты, корреляция событий, расследования.",
+        "en": "Alerts, event correlation, and investigations."
+      },
+      "item_title5": {
+        "zh": "符合IMO、IACS、ISO 27001及NIS2标准",
+        "ru": "Соответствие стандартам IMO, IACS, ISO27001 и NIS2",
+        "en": "<strong>Compliance with IMO, IACS, ISO 27001, and NIS2 standards</strong>"
+      },
+      "item_descr5": {
+        "zh": "满足船级社关于网络分段与日志记录的规范要求",
+        "ru": "Классовые требования по сегментации и логированию .",
+        "en": "Meeting class requirements for segmentation and logging."
+      }
+    },
+    "advantages": {
+      "btitle": {
+        "zh": "客户为何选择我们？",
+        "ru": "<strong>Почему выбирают нас?</strong>",
+        "en": "<strong>Why clients choose us?</strong>"
+      },
+      "item_title1": {
+        "zh": "<strong style=\"color: rgb(255, 255, 255);\">认证设备</strong>",
+        "ru": "Сертифицированное оборудование",
+        "en": "<strong style=\"color: rgb(255, 255, 255);\">Certified Equipment</strong>"
+      },
+      "item_descr1": {
+        "zh": "<span style=\"color: rgb(255, 255, 255);\">符合俄罗斯海事船级社（RMRS）及国际标准要求</span>",
+        "ru": "Соответствие требованиям РМРС и международным стандартам",
+        "en": "<span style=\"color: rgb(255, 255, 255);\">Compliance with RMRS requirements and international standards</span>"
+      },
+      "item_title2": {
+        "zh": "<strong>产品线齐全</strong>",
+        "ru": "Широкий ассортимент",
+        "en": "<strong>Wide range</strong>"
+      },
+      "item_descr2": {
+        "zh": "全方位解决方案",
+        "ru": "Решения для любых задач",
+        "en": "Solutions for any task"
+      },
+      "item_title3": {
+        "zh": "<strong>持久耐用，可靠运行</strong>",
+        "ru": "Долговечность и надежность",
+        "en": "<strong>Durability and reliability</strong>"
+      },
+      "item_descr3": {
+        "zh": "抵御严苛海事环境",
+        "ru": "Устойчивость к агрессивным морским условиям",
+        "en": "Resistance to harsh marine conditions"
+      },
+      "item_title4": {
+        "zh": "技术支持",
+        "ru": "Техническая поддержка",
+        "en": "<strong>Technical support</strong>"
+      },
+      "item_descr4": {
+        "zh": "产品选型与维护支持",
+        "ru": "Помощь в подборе и обслуживании",
+        "en": "Assistance with selection and maintenance"
+      }
+    },
+    "contact": {
+      "title": {
+        "zh": "联系我们",
+        "ru": "Свяжитесь с нами",
+        "en": "Contact us"
+      },
+      "descr": {
+        "zh": "赛博 涅瓦 - <strong>船用与港口不间断电源系统</strong><br><br>电话：<strong> +7 (996) 795-36-09</strong><br>邮箱：<strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>",
+        "ru": "«КИБЕР НЕВА» – комплексные решения по киберустойчивости судовых ИТ- и ОТ-систем.<br><br><br>Телефон:<strong> +7 (996) 795-36-09</strong><br>Email:<strong> </strong><strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>",
+        "en": "\"CYBER NEVA LLC\" – comprehensive cyber resilience solutions for shipboard IT and OT systems.<br><br>Phone:<strong> +7 (996) 795-36-09</strong><br>Email:<strong> </strong><strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>"
+      },
+      "text": {
+        "ru": "Отправляя письмо, я соглашаюсь на обработку персональных данных согласно <a href=\"/privacy\">политике конфиденциальности</a>.",
+        "en": "By sending the email, I consent to the processing of my personal data as described in the <a href=\"/privacy\">privacy policy</a>.",
+        "zh": "发送邮件即表示本人同意依照<a href=\"/privacy\">隐私政策</a>处理个人数据。"
+      },
+      "button1": {
+        "zh": "发送请求",
+        "ru": "Отправить",
+        "en": "Send request"
+      },
+      "placeholder_name": {
+        "zh": "姓名",
+        "ru": "Имя",
+        "en": "Name"
+      },
+      "placeholder_email": {
+        "zh": "邮箱",
+        "ru": "Email",
+        "en": "Email"
+      },
+      "placeholder_phone": {
+        "zh": "+1(000)000-0000",
+        "ru": "Phone",
+        "en": "Phone"
+      },
+      "placeholder_input": {
+        "zh": "公司名称",
+        "ru": "Компания",
+        "en": "Company"
+      }
+    }
+  }
+}

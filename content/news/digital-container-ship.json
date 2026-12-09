@@ -1,0 +1,38 @@
+{
+  "date": "2025-09-18",
+  "translations": {
+    "ru": {
+      "title": "Петробалт и КИБЕР НЕВА представят проект первого в России кибербезопасного \"цифрового\" контейнеровоза на \"НЕВА 2025",
+      "summary": "Первый в России проект морского судна — контейнеровоза нового поколения представят на выставке \"НЕВА 2025\" ООО ПКБ \"Петробалт\" и ООО \"КИБЕР НЕВА\"",
+      "body": "",
+      "image": "/news/892166c02-image.png",
+      "route": "/tpost/digital-container-ship-ru",
+      "source": "https://www.korabel.ru/news/comments/petrobalt_i_kiber_neva_predstavyat_proekt_pervogo_v_rossii_kiberbezopasnogo_cifrovogo_konteynerovoza_na_neva_2025.html",
+      "author": "",
+      "authorUrl": "",
+      "imageAlt": ""
+    },
+    "en": {
+      "title": "Petrobaltic and CYBER NEVA will present the project of Russia's first cybersecure 'digital' container ship at 'NEVA 2025'",
+      "summary": "The first project in Russia of a marine vessel — a new generation container ship will be presented at the 'NEVA 2025' exhibition by LLC PKB 'Petrobaltic' and LLC 'CYBER NEVA'",
+      "body": "",
+      "image": "/news/892166c02-image.png",
+      "route": "/tpost/digital-container-ship-en",
+      "source": "https://www.korabel.ru/news/comments/petrobalt_i_kiber_neva_predstavyat_proekt_pervogo_v_rossii_kiberbezopasnogo_cifrovogo_konteynerovoza_na_neva_2025.html",
+      "author": "",
+      "authorUrl": "",
+      "imageAlt": ""
+    },
+    "zh": {
+      "title": "彼得罗巴尔特公司与赛博涅瓦将在『涅瓦2025』展会上联合发布俄罗斯首艘具备网络安全防护的『数字化』集装箱船项目",
+      "summary": "俄罗斯首艘新一代数字化集装箱船项目将由彼得罗巴尔特海洋工程设计局与赛博涅瓦公司在『涅瓦2025』国际海事展联合发布。",
+      "body": "",
+      "image": "/news/892166c02-image.png",
+      "route": "/tpost/digital-container-ship-zh",
+      "source": "https://www.korabel.ru/news/comments/petrobalt_i_kiber_neva_predstavyat_proekt_pervogo_v_rossii_kiberbezopasnogo_cifrovogo_konteynerovoza_na_neva_2025.html",
+      "author": "",
+      "authorUrl": "",
+      "imageAlt": ""
+    }
+  }
+}

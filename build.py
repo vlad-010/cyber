@@ -1,0 +1,280 @@
+"""Build the multilingual Cyber Neva site using only the Python standard library."""
+from datetime import date, datetime, timezone, timedelta
+from email.utils import format_datetime
+from html import escape, unescape
+import json
+import os
+from pathlib import Path, PurePosixPath
+import re
+import shutil
+import tempfile
+from urllib.parse import quote, urlsplit
+import xml.etree.ElementTree as ET
+
+ROOT = Path(__file__).resolve().parent
+LANGS = ('ru', 'en', 'zh')
+BASE = 'https://cyberneva.ru'
+FEEDS = {'ru': '584469834161', 'en': '870231148441', 'zh': '236944033581'}
+NAMES = {'ru': 'RUS', 'en': 'ENG', 'zh': '中文'}
+NEWS = {'ru': 'Новости компании', 'en': 'Company news', 'zh': '公司新闻'}
+LANG_LABEL = {'ru': 'Язык', 'en': 'Language', 'zh': '语言'}
+SOURCE = {'ru': 'Источник', 'en': 'Source', 'zh': '来源'}
+HOME = {'ru': 'На главную', 'en': 'Home', 'zh': '首页'}
+TOKENS = re.compile(r'\{\{([\w.]+)\}\}')
+
+
+def read_json(path):
+    return json.loads(path.read_text(encoding='utf-8'))
+
+
+def layout(name):
+    return (ROOT / 'layouts' / (name + '.html')).read_text(encoding='utf-8')
+
+
+def render(template, values):
+    return TOKENS.sub(lambda m: values[m[1]], template)
+
+
+def translated(mapping, field, allow_empty=False):
+    if set(mapping) != set(LANGS):
+        raise ValueError(f'{field} must contain ru, en and zh')
+    if not allow_empty and any(not str(v).strip() for v in mapping.values()):
+        raise ValueError(f'Empty translation in {field}')
+    return mapping
+
+
+def path_url(route):
+    return route.rstrip('/') + '/'
+
+
+def plain(markup):
+    return ' '.join(unescape(re.sub('<[^>]+>', ' ', markup)).split())
+
+
+def page_meta(routes, lang, title, description):
+    links = ''.join(f'<link rel="alternate" hreflang="{key}" href="{BASE}{quote(path_url(routes[key]))}">' for key in LANGS)
+    links += f'<link rel="alternate" hreflang="x-default" href="{BASE}{quote(path_url(routes["ru"]))}">'
+    return dict(lang=lang, page_title=escape(title), meta_description=escape(plain(description)),
+                canonical=BASE + quote(path_url(routes[lang])), alternates=links)
+
+
+def write_text(out, name, text):
+    target = out / name
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(text, encoding='utf-8')
+
+
+def article_html(routes, lang, item, home, day=None):
+    image = item.get('image', '')
+    body = item.get('body', '')
+    source = item.get('source', '')
+    author = escape(item.get('author', ''))
+    if author and item.get('authorUrl'):
+        author = f'<a href="{escape(item["authorUrl"])}">{author}</a>'
+    cover = ''
+    if image and image not in body:
+        cover = f'<img class="cover" src="{escape(image)}" alt="{escape(item.get("imageAlt") or item["title"])}">'
+    nav = []
+    for key in LANGS:
+        current = ' aria-current="page"' if key == lang else ''
+        nav.append(f'<a href="{escape(path_url(routes[key]))}" lang="{key}" hreflang="{key}"{current}>{NAMES[key]}</a>')
+    data = page_meta(routes, lang, item['title'], item['summary'])
+    data.update(home=home, back_url=home + ('#news' if day else ''), back_label=NEWS[lang] if day else HOME[lang],
+                language_label=LANG_LABEL[lang], language_links=''.join(nav),
+                date_line=f'<time datetime="{day}">{day}</time>' if day else '',
+                social_image=f'<meta property="og:image" content="{BASE}{escape(image)}">' if image else '',
+                cover=cover, summary='<div class="summary">'+item['summary']+'</div>' if item['summary'] else '',
+                body=body, byline=f'<p class="byline">{author}</p>' if author else '',
+                source=f'<p><a href="{escape(source)}">{SOURCE[lang]} · {escape(urlsplit(source).netloc)}</a></p>' if source else '')
+    return render(layout('article'), data)
+
+
+def migrated_links(s, lang, localized):
+    def replace(m):
+        href = unescape(m[1])
+        u = urlsplit(href)
+        if u.netloc and u.hostname not in ('cyberneva.ru', 'www.cyberneva.ru'):
+            return m[0]
+        if u.scheme and u.scheme not in ('http', 'https'):
+            return m[0]
+        if not href.startswith(('/', 'http://', 'https://')):
+            return m[0]
+        path = u.path.rstrip('/') or '/'
+        if path not in localized:
+            return m[0]
+        route = path_url(localized[path][lang])
+        return 'href="' + escape(route + ('?' + u.query if u.query else '') + ('#' + u.fragment if u.fragment else '')) + '"'
+    return re.sub(r'\bhref="([^"]*)"', replace, s)
+
+
+def news_card(item, day):
+    title = escape(item['title'])
+    image = item.get('image', '')
+    media = f'<img src="{escape(image)}" alt="{escape(item.get("imageAlt") or "")}" loading="lazy">' if image else ''
+    url = escape(path_url(item['route']))
+    return (f'<li><a href="{url}">{media}<time datetime="{day}">{day}</time>'
+            f'<h3>{title}</h3><p>{escape(plain(item["summary"]))}</p></a></li>')
+
+
+def xml(out, name, root):
+    ET.indent(root)
+    write_text(out, name, '<?xml version="1.0" encoding="utf-8"?>\n' + ET.tostring(root, encoding='unicode'))
+
+
+def sitemap(out, name, routes, index=False):
+    root = ET.Element('sitemapindex' if index else 'urlset', xmlns='http://www.sitemaps.org/schemas/sitemap/0.9')
+    for route in routes:
+        elt = ET.SubElement(root, 'sitemap' if index else 'url')
+        ET.SubElement(elt, 'loc').text = BASE + quote(route)
+    xml(out, name, root)
+
+
+def public_assets(out):
+    shutil.copytree(ROOT/'assets', out, dirs_exist_ok=True)
+    write_text(out, 'robots.txt', f'User-agent: *\nDisallow: /members/\nSitemap: {BASE}/sitemap.xml\nSitemap: {BASE}/sitemap-feeds.xml\n')
+    write_text(out, '404.html', '<!doctype html><html lang="ru"><meta charset="utf-8"><title>404 · Cyber Neva</title><h1>404</h1><a href="/">Cyber Neva</a></html>')
+
+
+def language_links(routes, current):
+    links=[]
+    for lang in LANGS:
+        selected=' aria-current="page"' if current==lang else ''
+        links.append(f'<a href="{escape(path_url(routes[lang]))}" hreflang="{lang}" lang="{lang}"{selected}>{NAMES[lang]}</a>')
+    return ''.join(links)
+
+
+def navbar(pages, lang, nav):
+    def links(labels):
+        return ''.join(f'<a href="{path_url(pages[key]["routes"][lang])}">{nav["menu_"+str(number)][lang]}</a>' for key,number in labels)
+    return {
+        'service_links':links([('audit',3),('cyber_defense',4),('incident_management',5),('crew_and_it_team_training',6)]),
+        'product_links':links([('ups',8),('segmentators_gateways',9),('cyber_firewalls',10),('vpn',11),('siem_soc',12),('uba',13)])
+    }
+
+
+def build(out):
+    public_assets(out)
+    pages = {p.stem: read_json(p) for p in sorted((ROOT/'content/pages').glob('*.json'))}
+    nav = read_json(ROOT/'content/navigation.json')
+    ui = read_json(ROOT/'content/interface.json')
+    portal_routes = {'ru':'/members/login','en':'/en/members/login','zh':'/zh/members/login'}
+    localized = {r: page['routes'] for page in pages.values() for r in page['routes'].values()}
+    written = set()
+    def publish(route, text):
+        if not route.startswith('/') or route.startswith('//') or any(x in ('.','..') for x in route.split('/')) or any(x in route for x in ('?','#','\\')):
+            raise ValueError(f'Invalid route: {route}')
+        name = (PurePosixPath(route.lstrip('/'))/'index.html').as_posix()
+        if name in written or (out/name).exists():
+            raise ValueError(f'Duplicate route: {route}')
+        written.add(name)
+        write_text(out,name,text)
+
+    articles = sorted(((p.stem,read_json(p)) for p in (ROOT/'content/news').glob('*.json')), key=lambda v:(v[1]['date'],v[0]), reverse=True)
+    cards = {l:[] for l in LANGS}
+    feed_maps = {l:[] for l in LANGS}
+    rss = {}
+    for lang in LANGS:
+        root = ET.Element('rss',version='2.0')
+        channel = ET.SubElement(root,'channel')
+        for k,v in [('title',NEWS[lang]),('link',BASE+path_url(pages['main']['routes'][lang])),('description',NEWS[lang]),('language',lang)]:
+            ET.SubElement(channel,k).text=v
+        rss[lang]=(root,channel)
+    for key, article in articles:
+        day=article['date']
+        date.fromisoformat(day)
+        items=translated(article['translations'],key)
+        routes={lang:item['route'] for lang,item in items.items()}
+        for field in ('title','summary','route'):
+            translated({lang:item.get(field,'') for lang,item in items.items()},key+'.'+field)
+        # A link-only publication needs a destination. A new article needs content in each language.
+        for lang,item in items.items():
+            if not item.get('body') and not item.get('source') and not article.get('summaryOnly',False):
+                raise ValueError(f'{key}/{lang}: body or source is required')
+            for image in [item.get('image',''), *re.findall(r'<img\b[^>]*\bsrc="([^"]+)"',item.get('body',''))]:
+                if image and (not image.startswith('/') or not (out/image[1:]).is_file()):
+                    raise ValueError(f'{key}/{lang}: missing local image {image}')
+            publish(routes[lang],article_html(routes,lang,item,path_url(pages['main']['routes'][lang]),day))
+            url=path_url(routes[lang])
+            feed_maps[lang].append(url)
+            cards[lang].append(news_card(item,day))
+            node=ET.SubElement(rss[lang][1],'item')
+            when=datetime.combine(date.fromisoformat(day),datetime.min.time(),timezone(timedelta(hours=3)))
+            for k,v in [('title',item['title']),('link',BASE+quote(url)),('guid',BASE+quote(url)),('pubDate',format_datetime(when)),('description',item['summary']+item.get('body',''))]:
+                el=ET.SubElement(node,k)
+                el.text=re.sub(r'(src|href)="(/[^"]*)"',r'\1="'+BASE+r'\2"',v) if k=='description' else v
+            if item.get('image'):
+                img=out/item['image'][1:]
+                ET.SubElement(node,'enclosure',url=BASE+quote(item['image']),length=str(img.stat().st_size),type='image/'+('jpeg' if img.suffix.lower() in ('.jpg','.jpeg') else img.suffix[1:].lower()))
+    for lang,posts in cards.items():
+        sitemap(out,'sitemap-feed-'+FEEDS[lang]+'.xml',feed_maps[lang])
+        xml(out,'rss-feed-'+FEEDS[lang]+'.xml',rss[lang][0])
+    sitemap(out,'sitemap-feeds.xml',['/sitemap-feed-'+id+'.xml' for id in FEEDS.values()],True)
+    redirects=[]
+    for key,page in pages.items():
+        routes=translated(page['routes'],key+'.routes')
+        if 'sections' not in page:
+            items=translated(page['translations'],key+'.translations')
+            for lang,item in items.items():
+                if not all(item.get(f,'').strip() for f in ('title','summary','body')):
+                    raise ValueError(f'{key}/{lang}: title, summary and body are required')
+                publish(routes[lang],article_html(routes,lang,item,path_url(pages['main']['routes'][lang])))
+            continue
+        template=layout(key)
+        fields={section+'.'+k:translated(v,key+'.'+section+'.'+k) for section,values in page['sections'].items() for k,v in values.items()}
+        translated(page['title'],key+'.title')
+        translated(page['description'],key+'.description',allow_empty=True)
+        for lang in LANGS:
+            values={k:migrated_links(v[lang],lang,localized) for k,v in fields.items()}
+            values.update({k:translated(v,k)[lang] for k,v in nav.items()})
+            values.update(page_meta(routes,lang,page['title'][lang],page['description'][lang]))
+            values.update({k:translated(v,k)[lang] for k,v in ui.items()})
+            values.update(navbar(pages,lang,nav))
+            values.update(home=path_url(pages['main']['routes'][lang]), portal=path_url(portal_routes[lang]),
+                          language_links=language_links(routes,lang), stylesheet=key)
+            values['contact_form'] = render(layout('contact'),values)
+            for i,l in enumerate(k for k in LANGS if k!=lang):
+                values['switch_url_'+str(i)]=path_url(routes[l])
+                values['switch_label_'+str(i)]=NAMES[l]
+            if key == 'main':
+                previous = {'ru':'Предыдущая новость','en':'Previous news item','zh':'上一条新闻'}
+                following = {'ru':'Следующая новость','en':'Next news item','zh':'下一条新闻'}
+                values['news_block'] = render(layout('news'), dict(
+                    heading=fields['news.btitle'][lang], cards=''.join(cards[lang]),
+                    previous=previous[lang], next=following[lang]))
+            doc=render(migrated_links(template,lang,localized),values)
+            for old,new in page.get('anchors',{}).get(lang,{}).items():
+                doc=doc.replace('<div id="'+new+'"','<span id="'+old+'"></span><div id="'+new+'"',1)
+            values['content']=doc
+            doc=render(layout('shell'),values)
+            publish(routes[lang],doc)
+            if lang in page.get('legacyPages',{}):
+                old=page['legacyPages'][lang]
+                u=path_url(routes[lang])
+                redirects.append(f'/{old} {u} 301')
+                write_text(out,old,'<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url='+escape(u)+'"><a href="'+escape(u)+'">'+escape(page['title'][lang])+'</a><script>location.replace('+json.dumps(u)+'+location.search+location.hash)</script>')
+    for lang in LANGS:
+        values={k:translated(v,k)[lang] for k,v in {**ui, **nav}.items()}
+        values.update(page_meta(portal_routes,lang,nav['menu_16'][lang],ui['invite'][lang]))
+        values.update(navbar(pages,lang,nav))
+        values.update(home=path_url(pages['main']['routes'][lang]),portal=path_url(portal_routes[lang]),
+                      stylesheet='main',language_links=language_links(portal_routes,lang))
+        values['content']=render(layout('portal'),values)
+        publish(portal_routes[lang],render(layout('shell'),values))
+    for old in ('page71604185.html','page71604197.html'):
+        redirects.append(f'/{old} / 301')
+        write_text(out,old,'<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=/"><a href="/">Cyber Neva</a>')
+    sitemap(out,'sitemap.xml',[path_url(r) for page in pages.values() for r in page['routes'].values()])
+    write_text(out,'_redirects','\n'.join(redirects)+'\n')
+    print(f'{len(pages)} pages, {len(articles)} news items, {len(written)} language routes')
+
+
+if __name__ == '__main__':
+    # A failed validation leaves the currently served build intact.
+    with tempfile.TemporaryDirectory(dir=ROOT,prefix='.build-') as scratch:
+        target=Path(scratch)/'site'
+        target.mkdir()
+        build(target)
+        dist=ROOT/'dist'
+        if dist.exists():
+            os.replace(dist,Path(scratch)/'previous')
+        os.replace(target,dist)

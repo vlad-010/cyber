@@ -1,0 +1,255 @@
+{
+  "routes": {
+    "zh": "/incident_management_cn",
+    "en": "/incident_management_en",
+    "ru": "/incident_management_ru"
+  },
+  "legacyPages": {
+    "zh": "page92253946.html",
+    "en": "page79922046.html",
+    "ru": "page71670895.html"
+  },
+  "anchors": {
+    "zh": {
+      "rec1518393521": "rec1136467716",
+      "rec1518393551": "rec1136467721",
+      "rec1518393561": "rec1136467731",
+      "rec1518393581": "rec1136467741",
+      "rec1518601391": "rec1136467746",
+      "rec1518566561": "rec1136467751"
+    },
+    "en": {
+      "rec1356766731": "rec1136467716",
+      "rec1333501551": "rec1136467721",
+      "rec1333501561": "rec1136467731",
+      "rec1333501581": "rec1136467741",
+      "rec1356766741": "rec1136467746",
+      "rec1356766751": "rec1136467751"
+    },
+    "ru": {}
+  },
+  "title": {
+    "zh": "事件应急管理",
+    "en": "Incident management",
+    "ru": "Инцидент-менеджмент"
+  },
+  "description": {
+    "zh": "攻击取证分析、系统恢复及船级社认证文档编制",
+    "en": "Analysis of attacks, recovery, and documentation for class certification.",
+    "ru": "Разбор атак, восстановление, документация для классов"
+  },
+  "sections": {
+    "hero": {
+      "title": {
+        "zh": "事件应急管理",
+        "en": "Incident management",
+        "ru": "Инцидент-менеджмент"
+      },
+      "descr": {
+        "zh": "攻击取证分析、系统恢复及船级社认证文档编制",
+        "en": "Analysis of attacks, recovery, and documentation for class certification.",
+        "ru": "Разбор атак, восстановление, документация для классов"
+      },
+      "button1": {
+        "zh": "获取咨询",
+        "en": "Get a consultation",
+        "ru": "Получить консультацию"
+      }
+    },
+    "intro": {
+      "title": {
+        "zh": "争分夺秒：将网络安全事件转化为标准化管理流程",
+        "en": "When every second counts: how we turn a cyber incident into a managed process",
+        "ru": "Когда каждая секунда на вес золота: как мы превращаем кибер-инцидент в управляемый процесс"
+      },
+      "text": {
+        "zh": "<div style=\"font-size: 18px;\" data-customstyle=\"yes\">当航运基础设施遭遇网络攻击时，从威胁识别到系统全面恢复直至向船级社提交报告，快速响应至关重要。<br>我们的事件管理服务严格遵循IACS及RMRS规范，提供精准诊断、高效处置及透明化文档记录，最大限度降低运营风险、减少停机时间并控制经济损失。</div>",
+        "en": "<div style=\"font-size: 18px;\" data-customstyle=\"yes\">In the event of a cyber attack on shipping infrastructure, an immediate response is critical — from threat identification to full system recovery and reporting for classification societies. Our incident management service provides accurate diagnosis, effective response, and transparent documentation in strict compliance with IACS and RMRS requirements — minimizing risks, downtime, and financial losses.</div>",
+        "ru": "<div style=\"font-size: 18px;\" data-customstyle=\"yes\">В случае кибератаки на судоходную инфраструктуру критически важен моментальный ответ — от выявления угрозы до полного восстановления систем и оформления отчётности для судовых классов. Наша служба инцидент-менеджмента обеспечивает точную диагностику, эффективную реакцию и прозрачную документацию в строгом соответствии с требованиями IACS и РМРС — минимизируя риски, время простоя и финансовые потери.</div>"
+      }
+    },
+    "services": {
+      "btitle": {
+        "zh": "安装与配置服务涵盖内容",
+        "en": "What the installation and configuration includes",
+        "ru": "Что включает установка и настройка"
+      },
+      "item_title1": {
+        "zh": "攻击取证调查",
+        "en": "Attack investigation",
+        "ru": "Расследование атак<br><br>"
+      },
+      "item_descr1": {
+        "zh": "<ul><li data-list=\"bullet\">日志、网络流量与SIEM事件分析</li><li data-list=\"bullet\">攻击向量识别（钓鱼攻击、横向移动、DDoS等）</li><li data-list=\"bullet\">事件分级响应：灾难级、危急级、一般级</li><li data-list=\"bullet\">数字证据收集（含完整监管链记录）</li></ul>",
+        "en": "<ul><li data-list=\"bullet\">Analysis of logs, network traffic, and SIEM events.</li><li data-list=\"bullet\">Identification of attack vectors (phishing, lateral movement, DDoS, etc.).</li><li data-list=\"bullet\">Incident triage by priority: catastrophic, critical, moderate.</li><li data-list=\"bullet\">Collection of digital evidence with chain of custody.</li></ul>",
+        "ru": "<ul><li data-list=\"bullet\">Анализ логов, сетевого трафика, событий SIEM.</li><li data-list=\"bullet\">Определение векторов проникновения (фишинг, lateral movement, DDoS, др.).</li><li data-list=\"bullet\">Триаж инцидента по приоритету: катастрофический, критический, умеренный.</li><li data-list=\"bullet\">Сбор цифровых доказательств с обеспечением цепочки владения.</li></ul>"
+      },
+      "item_title2": {
+        "zh": "系统恢复",
+        "en": "System recovery",
+        "ru": "Восстановление систем<br><br>"
+      },
+      "item_descr2": {
+        "zh": "<ul><li data-list=\"bullet\">损害控制：隔离受影响节点</li><li data-list=\"bullet\">恶意组件清除与漏洞修复</li><li data-list=\"bullet\">备份恢复——完整性验证及RPO/RTO合规性确认</li><li data-list=\"bullet\">再入侵防护监测与验证</li></ul>",
+        "en": "<ul><li data-list=\"bullet\">Damage control: isolation of affected nodes.</li><li data-list=\"bullet\">Removal of malicious components, vulnerability remediation.</li><li data-list=\"bullet\">Restoration from backups – with verification of integrity and RPO/RTO compliance.</li><li data-list=\"bullet\">Monitoring and verification against re-compromise.</li></ul>",
+        "ru": "<ul><li data-list=\"bullet\">Контроль ущерба: изоляция пострадавших узлов.</li><li data-list=\"bullet\">Удаление вредоносных компонентов, исправление уязвимостей.</li><li data-list=\"bullet\">Восстановление из резервных копий – с проверкой целостности и соответствия RPO/RTO.</li><li data-list=\"bullet\">Мониторинг и проверка на повторную компрометацию.</li></ul>"
+      },
+      "item_title3": {
+        "zh": "文档编制",
+        "en": "Documentation",
+        "ru": "Документирование"
+      },
+      "item_descr3": {
+        "zh": "<ul><li data-list=\"bullet\">全流程操作记录：人员、时间、具体操作内容</li><li data-list=\"bullet\">事件分析报告：根本原因、攻击向量、影响范围、处置方案</li><li data-list=\"bullet\">经验总结与流程优化：基于事件分析的改进措施</li><li data-list=\"bullet\">合规文档编制：满足船级社（IACS、RMRS）及审计机构要求</li></ul>",
+        "en": "<ul><li data-list=\"bullet\">Detailed log of all actions: who, when, what was done.</li><li data-list=\"bullet\">Incident report: causes, attack vector, impact scope, action plan.</li><li data-list=\"bullet\">\"Lessons learned\" analysis and process adjustment.</li><li data-list=\"bullet\">Preparation of documentation for class societies (IACS, RMRS) and auditors.</li></ul>",
+        "ru": "<ul><li data-list=\"bullet\">Подробный лог всех действий: кто, когда, что сделал.</li><li data-list=\"bullet\">Инцидент-отчет: причины, вектор атаки, масштаб воздействия, план действий.</li><li data-list=\"bullet\">Анализ “lessons learned” и корректировка процессов.</li><li data-list=\"bullet\">Подготовка документации для классов (IACS, РМРС) и аудиторов.</li></ul>"
+      }
+    },
+    "results": {
+      "btitle": {
+        "zh": "客户获得成果",
+        "en": "Results for the customer",
+        "ru": "Результаты для заказчика"
+      },
+      "item_title1": {
+        "zh": "及时威胁检测与消除",
+        "en": "<strong>Timely threat detection and elimination</strong>",
+        "ru": "Своевременное обнаружение и ликвидация угроз"
+      },
+      "item_descr1": {
+        "zh": "<ul><li data-list=\"bullet\">平均事件检测时间：攻击发生后1-2小时内</li><li data-list=\"bullet\">快速局部响应：有效遏制威胁扩散</li><li data-list=\"bullet\">损害最小化：显著减少系统停机时间及经济损失</li></ul>",
+        "en": "<ul><li data-list=\"bullet\">Average incident detection time – no more than 1-2 hours after the attack occurs.</li><li data-list=\"bullet\">Rapid, localized response – contains the threat's spread.</li><li data-list=\"bullet\">Reduced damage: minimizes system downtime and financial losses.</li></ul>",
+        "ru": "<ul><li data-list=\"bullet\">Среднее время обнаружения инцидента — не более 1–2 часов после факта атаки.</li><li data-list=\"bullet\">Быстрое локализованное реагирование — сокращение распространения угрозы.</li><li data-list=\"bullet\">Снижение ущерба: минимизация простоев систем и финансовых потерь.</li></ul>"
+      },
+      "item_title2": {
+        "zh": "安全状态全面恢复",
+        "en": "<strong>Complete security restoration</strong>",
+        "ru": "Полное восстановление безопасности"
+      },
+      "item_descr2": {
+        "zh": "<ul><li data-list=\"bullet\">99%系统恢复达标：严格遵循SLA规定的RTO/RPO时限</li><li data-list=\"bullet\">威胁彻底清除：系统洁净度通过验证</li><li data-list=\"bullet\">95%无重复感染：持续监测确认安全状态</li></ul>",
+        "en": "<ul><li data-list=\"bullet\">Up to 99% of systems restored within SLA-defined timelines (RTO/RPO).</li><li data-list=\"bullet\">Threat eradicated – evidenced by clean systems.</li><li data-list=\"bullet\">No re-infection detected in 95% of incidents.</li></ul>",
+        "ru": "<ul><li data-list=\"bullet\">Восстановлено до 99% системы в срок, соответствующий SLA (RTO/RPO).</li><li data-list=\"bullet\">Угроза устранена — свидетельства безопасности в виде чистых систем.</li><li data-list=\"bullet\">Повторных случаев компрометации не зафиксировано в 95 % инцидентов.</li></ul>"
+      },
+      "item_title3": {
+        "zh": "信任度提升与合规认证",
+        "en": "<strong>Enhanced trust and formal compliance</strong>",
+        "ru": "Поднятие уровня доверия и формальной соответствия"
+      },
+      "item_descr3": {
+        "zh": "<ul><li data-list=\"bullet\"><strong>标准化合规报告</strong>：严格遵循IACS与RMRS标准的完整文档体系</li><li data-list=\"bullet\"><strong>无障碍审核验收</strong>：顺利通过船级社检验与审计无保留意见</li><li data-list=\"bullet\"><strong>保险风险优化</strong>：获得保险机构积极认可，享保费优化空间</li></ul>",
+        "en": "<ul><li data-list=\"bullet\">Comprehensive, clear reporting per IACS and RMRS standards with properly prepared documentation.</li><li data-list=\"bullet\">Smooth passage of inspections and audits without remarks.</li><li data-list=\"bullet\">Positive response from insurers – potential reduction in insurance premiums.</li></ul>",
+        "ru": "<ul><li data-list=\"bullet\">Полная и понятная отчетность по стандартам IACS, РМРС с оформленными документами.</li><li data-list=\"bullet\">Быстрое прохождение проверки и аудитных визитов без замечаний.</li><li data-list=\"bullet\">Позитивная реакция страховых компаний — снижение страховых ставок.</li></ul>"
+      },
+      "item_title4": {
+        "zh": "韧性强化与应急就绪",
+        "en": "<strong>Increased resilience and preparedness</strong>",
+        "ru": "Повышение устойчивости и готовности"
+      },
+      "item_descr4": {
+        "zh": "<ul><li data-list=\"bullet\">事后改进方案：重复事件发生率降低40%</li><li data-list=\"bullet\">防御体系强化：基于事件分析新增措施（内部分段、访问规则、备份系统）</li><li data-list=\"bullet\">人员能力建设：威胁识别及响应准备度达80%以上</li></ul>",
+        "en": "<ul><li data-list=\"bullet\">Post-incident recommendations and action plans – reduce repeat incidents by 40%.</li><li data-list=\"bullet\">Strengthened defenses – additional measures implemented after incident analysis: internal segmentation, access rules, backup systems.</li><li data-list=\"bullet\">Personnel training – at least 80% readiness for threat recognition and response.</li></ul>",
+        "ru": "<ul><li data-list=\"bullet\">После инцидента: рекомендации и план действий — уменьшено повторное число инцидентов на 40%.</li><li data-list=\"bullet\">Усиление защитных барьеров – после анализа инцидентов внедрены дополнительные меры: внутренняя сегментация, правила доступа, резервные системы.</li><li data-list=\"bullet\">Обучение персонала — минимум 80% готовности к распознаванию и реагированию.</li></ul>"
+      },
+      "item_title5": {
+        "zh": "经济影响与投资回报",
+        "en": "<strong>Economic impact and ROI</strong>",
+        "ru": "Экономический эффект и ROI"
+      },
+      "item_descr5": {
+        "zh": "<ul><li data-list=\"bullet\">恢复成本优化：通过最短停机及快速响应，客户节省高达30%支出</li><li data-list=\"bullet\">投资回报周期：事件管理投入通常在6-12个月内实现成本回收</li><li data-list=\"bullet\">离岸运营支持：优化远洋作业及海外港口的综合成本</li></ul>",
+        "en": "<ul><li data-list=\"bullet\">By minimizing downtime and enabling rapid response, clients save up to 30% on recovery costs.</li><li data-list=\"bullet\">Investment in incident management typically pays for itself within 6-12 months.</li><li data-list=\"bullet\">Offshore support – cost optimization for operations at sea and in foreign ports.</li></ul>",
+        "ru": "<ul><li data-list=\"bullet\">За счет минимизации простоев и оперативного реагирования клиент экономит до 30% затрат на восстановление.</li><li data-list=\"bullet\">Инвестиции в инцидент-менеджмент окупаются в среднем за 6–12 месяцев.</li><li data-list=\"bullet\">Поддержка в оффшоре — оптимизация затрат при операциях в море и зарубежных портах.</li></ul>"
+      }
+    },
+    "advantages": {
+      "btitle": {
+        "zh": "客户选择我们的理由",
+        "en": "<strong>Why clients choose us?</strong>",
+        "ru": "<strong>Почему выбирают нас?</strong>"
+      },
+      "item_title1": {
+        "zh": "<strong style=\"color: rgb(255, 255, 255);\">认证设备</strong>",
+        "en": "<strong style=\"color: rgb(255, 255, 255);\">Certified Equipment</strong>",
+        "ru": "Сертифицированное оборудование"
+      },
+      "item_descr1": {
+        "zh": "<span style=\"color: rgb(255, 255, 255);\">符合俄罗斯海事船级社（RMRS）及国际标准要求</span>",
+        "en": "<span style=\"color: rgb(255, 255, 255);\">Compliance with RMRS requirements and international standards</span>",
+        "ru": "Соответствие требованиям РМРС и международным стандартам"
+      },
+      "item_title2": {
+        "zh": "<strong>产品线齐全</strong>",
+        "en": "<strong>Wide range</strong>",
+        "ru": "Широкий ассортимент"
+      },
+      "item_descr2": {
+        "zh": "全方位解决方案",
+        "en": "Solutions for any task",
+        "ru": "Решения для любых задач"
+      },
+      "item_title3": {
+        "zh": "<strong>持久耐用，可靠保障</strong>",
+        "en": "<strong>Durability and reliability</strong>",
+        "ru": "Долговечность и надежность"
+      },
+      "item_descr3": {
+        "zh": "抵御严苛海事环境",
+        "en": "Resistance to harsh marine conditions",
+        "ru": "Устойчивость к агрессивным морским условиям"
+      },
+      "item_title4": {
+        "zh": "技术支持",
+        "en": "<strong>Technical support</strong>",
+        "ru": "Техническая поддержка"
+      },
+      "item_descr4": {
+        "zh": "选型与维护支持",
+        "en": "Assistance with selection and maintenance",
+        "ru": "Помощь в подборе и обслуживании"
+      }
+    },
+    "contact": {
+      "title": {
+        "zh": "联系我们",
+        "en": "Contact us",
+        "ru": "Свяжитесь с нами"
+      },
+      "descr": {
+        "zh": "赛博 涅瓦 - <strong>船用与港口不间断电源系统</strong><br><br>电话：<strong> +7 (996) 795-36-09</strong><br>邮箱：<strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>",
+        "en": "\"CYBER NEVA LLC\" – comprehensive cyber resilience solutions for shipboard IT and OT systems.<br><br>Phone:<strong> +7 (996) 795-36-09</strong><br>Email:<strong> </strong><strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>",
+        "ru": "«КИБЕР НЕВА» – комплексные решения по киберустойчивости судовых ИТ- и ОТ-систем.<br><br><br>Телефон:<strong> +7 (996) 795-36-09</strong><br>Email:<strong> </strong><strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>"
+      },
+      "text": {
+        "ru": "Отправляя письмо, я соглашаюсь на обработку персональных данных согласно <a href=\"/privacy\">политике конфиденциальности</a>.",
+        "en": "By sending the email, I consent to the processing of my personal data as described in the <a href=\"/privacy\">privacy policy</a>.",
+        "zh": "发送邮件即表示本人同意依照<a href=\"/privacy\">隐私政策</a>处理个人数据。"
+      },
+      "button1": {
+        "zh": "发送请求",
+        "en": "Send request",
+        "ru": "Отправить"
+      },
+      "placeholder_name": {
+        "zh": "姓名",
+        "en": "Name",
+        "ru": "Имя"
+      },
+      "placeholder_email": {
+        "zh": "邮箱",
+        "en": "Email",
+        "ru": "Email"
+      },
+      "placeholder_phone": {
+        "zh": "+1(000)000-0000",
+        "en": "Phone",
+        "ru": "Phone"
+      },
+      "placeholder_input": {
+        "zh": "公司名称",
+        "en": "Company",
+        "ru": "Компания"
+      }
+    }
+  }
+}

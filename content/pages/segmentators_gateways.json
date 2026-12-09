@@ -1,0 +1,240 @@
+{
+  "routes": {
+    "zh": "/segmentators_gateways_cn",
+    "ru": "/segmentators_gateways_ru",
+    "en": "/segmentators_gateways_en"
+  },
+  "legacyPages": {
+    "zh": "page92254006.html",
+    "ru": "page79834356.html",
+    "en": "page79922206.html"
+  },
+  "anchors": {
+    "zh": {
+      "rec1518394221": "rec1332341221",
+      "rec1518394251": "rec1332341231",
+      "rec1518394261": "rec1332341241",
+      "rec1518394271": "rec1332341251",
+      "rec1518603231": "rec1332341261",
+      "rec1518568401": "rec1332341271"
+    },
+    "ru": {},
+    "en": {
+      "rec1356777891": "rec1332341221",
+      "rec1333503211": "rec1332341231",
+      "rec1333503221": "rec1332341241",
+      "rec1333503231": "rec1332341251",
+      "rec1356777901": "rec1332341261",
+      "rec1356777911": "rec1332341271"
+    }
+  },
+  "title": {
+    "zh": "OT网络分段器与安全网关",
+    "ru": "Сегментаторы и шлюзы OT-сетей",
+    "en": "OT network segmenters and gateways"
+  },
+  "description": {
+    "zh": "用于隔离和过滤IT与OT系统间流量的硬件解决方案，可保护船舶关键基础设施免受未经授权的访问及船载网络内部威胁传播。",
+    "ru": "Аппаратные решения для изоляции и фильтрации трафика между ИТ и ОТ-системами. Защита критической инфраструктуры судна от несанкционированного доступа и распространения угроз внутри бортовой сети.",
+    "en": "Hardware solutions for isolating and filtering traffic between IT and OT systems. Protects the vessel’s critical infrastructure from unauthorized access and internal threat propagation within the onboard network."
+  },
+  "sections": {
+    "hero": {
+      "title": {
+        "zh": "OT网络分段器与安全网关",
+        "ru": "Сегментаторы и шлюзы OT-сетей",
+        "en": "OT network segmenters and gateways"
+      },
+      "descr": {
+        "zh": "用于隔离和过滤IT与OT系统间流量的硬件解决方案，可保护船舶关键基础设施免受未经授权的访问及船载网络内部威胁传播。",
+        "ru": "Аппаратные решения для изоляции и фильтрации трафика между ИТ и ОТ-системами. Защита критической инфраструктуры судна от несанкционированного доступа и распространения угроз внутри бортовой сети.",
+        "en": "Hardware solutions for isolating and filtering traffic between IT and OT systems. Protects the vessel’s critical infrastructure from unauthorized access and internal threat propagation within the onboard network."
+      },
+      "button1": {
+        "zh": "获取咨询",
+        "ru": "Получить консультацию",
+        "en": "Get a consultation"
+      }
+    },
+    "intro": {
+      "title": {
+        "zh": "船舶关键基础设施防护硬件解决方案",
+        "ru": "Аппаратные решения для защиты критической инфраструктуры судна",
+        "en": "Hardware solutions for protecting a vessel's critical infrastructure"
+      },
+      "text": {
+        "zh": "保障运营技术（OT）网络安全已成为现代海事安全的核心要素。我们的解决方案为关键船载系统提供可靠的隔离保护，全面抵御网络威胁。",
+        "ru": "Обеспечение кибербезопасности операционных технологий (ОТ) - ключевой элемент современной морской безопасности. Наши решения обеспечивают надежную изоляцию и защиту критически важных судовых систем от киберугроз.",
+        "en": "Ensuring cybersecurity of Operational Technology (OT) is a key element of modern maritime security. Our solutions provide reliable isolation and protection of critical vessel systems from cyber threats."
+      }
+    },
+    "features": {
+      "btitle": {
+        "zh": "为什么需要进行OT网络分段",
+        "ru": "Почему необходима сегментация OT-сетей?",
+        "en": "<strong>Why is OT network segmentation necessary?</strong>"
+      },
+      "bdescr": {
+        "zh": "现代船舶是复杂的网络物理系统，其导航、发动机控制和货物管理系统与商业及信息网络相互连接。这种互联性带来了特定的安全漏洞：",
+        "ru": "Современное судно представляет собой сложный киберфизический комплекс, где системы навигации, управления двигателем и грузовыми операциями связаны с коммерческими и информационными системами. Это создает уязвимости:",
+        "en": "A modern vessel represents a complex cyber-physical system where navigation, engine control, and cargo management systems are interconnected with commercial and information networks. This creates vulnerabilities:"
+      },
+      "item_title1": {
+        "zh": "关键控制系统面临的网络攻击风险",
+        "ru": "<strong>Риски кибератак на критические системы управления</strong>",
+        "en": "<strong>Risks of cyber attacks on critical control systems</strong>"
+      },
+      "item_descr1": {
+        "zh": "针对主机控制、舵机或货物系统的定向攻击，可能导致船舶完全或部分失控，直接危及海上安全。",
+        "ru": "Попытки целенаправленного воздействия на системы управления главным двигателем, рулевым устройством или грузовыми операциями, которые могут привести к полной или частичной потере управляемости судном, создавая прямую угрозу безопасности мореплавания.",
+        "en": "Targeted attacks on main engine control, steering gear, or cargo systems can lead to full or partial loss of vessel control, posing a direct threat to maritime safety."
+      },
+      "item_title2": {
+        "zh": "船舶控制系统未授权访问",
+        "ru": "<strong>Несанкционированный доступ к системам управления судном</strong>",
+        "en": "<strong>Unauthorized access to vessel control systems</strong>"
+      },
+      "item_descr2": {
+        "zh": "入侵者可能利用网络基础设施漏洞掌控关键系统，导致设备参数被篡改、数据遭操纵以及正常运行中断。",
+        "ru": "Нарушители могут получить контроль над критически важными системами через уязвимости в сетевой инфраструктуре, что способно привести к изменению рабочих параметров оборудования, манипуляциям с данными и нарушению штатной эксплуатации.",
+        "en": "Intruders can gain control of critical systems through network infrastructure vulnerabilities, potentially leading to altered equipment parameters, data manipulation, and disruption of normal operations."
+      },
+      "item_title3": {
+        "zh": "网络间恶意软件传播",
+        "ru": "<strong>Распространение вредоносного ПО между сетями</strong>",
+        "en": "<strong>Malware propagation between networks</strong>"
+      },
+      "item_descr3": {
+        "zh": "IT与OT网络间缺乏分段隔离，将导致恶意软件从办公系统扩散至运营技术网络，可能引发设备故障与流程中断。",
+        "ru": "Отсутствие сегментации между ИТ- и ОТ-сетями facilitates перемещение вредоносных программ из офисных систем в технологические, что может вызвать сбои в работе оборудования и нарушение производственных процессов.",
+        "en": "Lack of segmentation between IT and OT networks facilitates the spread of malware from office systems to operational technology, potentially causing equipment failures and disruption of processes."
+      },
+      "item_title4": {
+        "zh": "未符合国际规范（IMO、IACS、RMRS）要求",
+        "ru": "<strong>Нарушение требований международных регуляторов (IMO, IACS, РМРС)</strong>",
+        "en": "<strong>Non-compliance with international regulations (IMO, IACS, RMRS)</strong>"
+      },
+      "item_descr4": {
+        "zh": "未能满足现行网络安全标准将导致法律追责、经济处罚、港口扣船以及船级证书可能被暂停。",
+        "ru": "Несоответствие действующим стандартам кибербезопасности ведет к юридической ответственности, финансовым санкциям, задержкам судов в портах и возможной приостановке действия классификационных сертификатов.",
+        "en": "Failure to meet current cybersecurity standards leads to legal liability, financial penalties, vessel detentions in ports, and potential suspension of class certificates."
+      }
+    },
+    "equipment": {
+      "btitle": {
+        "zh": "我们的解决方案",
+        "ru": "Наши решения",
+        "en": "Our solutions"
+      },
+      "item_title1": {
+        "zh": "网络分段器",
+        "ru": "<strong>Сегментаторы сетей</strong>",
+        "en": "<strong>Network segmenters</strong>"
+      },
+      "item_descr1": {
+        "zh": "<ul><li data-list=\"bullet\">关键OT系统与船舶通用网络隔离</li><li data-list=\"bullet\">网段间流量管控</li><li data-list=\"bullet\">符合IMO MSC.428(98)决议要求</li><li data-list=\"bullet\">支持工业协议（Modbus TCP、Profinet、OPC UA)</li></ul><br><div class=\"quill-table__wrapper\"><table class=\"quill-table__table\"><colgroup><col width=\"50.00%\"><col width=\"50.00%\"></colgroup><tbody><tr data-row=\"1\"><td class=\"quill-table__cell\" data-row=\"1\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"1\" data-cell=\"1\" data-rowspan=\"1\" data-colspan=\"1\"><strong>参数</strong></p></td><td class=\"quill-table__cell\" data-row=\"1\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"1\" data-cell=\"2\" data-rowspan=\"1\" data-colspan=\"1\">分段器</p></td></tr><tr data-row=\"2\"><td class=\"quill-table__cell\" data-row=\"2\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"2\" data-cell=\"1\" data-rowspan=\"1\" data-colspan=\"1\"><strong>协议支持 </strong></p></td><td class=\"quill-table__cell\" data-row=\"2\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"2\" data-cell=\"2\" data-rowspan=\"1\" data-colspan=\"1\">Modbus TCP, OPC UA, Profinet</p></td></tr><tr data-row=\"3\"><td class=\"quill-table__cell\" data-row=\"3\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"3\" data-cell=\"1\" data-rowspan=\"1\" data-colspan=\"1\"><strong>处理速度 </strong></p></td><td class=\"quill-table__cell\" data-row=\"3\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"3\" data-cell=\"2\" data-rowspan=\"1\" data-colspan=\"1\">Up to 10 Gbit/s</p></td></tr><tr data-row=\"4\"><td class=\"quill-table__cell\" data-row=\"4\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"4\" data-cell=\"1\" data-rowspan=\"1\" data-colspan=\"1\"><strong>延迟</strong></p></td><td class=\"quill-table__cell\" data-row=\"4\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"4\" data-cell=\"2\" data-rowspan=\"1\" data-colspan=\"1\">&lt;10 μs</p></td></tr><tr data-row=\"5\"><td class=\"quill-table__cell\" data-row=\"5\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"5\" data-cell=\"1\" data-rowspan=\"1\" data-colspan=\"1\"><strong>操作温度 </strong></p></td><td class=\"quill-table__cell\" data-row=\"5\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"5\" data-cell=\"2\" data-rowspan=\"1\" data-colspan=\"1\">-25°C to +70°C</p></td></tr><tr data-row=\"6\"><td class=\"quill-table__cell\" data-row=\"6\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"6\" data-cell=\"1\" data-rowspan=\"1\" data-colspan=\"1\"><strong>认证</strong></p></td><td class=\"quill-table__cell\" data-row=\"6\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"6\" data-cell=\"2\" data-rowspan=\"1\" data-colspan=\"1\">DNV GL, ABS, RMRS</p></td></tr></tbody></table></div>",
+        "ru": "<ul><li data-list=\"bullet\">Изоляция критических OT-систем от общесудовых сетей</li><li data-list=\"bullet\">Контроль трафика между сегментами сети</li><li data-list=\"bullet\">Соответствие требованиям IMO MSC.428(98)</li><li data-list=\"bullet\">Поддержка промышленных протоколов (Modbus TCP, Profinet, OPC UA)</li></ul><br><div class=\"quill-table__wrapper\"><table class=\"quill-table__table\"><colgroup><col width=\"49.80%\"><col width=\"40.00%\"></colgroup><tbody><tr data-row=\"1\"><td class=\"quill-table__cell\" data-row=\"1\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"1\" data-cell=\"1\" data-rowspan=\"1\" data-colspan=\"1\">Параметр</p></td><td class=\"quill-table__cell\" data-row=\"1\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"1\" data-cell=\"2\" data-rowspan=\"1\" data-colspan=\"1\">Сегментаторы</p></td></tr><tr data-row=\"2\"><td class=\"quill-table__cell\" data-row=\"2\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"2\" data-cell=\"1\" data-rowspan=\"1\" data-colspan=\"1\"><strong>Поддержка протоколов</strong></p></td><td class=\"quill-table__cell\" data-row=\"2\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"2\" data-cell=\"2\" data-rowspan=\"1\" data-colspan=\"1\">Modbus TCP, OPC UA, Profinet</p></td></tr><tr data-row=\"3\"><td class=\"quill-table__cell\" data-row=\"3\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"3\" data-cell=\"1\" data-rowspan=\"1\" data-colspan=\"1\"><strong>Скорость обработки</strong></p></td><td class=\"quill-table__cell\" data-row=\"3\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"3\" data-cell=\"2\" data-rowspan=\"1\" data-colspan=\"1\">До 10 Гбит/с</p></td></tr><tr data-row=\"4\"><td class=\"quill-table__cell\" data-row=\"4\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"4\" data-cell=\"1\" data-rowspan=\"1\" data-colspan=\"1\"><strong>Задержка</strong></p></td><td class=\"quill-table__cell\" data-row=\"4\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"4\" data-cell=\"2\" data-rowspan=\"1\" data-colspan=\"1\">&lt;10 мкс</p></td></tr><tr data-row=\"5\"><td class=\"quill-table__cell\" data-row=\"5\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"5\" data-cell=\"1\" data-rowspan=\"1\" data-colspan=\"1\"><strong>Температура работы</strong></p></td><td class=\"quill-table__cell\" data-row=\"5\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"5\" data-cell=\"2\" data-rowspan=\"1\" data-colspan=\"1\">-25°C до +70°C</p></td></tr><tr data-row=\"6\"><td class=\"quill-table__cell\" data-row=\"6\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"6\" data-cell=\"1\" data-rowspan=\"1\" data-colspan=\"1\"><strong>Сертификация</strong></p></td><td class=\"quill-table__cell\" data-row=\"6\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"6\" data-cell=\"2\" data-rowspan=\"1\" data-colspan=\"1\">DNV GL, ABS, RMRS</p></td></tr></tbody></table></div>",
+        "en": "<ul><li data-list=\"bullet\">Isolation of critical OT systems from general vessel networks</li><li data-list=\"bullet\">Traffic control between network segments</li><li data-list=\"bullet\">Compliance with IMO MSC.428(98) requirements</li><li data-list=\"bullet\">Support for industrial protocols (Modbus TCP, Profinet, OPC UA)</li></ul><br><div class=\"quill-table__wrapper\"><table class=\"quill-table__table\"><colgroup><col width=\"57.40%\"><col width=\"42.40%\"></colgroup><tbody><tr data-row=\"1\"><td class=\"quill-table__cell\" data-row=\"1\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"1\" data-cell=\"1\" data-rowspan=\"1\" data-colspan=\"1\">Parameter</p></td><td class=\"quill-table__cell\" data-row=\"1\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"1\" data-cell=\"2\" data-rowspan=\"1\" data-colspan=\"1\">Segmenters</p></td></tr><tr data-row=\"2\"><td class=\"quill-table__cell\" data-row=\"2\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"2\" data-cell=\"1\" data-rowspan=\"1\" data-colspan=\"1\"><strong>Protocol support </strong></p></td><td class=\"quill-table__cell\" data-row=\"2\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"2\" data-cell=\"2\" data-rowspan=\"1\" data-colspan=\"1\">Modbus TCP, OPC UA, Profinet</p></td></tr><tr data-row=\"3\"><td class=\"quill-table__cell\" data-row=\"3\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"3\" data-cell=\"1\" data-rowspan=\"1\" data-colspan=\"1\"><strong>Processing speed </strong></p></td><td class=\"quill-table__cell\" data-row=\"3\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"3\" data-cell=\"2\" data-rowspan=\"1\" data-colspan=\"1\">Up to 10 Gbit/s</p></td></tr><tr data-row=\"4\"><td class=\"quill-table__cell\" data-row=\"4\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"4\" data-cell=\"1\" data-rowspan=\"1\" data-colspan=\"1\"><strong>Latency</strong></p></td><td class=\"quill-table__cell\" data-row=\"4\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"4\" data-cell=\"2\" data-rowspan=\"1\" data-colspan=\"1\">&lt;10 μs</p></td></tr><tr data-row=\"5\"><td class=\"quill-table__cell\" data-row=\"5\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"5\" data-cell=\"1\" data-rowspan=\"1\" data-colspan=\"1\"><strong>Operating temp </strong></p></td><td class=\"quill-table__cell\" data-row=\"5\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"5\" data-cell=\"2\" data-rowspan=\"1\" data-colspan=\"1\">-25°C to +70°C</p></td></tr><tr data-row=\"6\"><td class=\"quill-table__cell\" data-row=\"6\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"6\" data-cell=\"1\" data-rowspan=\"1\" data-colspan=\"1\"><strong>Certification</strong></p></td><td class=\"quill-table__cell\" data-row=\"6\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"6\" data-cell=\"2\" data-rowspan=\"1\" data-colspan=\"1\">DNV GL, ABS, RMRS</p></td></tr></tbody></table></div>"
+      },
+      "item_title2": {
+        "zh": "受保护的OT/IT网关",
+        "ru": "<strong>Защищенные шлюзы OT/IT</strong>",
+        "en": "<strong>Protected OT/IT gateways</strong>"
+      },
+      "item_descr2": {
+        "zh": "<ul><li data-list=\"bullet\">流量过滤与深度检测</li><li data-list=\"bullet\">工业协议转换</li><li data-list=\"bullet\">协议级网络威胁防护</li><li data-list=\"bullet\">通信信道冗余备份</li></ul><br><div class=\"quill-table__wrapper\"><table class=\"quill-table__table\"><colgroup><col width=\"50.00%\"><col width=\"50.00%\"></colgroup><tbody><tr data-row=\"1\"><td class=\"quill-table__cell\" data-row=\"1\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"1\" data-cell=\"1\" data-rowspan=\"1\" data-colspan=\"1\"><strong>参数</strong></p></td><td class=\"quill-table__cell\" data-row=\"1\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"1\" data-cell=\"3\" data-rowspan=\"1\" data-colspan=\"1\">Segmenters</p></td></tr><tr data-row=\"2\"><td class=\"quill-table__cell\" data-row=\"2\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"2\" data-cell=\"1\" data-rowspan=\"1\" data-colspan=\"1\"><strong>协议支持</strong></p></td><td class=\"quill-table__cell\" data-row=\"2\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"2\" data-cell=\"3\" data-rowspan=\"1\" data-colspan=\"1\">TCP/IP, UDP,</p><p class=\"quill-table__cell-line\" data-row=\"2\" data-cell=\"3\" data-rowspan=\"1\" data-colspan=\"1\">HTTP/HTTPS</p></td></tr><tr data-row=\"3\"><td class=\"quill-table__cell\" data-row=\"3\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"3\" data-cell=\"1\" data-rowspan=\"1\" data-colspan=\"1\"><strong>处理速度</strong></p></td><td class=\"quill-table__cell\" data-row=\"3\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"3\" data-cell=\"3\" data-rowspan=\"1\" data-colspan=\"1\">Up to 5 Gbit/s</p></td></tr><tr data-row=\"4\"><td class=\"quill-table__cell\" data-row=\"4\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"4\" data-cell=\"1\" data-rowspan=\"1\" data-colspan=\"1\"><strong>延迟</strong></p></td><td class=\"quill-table__cell\" data-row=\"4\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"4\" data-cell=\"3\" data-rowspan=\"1\" data-colspan=\"1\">&lt;100 μs</p></td></tr><tr data-row=\"5\"><td class=\"quill-table__cell\" data-row=\"5\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"5\" data-cell=\"1\" data-rowspan=\"1\" data-colspan=\"1\"><strong>操作温度</strong></p></td><td class=\"quill-table__cell\" data-row=\"5\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"5\" data-cell=\"3\" data-rowspan=\"1\" data-colspan=\"1\">0°C tо +60°C</p></td></tr><tr data-row=\"6\"><td class=\"quill-table__cell\" data-row=\"6\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"6\" data-cell=\"1\" data-rowspan=\"1\" data-colspan=\"1\"><strong>认证</strong></p></td><td class=\"quill-table__cell\" data-row=\"6\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"6\" data-cell=\"3\" data-rowspan=\"1\" data-colspan=\"1\">DNV GL, ABS, RMRS</p></td></tr></tbody></table></div>",
+        "ru": "<ul><li data-list=\"bullet\">Фильтрация и инспекция трафика</li><li data-list=\"bullet\">Преобразование промышленных протоколов</li><li data-list=\"bullet\">Защита от киберугроз на уровне протоколов</li><li data-list=\"bullet\">Резервирование каналов связи</li></ul><br><br><div class=\"quill-table__wrapper\"><table class=\"quill-table__table\"><colgroup><col width=\"56.80%\"><col width=\"42.40%\"></colgroup><tbody><tr data-row=\"1\"><td class=\"quill-table__cell\" data-row=\"1\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"1\" data-cell=\"1\" data-rowspan=\"1\" data-colspan=\"1\">Параметр</p></td><td class=\"quill-table__cell\" data-row=\"1\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"1\" data-cell=\"3\" data-rowspan=\"1\" data-colspan=\"1\">Шлюзы</p></td></tr><tr data-row=\"2\"><td class=\"quill-table__cell\" data-row=\"2\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"2\" data-cell=\"1\" data-rowspan=\"1\" data-colspan=\"1\"><strong>Поддержка протоколов</strong></p></td><td class=\"quill-table__cell\" data-row=\"2\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"2\" data-cell=\"3\" data-rowspan=\"1\" data-colspan=\"1\">TCP/IP, UDP, </p><p class=\"quill-table__cell-line\" data-row=\"2\" data-cell=\"3\" data-rowspan=\"1\" data-colspan=\"1\"><span class=\"ql-cursor\">﻿</span>HTTP/HTTPS</p></td></tr><tr data-row=\"3\"><td class=\"quill-table__cell\" data-row=\"3\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"3\" data-cell=\"1\" data-rowspan=\"1\" data-colspan=\"1\"><strong>Скорость обработки</strong></p></td><td class=\"quill-table__cell\" data-row=\"3\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"3\" data-cell=\"3\" data-rowspan=\"1\" data-colspan=\"1\">До 5 Гбит/с</p></td></tr><tr data-row=\"4\"><td class=\"quill-table__cell\" data-row=\"4\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"4\" data-cell=\"1\" data-rowspan=\"1\" data-colspan=\"1\"><strong>Задержка</strong></p></td><td class=\"quill-table__cell\" data-row=\"4\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"4\" data-cell=\"3\" data-rowspan=\"1\" data-colspan=\"1\">&lt;100 мкс</p></td></tr><tr data-row=\"5\"><td class=\"quill-table__cell\" data-row=\"5\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"5\" data-cell=\"1\" data-rowspan=\"1\" data-colspan=\"1\"><strong>Температура работы</strong></p></td><td class=\"quill-table__cell\" data-row=\"5\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"5\" data-cell=\"3\" data-rowspan=\"1\" data-colspan=\"1\">0°C до +60°C</p></td></tr><tr data-row=\"6\"><td class=\"quill-table__cell\" data-row=\"6\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"6\" data-cell=\"1\" data-rowspan=\"1\" data-colspan=\"1\"><strong>Сертификация</strong></p></td><td class=\"quill-table__cell\" data-row=\"6\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"6\" data-cell=\"3\" data-rowspan=\"1\" data-colspan=\"1\">DNV GL, ABS, RMRS</p></td></tr></tbody></table></div>",
+        "en": "<ul><li data-list=\"bullet\">Traffic filtering and inspection</li><li data-list=\"bullet\">Industrial protocol conversion</li><li data-list=\"bullet\">Protocol-level cyber threat protection</li><li data-list=\"bullet\">Communication channel redundancy</li></ul><br><div class=\"quill-table__wrapper\"><table class=\"quill-table__table\"><colgroup><col width=\"57.40%\"><col width=\"42.40%\"></colgroup><tbody><tr data-row=\"1\"><td class=\"quill-table__cell\" data-row=\"1\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"1\" data-cell=\"1\" data-rowspan=\"1\" data-colspan=\"1\">Parameter</p></td><td class=\"quill-table__cell\" data-row=\"1\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"1\" data-cell=\"3\" data-rowspan=\"1\" data-colspan=\"1\">Segmenters</p></td></tr><tr data-row=\"2\"><td class=\"quill-table__cell\" data-row=\"2\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"2\" data-cell=\"1\" data-rowspan=\"1\" data-colspan=\"1\"><strong>Protocol support</strong></p></td><td class=\"quill-table__cell\" data-row=\"2\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"2\" data-cell=\"3\" data-rowspan=\"1\" data-colspan=\"1\">TCP/IP, UDP,</p><p class=\"quill-table__cell-line\" data-row=\"2\" data-cell=\"3\" data-rowspan=\"1\" data-colspan=\"1\">HTTP/HTTPS</p></td></tr><tr data-row=\"3\"><td class=\"quill-table__cell\" data-row=\"3\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"3\" data-cell=\"1\" data-rowspan=\"1\" data-colspan=\"1\"><strong>Processing speed</strong></p></td><td class=\"quill-table__cell\" data-row=\"3\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"3\" data-cell=\"3\" data-rowspan=\"1\" data-colspan=\"1\">Up to 5 Gbit/s</p></td></tr><tr data-row=\"4\"><td class=\"quill-table__cell\" data-row=\"4\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"4\" data-cell=\"1\" data-rowspan=\"1\" data-colspan=\"1\"><strong>Latency</strong></p></td><td class=\"quill-table__cell\" data-row=\"4\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"4\" data-cell=\"3\" data-rowspan=\"1\" data-colspan=\"1\">&lt;100 μs</p></td></tr><tr data-row=\"5\"><td class=\"quill-table__cell\" data-row=\"5\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"5\" data-cell=\"1\" data-rowspan=\"1\" data-colspan=\"1\"><strong>Operating temp</strong></p></td><td class=\"quill-table__cell\" data-row=\"5\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"5\" data-cell=\"3\" data-rowspan=\"1\" data-colspan=\"1\">0°C до +60°C</p></td></tr><tr data-row=\"6\"><td class=\"quill-table__cell\" data-row=\"6\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"6\" data-cell=\"1\" data-rowspan=\"1\" data-colspan=\"1\"><strong>Certification</strong></p></td><td class=\"quill-table__cell\" data-row=\"6\" rowspan=\"1\" colspan=\"1\"><p class=\"quill-table__cell-line\" data-row=\"6\" data-cell=\"3\" data-rowspan=\"1\" data-colspan=\"1\">DNV GL, ABS, RMRS</p></td></tr></tbody></table></div>"
+      }
+    },
+    "advantages": {
+      "btitle": {
+        "zh": "客户为何选择我们？",
+        "ru": "<strong>Почему выбирают нас?</strong>",
+        "en": "<strong>Why clients choose us?</strong>"
+      },
+      "item_title1": {
+        "zh": "<strong style=\"color: rgb(255, 255, 255);\">认证设备</strong>",
+        "ru": "Сертифицированное оборудование",
+        "en": "<strong style=\"color: rgb(255, 255, 255);\">Certified Equipment</strong>"
+      },
+      "item_descr1": {
+        "zh": "<span style=\"color: rgb(255, 255, 255);\">符合俄罗斯海事船级社（RMRS）及国际标准要求</span>",
+        "ru": "Соответствие требованиям РМРС и международным стандартам",
+        "en": "<span style=\"color: rgb(255, 255, 255);\">Compliance with RMRS requirements and international standards</span>"
+      },
+      "item_title2": {
+        "zh": "<strong>产品系列齐全</strong>",
+        "ru": "Широкий ассортимент",
+        "en": "<strong>Wide range</strong>"
+      },
+      "item_descr2": {
+        "zh": "全方位解决方案",
+        "ru": "Решения для любых задач",
+        "en": "Solutions for any task"
+      },
+      "item_title3": {
+        "zh": "<strong>持久耐用，可靠保障</strong>",
+        "ru": "Долговечность и надежность",
+        "en": "<strong>Durability and reliability</strong>"
+      },
+      "item_descr3": {
+        "zh": "抵御严苛海事环境",
+        "ru": "Устойчивость к агрессивным морским условиям",
+        "en": "Resistance to harsh marine conditions"
+      },
+      "item_title4": {
+        "zh": "技术支持",
+        "ru": "Техническая поддержка",
+        "en": "<strong>Technical support</strong>"
+      },
+      "item_descr4": {
+        "zh": "选型与维护支持",
+        "ru": "Помощь в подборе и обслуживании",
+        "en": "Assistance with selection and maintenance"
+      }
+    },
+    "contact": {
+      "title": {
+        "zh": "联系我们",
+        "ru": "Свяжитесь с нами",
+        "en": "Contact us"
+      },
+      "descr": {
+        "zh": "赛博 涅瓦 - <strong>船用与港口不间断电源系统</strong><br><br>电话：<strong> +7 (996) 795-36-09</strong><br>邮箱：<strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>",
+        "ru": "«КИБЕР НЕВА» – системы бесперебойного питания для морских и портовых систем! <br><br><br>Телефон:<strong> +7 (996) 795-36-09</strong><br>Email:<strong> </strong><strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>",
+        "en": "\"CYBER NEVA LLC\" – comprehensive cyber resilience solutions for shipboard IT and OT systems.<br><br>Phone:<strong> +7 (996) 795-36-09</strong><br>Email:<strong> </strong><strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>"
+      },
+      "text": {
+        "ru": "Отправляя письмо, я соглашаюсь на обработку персональных данных согласно <a href=\"/privacy\">политике конфиденциальности</a>.",
+        "en": "By sending the email, I consent to the processing of my personal data as described in the <a href=\"/privacy\">privacy policy</a>.",
+        "zh": "发送邮件即表示本人同意依照<a href=\"/privacy\">隐私政策</a>处理个人数据。"
+      },
+      "button1": {
+        "zh": "发送请求",
+        "ru": "Отправить",
+        "en": "Send request"
+      },
+      "placeholder_name": {
+        "zh": "姓名",
+        "ru": "Имя",
+        "en": "Name"
+      },
+      "placeholder_email": {
+        "zh": "邮箱",
+        "ru": "Email",
+        "en": "Email"
+      },
+      "placeholder_phone": {
+        "zh": "+1(000)000-0000",
+        "ru": "Phone",
+        "en": "Phone"
+      },
+      "placeholder_input": {
+        "zh": "公司名称",
+        "ru": "Компания",
+        "en": "Company"
+      }
+    }
+  }
+}

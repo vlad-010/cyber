@@ -1,0 +1,245 @@
+{
+  "routes": {
+    "zh": "/integration_it_ot_cn",
+    "ru": "/integration_it_ot_ru",
+    "en": "/integration_it_ot_en"
+  },
+  "legacyPages": {
+    "zh": "page92253966.html",
+    "ru": "page72026975.html",
+    "en": "page79922066.html"
+  },
+  "anchors": {
+    "zh": {
+      "rec1518393771": "rec1150159571",
+      "rec1518393801": "rec1150159576",
+      "rec1518393811": "rec1150159581",
+      "rec1518393831": "rec1150159591",
+      "rec1518601891": "rec1150159596",
+      "rec1518567411": "rec1150159601"
+    },
+    "ru": {},
+    "en": {
+      "rec1356770201": "rec1150159571",
+      "rec1333501721": "rec1150159576",
+      "rec1333501731": "rec1150159581",
+      "rec1333501751": "rec1150159591",
+      "rec1356770211": "rec1150159596",
+      "rec1356770221": "rec1150159601"
+    }
+  },
+  "title": {
+    "zh": "船东IT/OT系统集成",
+    "ru": "Интеграция с ИТ/ОТ системами судовладельца",
+    "en": "Integration with shipowner's IT/OT systems"
+  },
+  "description": {
+    "zh": "培训演练、钓鱼模拟与资格认证",
+    "ru": "Тренинги, фишинг-симуляции, сертификация",
+    "en": "Training, phishing simulations, certification"
+  },
+  "sections": {
+    "hero": {
+      "title": {
+        "zh": "船东IT/OT系统集成",
+        "ru": "Интеграция с ИТ/ОТ системами судовладельца",
+        "en": "Integration with shipowner's IT/OT systems"
+      },
+      "descr": {
+        "zh": "培训演练、钓鱼模拟与资格认证",
+        "ru": "Работа с судостроителями и проектными бюро",
+        "en": "Training, phishing simulations, certification"
+      },
+      "button1": {
+        "zh": "获取咨询",
+        "ru": "Получить консультацию",
+        "en": "Get a consultation"
+      }
+    },
+    "intro": {
+      "title": {
+        "zh": "船载IT与OT系统：安全保障集成",
+        "ru": "ИТ и ОТ на борту: интеграция с гарантией безопасности",
+        "en": "IT and OT onboard: integration with security guarantee"
+      },
+      "text": {
+        "zh": "<div style=\"font-size: 18px;\" data-customstyle=\"yes\">我司专注于为船东提供信息技术（IT）与运营技术（OT）系统的全面集成解决方案。我们构建统一的数字空间，确保船舶与岸基基础设施之间的安全数据交换，从而实现业务流程优化、提升船队管理透明度并降低运营成本。我们的解决方案包括：<br><ul><li data-list=\"bullet\">安全通信通道部署（VPN、卫星系统）</li><li data-list=\"bullet\">ERP、CRM等企业级系统对接</li><li data-list=\"bullet\">物联网设备与实时监测系统接入</li><li data-list=\"bullet\">多源数据整合至统一分析平台</li></ul></div>",
+        "ru": "<div style=\"font-size: 18px;\" data-customstyle=\"yes\">Наша компания специализируется на комплексной интеграции информационных (ИТ) и операционных (ОТ) систем судовладельцев. Мы создаем единое цифровое пространство, обеспечивая безопасный обмен данными между судном и береговой инфраструктурой. Это позволяет оптимизировать бизнес-процессы, повысить прозрачность управления флотом и снизить операционные затраты. Наши решения включают:<br><ul><li data-list=\"bullet\">Внедрение защищенных каналов связи (VPN, спутниковые системы).</li><li data-list=\"bullet\">Интеграцию с ERP, CRM и другими корпоративными системами.</li><li data-list=\"bullet\">Подключение IoT-устройств и систем мониторинга в реальном времени.</li><li data-list=\"bullet\">Объединение разрозненных данных в единую аналитическую платформу</li></ul></div>",
+        "en": "<div style=\"font-size: 18px;\" data-customstyle=\"yes\">Our company specializes in the comprehensive integration of Information Technology (IT) and Operational Technology (OT) systems for shipowners. We create a unified digital space, ensuring secure data exchange between vessels and shore-based infrastructure. This enables optimization of business processes, increases fleet management transparency, and reduces operational costs. Our solutions include:<br><ul><li data-list=\"bullet\">Implementation of secure communication channels (VPN, satellite systems).</li><li data-list=\"bullet\">Integration with ERP, CRM, and other corporate systems.</li><li data-list=\"bullet\">Connection of IoT devices and real-time monitoring systems.</li><li data-list=\"bullet\">Consolidation of disparate data into a unified analytical platform.</li></ul></div>"
+      }
+    },
+    "services": {
+      "btitle": {
+        "zh": "IT/OT系统集成可实现",
+        "ru": "Интеграция с ИТ/ОТ системами позволяет",
+        "en": "Integration with IT/OT systems enables"
+      },
+      "item_title1": {
+        "zh": "自动化报告生成与船队管理<br><br>",
+        "ru": "Автоматизировать отчетность и управление флотом.",
+        "en": "<strong>Automation of reporting and fleet management.</strong>"
+      },
+      "item_descr1": {
+        "zh": "告别无休止的Excel表格与邮件报告。我们的集成系统可在统一管理中心自动采集、整合并分析来自所有船舶与岸基系统的数据。",
+        "ru": "Забудьте о бесконечных Excel-таблицах и рассылках отчетов по email. Наша система интеграции автоматически собирает, систематизирует и анализирует данные со всех судов и береговых систем в едином центре управления.",
+        "en": "Forget endless Excel spreadsheets and emailing reports. Our integration system automatically collects, organizes, and analyzes data from all vessels and shore-based systems in a single management center."
+      },
+      "item_title2": {
+        "zh": "生产力提升——通过消除人工操作环节实现",
+        "ru": "Увеличить производительность за счет исключения ручных операций.",
+        "en": "<strong>Increased productivity by eliminating manual operations.</strong>"
+      },
+      "item_descr2": {
+        "zh": "手动数据录入、重复处理及跨部门协调——这些隐性时间成本正大量消耗专业人员的精力。我们的集成解决方案彻底消除工作流中的『机械性重复』环节。",
+        "ru": "Ручной ввод данных, их повторная обработка и согласование между подразделениями — это скрытые и огромные затраты времени ваших специалистов. Наша интеграция устраняет «рутину» из рабочих процессов.",
+        "en": "Manual data entry, re-processing, and inter-departmental coordination are hidden yet massive time costs for your specialists. Our integration removes \"routine\" from workflows."
+      },
+      "item_title3": {
+        "zh": "运营中断与紧急事件风险降低<br><br>",
+        "ru": "Снизить риски простоев и аварийных ситуаций",
+        "en": "<strong>Reduced risk of downtime and emergency situations.</strong>"
+      },
+      "item_descr3": {
+        "zh": "告别『被动维修』的工作模式。我们的解决方案助您实现预测性维护——在故障发生前精准预判并主动干预。",
+        "ru": "Перестайте работать по принципу «реактивного ремонта». Наши решения помогают внедрить предиктивный подход (predictive maintenance), который предугадывает проблемы до их возникновения.",
+        "en": "Stop working on the principle of \"reactive repairs.\" Our solutions help implement a predictive maintenance approach that anticipates problems before they occur."
+      }
+    },
+    "results": {
+      "btitle": {
+        "zh": "为何需要此项解决方案？",
+        "ru": "Зачем это нужно?",
+        "en": "Why is this needed?"
+      },
+      "item_title1": {
+        "zh": "统一信息空间的构建",
+        "ru": "Создание единого информационного пространства",
+        "en": "<strong>Creation of a unified information space</strong>"
+      },
+      "item_descr1": {
+        "zh": "集成船载系统（船舶自动化、遥测、导航设备）与岸基平台（ERP、CRM、规划系统）的数据，可实现全业务流程的端到端透明化管控。",
+        "ru": "Объединение данных судовых систем (судовая автоматика, телеметрия, навигационное оборудование) и береговых платформ (ERP, CRM, системы планирования) обеспечивает сквозную видимость всех операционных процессов.",
+        "en": "Integrating data from shipboard systems (vessel automation, telemetry, navigation equipment) and shore-based platforms (ERP, CRM, planning systems) provides end-to-end visibility of all operational processes."
+      },
+      "item_title2": {
+        "zh": "运营效率提升",
+        "ru": "Повышение операционной эффективности",
+        "en": "<strong>Increased operational efficiency</strong>"
+      },
+      "item_descr2": {
+        "zh": "通过自动化报告采集与整合、消除常规操作及最小化人为干预，实现资源利用最优化与运营成本削减。",
+        "ru": "Автоматизация сбора и консолидации отчетности, устранение рутинных операций и минимизация человеческого фактора позволяют оптимизировать использование ресурсов и сократить операционные издержки.",
+        "en": "Automating the collection and consolidation of reporting, eliminating routine operations, and minimizing the human factor optimize resource utilization and reduce operational costs."
+      },
+      "item_title3": {
+        "zh": "预测性分析实施",
+        "ru": "Внедрение предиктивной аналитики",
+        "en": "<strong>Implementation of predictive analytics</strong>"
+      },
+      "item_descr3": {
+        "zh": "全面实时数据分析推动维护模式从被动响应向预测性维护转型，有效降低紧急状况与非计划停机的风险。",
+        "ru": "Комплексный анализ данных в реальном времени позволяет перейти от реактивного обслуживания к прогнозному техническому обслуживанию, сокращая риски аварийных ситуаций и незапланированных простоев.",
+        "en": "Comprehensive real-time data analysis enables a shift from reactive maintenance to predictive maintenance, reducing the risks of emergency situations and unplanned downtime."
+      },
+      "item_title4": {
+        "zh": "确保符合国际标准",
+        "ru": "Обеспечение соответствия международным стандартам",
+        "en": "<strong>Ensuring compliance with international standards</strong>"
+      },
+      "item_descr4": {
+        "zh": "系统集成有效满足IMO、IACS及RMRS等监管机构在数据采集、报告规范与网络安全方面的合规要求。",
+        "ru": "Интеграция способствует выполнению требований таких регуляторов, как IMO, IACS и РМРС, в части сбора данных, отчетности и кибербезопасности.",
+        "en": "Integration facilitates compliance with the requirements of regulators such as IMO, IACS, and RMRS regarding data collection, reporting, and cybersecurity."
+      }
+    },
+    "advantages": {
+      "btitle": {
+        "zh": "客户为何选择我们？",
+        "ru": "<strong>Почему выбирают нас?</strong>",
+        "en": "<strong>Why clients choose us?</strong>"
+      },
+      "item_title1": {
+        "zh": "<strong style=\"color: rgb(255, 255, 255);\">认证设备</strong>",
+        "ru": "Сертифицированное оборудование",
+        "en": "<strong style=\"color: rgb(255, 255, 255);\">Certified Equipment</strong>"
+      },
+      "item_descr1": {
+        "zh": "<span style=\"color: rgb(255, 255, 255);\">符合俄罗斯海事船级社（RMRS）及国际标准要求</span>",
+        "ru": "Соответствие требованиям РМРС и международным стандартам",
+        "en": "<span style=\"color: rgb(255, 255, 255);\">Compliance with RMRS requirements and international standards</span>"
+      },
+      "item_title2": {
+        "zh": "<strong>产品系列齐全</strong>",
+        "ru": "Широкий ассортимент",
+        "en": "<strong>Wide range</strong>"
+      },
+      "item_descr2": {
+        "zh": "全方位解决方案",
+        "ru": "Решения для любых задач",
+        "en": "Solutions for any task"
+      },
+      "item_title3": {
+        "zh": "<strong>持久耐用，可靠保障</strong>",
+        "ru": "Долговечность и надежность",
+        "en": "<strong>Durability and reliability</strong>"
+      },
+      "item_descr3": {
+        "zh": "抵御严苛海事环境",
+        "ru": "Устойчивость к агрессивным морским условиям",
+        "en": "Resistance to harsh marine conditions"
+      },
+      "item_title4": {
+        "zh": "技术支持",
+        "ru": "Техническая поддержка",
+        "en": "<strong>Technical support</strong>"
+      },
+      "item_descr4": {
+        "zh": "选型与维护支持",
+        "ru": "Помощь в подборе и обслуживании",
+        "en": "Assistance with selection and maintenance"
+      }
+    },
+    "contact": {
+      "title": {
+        "zh": "联系我们",
+        "ru": "Свяжитесь с нами",
+        "en": "Contact us"
+      },
+      "descr": {
+        "zh": "赛博 涅瓦 - <strong>船用与港口不间断电源系统</strong><br><br>电话：<strong> +7 (996) 795-36-09</strong><br>邮箱：<strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>",
+        "ru": "«КИБЕР НЕВА» – комплексные решения по киберустойчивости судовых ИТ- и ОТ-систем.<br><br><br>Телефон:<strong> +7 (996) 795-36-09</strong><br>Email:<strong> </strong><strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>",
+        "en": "\"CYBER NEVA LLC\" – comprehensive cyber resilience solutions for shipboard IT and OT systems.<br><br>Phone:<strong> +7 (996) 795-36-09</strong><br>Email:<strong> </strong><strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>"
+      },
+      "text": {
+        "ru": "Отправляя письмо, я соглашаюсь на обработку персональных данных согласно <a href=\"/privacy\">политике конфиденциальности</a>.",
+        "en": "By sending the email, I consent to the processing of my personal data as described in the <a href=\"/privacy\">privacy policy</a>.",
+        "zh": "发送邮件即表示本人同意依照<a href=\"/privacy\">隐私政策</a>处理个人数据。"
+      },
+      "button1": {
+        "zh": "发送请求",
+        "ru": "Отправить",
+        "en": "Send request"
+      },
+      "placeholder_name": {
+        "zh": "姓名",
+        "ru": "Имя",
+        "en": "Name"
+      },
+      "placeholder_email": {
+        "zh": "邮箱",
+        "ru": "Email",
+        "en": "Email"
+      },
+      "placeholder_phone": {
+        "zh": "+1(000)000-0000",
+        "ru": "Phone",
+        "en": "Phone"
+      },
+      "placeholder_input": {
+        "zh": "公司名称",
+        "ru": "Компания",
+        "en": "Company"
+      }
+    }
+  }
+}

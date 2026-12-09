@@ -1,0 +1,368 @@
+{
+  "routes": {
+    "en": "/main_en",
+    "zh": "/main_cn",
+    "ru": "/"
+  },
+  "legacyPages": {
+    "en": "page79912046.html",
+    "zh": "page92253696.html",
+    "ru": "page67007789.html"
+  },
+  "anchors": {
+    "en": {
+      "rec1333368271": "rec957041526",
+      "rec1333831471": "rec1333529061",
+      "rec1333368291": "rec1036602156",
+      "rec1333368301": "rec1026270331",
+      "rec1333368311": "rec1036607631",
+      "rec1333368321": "rec1036620431",
+      "rec1333368331": "rec1036612036",
+      "rec1333368341": "rec1124471931",
+      "rec1333368351": "rec1036615276"
+    },
+    "zh": {
+      "rec1518389751": "rec957041526",
+      "rec1518389761": "rec1333529061",
+      "rec1518389771": "rec1036602156",
+      "rec1518389781": "rec1026270331",
+      "rec1518389791": "rec1036607631",
+      "rec1518389801": "rec1036620431",
+      "rec1518389811": "rec1036612036",
+      "rec1518389821": "rec1124471931",
+      "rec1518389831": "rec1036615276"
+    },
+    "ru": {}
+  },
+  "title": {
+    "en": "CyberNeva",
+    "zh": "赛博 涅瓦",
+    "ru": "КИБЕР НЕВА"
+  },
+  "description": {
+    "en": "Protection of shipboard IT and OT systems in accordance with international standards IMO, IACS, and RMRS. Audit, implementation, and ongoing support.",
+    "zh": "依据国际海事组织（IMO）、国际船级社协会（IACS）及俄罗斯海事船级社（RMRS）标准，为船舶信息技术（IT）与运营技术（OT）系统提供全面保护，涵盖系统审计、方案实施与持续技术支持。",
+    "ru": "Комплексная кибербезопасность судов и судовых систем "
+  },
+  "sections": {
+    "hero": {
+      "title": {
+        "en": "Comprehensive Cybersecurity for Vessels and Maritime lnfrastructure",
+        "zh": "船舶与海事基础设施综合网络安全防护",
+        "ru": "Комплексная кибербезопасность судов и морской инфраструктуры"
+      },
+      "descr": {
+        "en": "Protection of shipboard IT and OT systems in accordance with international standards IMO, IACS, and RMRS. Audit, implementation, and ongoing support.",
+        "zh": "依据国际海事组织（IMO）、国际船级社协会（IACS）及俄罗斯海事船级社（RMRS）标准，为船舶信息技术（IT）与运营技术（OT）系统提供全面保护，涵盖系统审计、方案实施与持续技术支持。",
+        "ru": "Защита ИТ и ОТ-систем судов в соответствии с международными стандартами IMO, IACS, РМРС. Аудит, внедрение, сопровождение."
+      },
+      "item_title1": {
+        "en": "Cyber risk audit &amp; Assessment",
+        "zh": "网络风险审计与评估",
+        "ru": "Аудит и оценка киберрисков"
+      },
+      "item_descr1": {
+        "en": "Analysis of shipboard systems, vulnerability identification, recommendations",
+        "zh": "船舶系统分析、漏洞识别与整改建议",
+        "ru": "Анализ судовых систем, поиск уязвимостей, рекомендации"
+      },
+      "item_title2": {
+        "en": "Implementation of Solutions &amp; Equipment",
+        "zh": "解决方案与设备实施",
+        "ru": "Внедрение решений и оборудования"
+      },
+      "item_descr2": {
+        "en": "IT/OT segmentation, firewalls, gateways, SIEM, monitoring",
+        "zh": "IT/OT网络分段、防火墙、安全网关、SIEM系统与安全监控",
+        "ru": "IT/OT-сегментация, firewall, шлюзы, SIEM, мониторинг"
+      },
+      "item_title3": {
+        "en": "Support &amp; Maintenance",
+        "zh": "支持与维护服务",
+        "ru": "Поддержка и сопровождение"
+      },
+      "item_descr3": {
+        "en": "Incident response, crew training, 24/7",
+        "zh": "事件应急响应、船员培训与7×24小时运维支持",
+        "ru": "Реагирование на инциденты, обучение экипажа, 24/7"
+      },
+      "button1": {
+        "en": "Request a consultation",
+        "zh": "申请咨询",
+        "ru": "Получить консультацию"
+      },
+      "button2": {
+        "en": "Client portal",
+        "zh": "客户专区",
+        "ru": "Личный кабинет"
+      },
+      "title_mobile": {
+        "en": "Comprehensive Cybersecurity for Vessels and Maritime lnfrastructure",
+        "zh": "船舶与海事基础设施综合网络安全防护<br><br>",
+        "ru": "Комплексная кибербезопасность судов и морской инфраструктуры"
+      }
+    },
+    "intro": {
+      "title": {
+        "en": "We combine expertise in shipbuilding and cybersecurity to create solutions that protect the fleet today and meet tomorrow’s requirements.",
+        "zh": "我们融合船舶制造与网络安全领域的专业经验，打造既能护航当今船队安全，亦能满足未来需求的解决方案。",
+        "ru": "Мы объединяем экспертизу в судостроении и кибербезопасности, создавая решения, которые защищают флот сегодня и соответствуют требованиям завтрашнего дня."
+      },
+      "descr": {
+        "en": "We apply international best practices, adapting them to the real operation of shipboard systems—from navigation and power to internal networks and communication terminals.<br>Each solution is designed with IMO, IACS, and RMRS standards in mind and is validated not only through technical testing but also through on-board operation.<br>For us, cybersecurity is not merely protection against threats; it is a fundamental element of reliability, class compliance, and digital trust in the maritime sector.",
+        "zh": "我们运用国际最佳实践，并将其适配于船舶系统的实际运行环境——涵盖从导航、动力到内部网络与通信终端等全领域。<br>每个解决方案均遵循IMO、IACS和RMRS标准设计，不仅通过技术测试验证，更经过实船运营考验。<br>对我们而言，网络安全不仅是防范威胁，更是构建海事领域可靠性、合规性与数字信任的基石。",
+        "ru": "Мы используем лучшие международные практики, адаптируя их под реальную работу судовых систем — от навигации и энергетики до внутренних сетей и терминалов связи.<br>Каждое решение создаётся с учётом стандартов IMO, IACS, РМРС и проходит испытание не только технической проверкой, но и эксплуатацией на борту.<br>Для нас кибербезопасность — это не просто защита от угроз, а обязательный элемент надёжности, соответствия классу и цифрового доверия в морской отрасли."
+      }
+    },
+    "services": {
+      "item_title1": {
+        "en": "<a href=\"/audit_en\" class=\"t-card__link\" id=\"cardtitle1_1333368301\" aria-labelledby=\"cardtitle1_1333368301 cardbtn1_1333368301\">\nCyber Risk Audit &amp; Assessment\n</a>",
+        "zh": "<a href=\"/audit_cn\" class=\"t-card__link\" id=\"cardtitle1_1518389781\" aria-labelledby=\"cardtitle1_1518389781 cardbtn1_1518389781\">\n网络风险审计与评估\n</a>",
+        "ru": "<a href=\"/audit_ru\" class=\"t-card__link\" id=\"cardtitle1_1026270331\" aria-labelledby=\"cardtitle1_1026270331 cardbtn1_1026270331\">\nАудит и оценка киберрисков\n</a>"
+      },
+      "item_descr1": {
+        "en": "Asset inventory, vulnerabilities, hardening roadmap",
+        "zh": "资产清点、漏洞识别与加固路线图",
+        "ru": "Инвентаризация, уязвимости, план повышения защищенности"
+      },
+      "item_title2": {
+        "en": "<a href=\"/cyber_defense_en\" class=\"t-card__link\" id=\"cardtitle2_1333368301\" aria-labelledby=\"cardtitle2_1333368301 cardbtn2_1333368301\">\nDeployment of Cybersecurity Systems\n</a>",
+        "zh": "<a href=\"/cyber_defense_cn\" class=\"t-card__link\" id=\"cardtitle2_1518389781\" aria-labelledby=\"cardtitle2_1518389781 cardbtn2_1518389781\">\n网络安全系统部署\n</a>",
+        "ru": "<a href=\"/cyber_defense_ru\" class=\"t-card__link\" id=\"cardtitle2_1026270331\" aria-labelledby=\"cardtitle2_1026270331 cardbtn2_1026270331\">\nВнедрение систем киберзащиты\n</a>"
+      },
+      "item_descr2": {
+        "en": "Firewall, DPI, сегментаторы, VPN, SIEM",
+        "zh": "防火墙、深度包检测(DPI)、网络分段器、虚拟专用网络(VPN)与安全信息事件管理(SIEM)系统",
+        "ru": "Firewall, DPI, сегментаторы, VPN, SIEM"
+      },
+      "item_title3": {
+        "en": "<a href=\"/incident_management_en\" class=\"t-card__link\" id=\"cardtitle3_1333368301\" aria-labelledby=\"cardtitle3_1333368301 cardbtn3_1333368301\">\nIncident Management\n</a>",
+        "zh": "<a href=\"/incident_management_cn\" class=\"t-card__link\" id=\"cardtitle3_1518389781\" aria-labelledby=\"cardtitle3_1518389781 cardbtn3_1518389781\">\n事件应急管理\n</a>",
+        "ru": "<a href=\"/incident_management_ru\" class=\"t-card__link\" id=\"cardtitle3_1026270331\" aria-labelledby=\"cardtitle3_1026270331 cardbtn3_1026270331\">\nИнцидент-менеджмент\n</a>"
+      },
+      "item_descr3": {
+        "en": "Attack forensics, recovery, class documentation",
+        "zh": "攻击取证分析、系统恢复与船级社合规文档",
+        "ru": "Разбор атак, восстановление, документация для классов"
+      },
+      "item_title4": {
+        "en": "<a href=\"/crew_and_it_team_training_en\" class=\"t-card__link\" id=\"cardtitle4_1333368301\" aria-labelledby=\"cardtitle4_1333368301 cardbtn4_1333368301\">\nCrew &amp; IT Team Training\n</a>",
+        "zh": "<a href=\"/crew_and_it_team_training_cn\" class=\"t-card__link\" id=\"cardtitle4_1518389781\" aria-labelledby=\"cardtitle4_1518389781 cardbtn4_1518389781\">\n船员与IT团队培训\n</a>",
+        "ru": "<a href=\"/crew_and_it_team_training_ru\" class=\"t-card__link\" id=\"cardtitle4_1026270331\" aria-labelledby=\"cardtitle4_1026270331 cardbtn4_1026270331\">\nОбучение экипажа и ИТ-команд\n</a>"
+      },
+      "item_descr4": {
+        "en": "Workshops, phishing simulations, certification",
+        "zh": "专项培训、钓鱼攻击模拟与资格认证",
+        "ru": "Тренинги, фишинг-симуляции, сертификация"
+      },
+      "item_title5": {
+        "en": "<a href=\"/integration_it_ot_en\" class=\"t-card__link\" id=\"cardtitle5_1333368301\" aria-labelledby=\"cardtitle5_1333368301 cardbtn5_1333368301\">\nIntegration with the shipowner’s IT/OT systems<br><br> </a>",
+        "zh": "<a href=\"/integration_it_ot_cn\" class=\"t-card__link\" id=\"cardtitle5_1518389781\" aria-labelledby=\"cardtitle5_1518389781 cardbtn5_1518389781\">\n船东IT/OT系统集成\n</a>",
+        "ru": "<a href=\"/integration_it_ot_ru\" class=\"t-card__link\" id=\"cardtitle5_1026270331\" aria-labelledby=\"cardtitle5_1026270331 cardbtn5_1026270331\">\nИнтеграция с ИТ/ОТ системами судовладельца\n</a>"
+      },
+      "item_descr5": {
+        "en": "Collaboration with shipbuilders and design bureaus",
+        "zh": "与造船厂及设计院合作",
+        "ru": "Работа с судостроителями и проектными бюро"
+      },
+      "item_title6": {
+        "en": "<a href=\"/monitoring_en\" class=\"t-card__link\" id=\"cardtitle6_1333368301\" aria-labelledby=\"cardtitle6_1333368301 cardbtn6_1333368301\">\n24/7 Support &amp; Monitoring\n</a>",
+        "zh": "<a href=\"/monitoring_cn\" class=\"t-card__link\" id=\"cardtitle6_1518389781\" aria-labelledby=\"cardtitle6_1518389781 cardbtn6_1518389781\">\n7×24小时支持与监控服务\n</a>",
+        "ru": "<a href=\"/monitoring_ru\" class=\"t-card__link\" id=\"cardtitle6_1026270331\" aria-labelledby=\"cardtitle6_1026270331 cardbtn6_1026270331\">\nСопровождение и мониторинг 24/7\n</a>"
+      },
+      "item_descr6": {
+        "en": "Event monitoring, updates, reporting",
+        "zh": "安全事件监控、系统更新与合规报告",
+        "ru": "Контроль событий, обновления, отчётность"
+      },
+      "button1": {
+        "en": "Learn more",
+        "zh": "了解更多",
+        "ru": "Подробнее"
+      },
+      "button2": {
+        "en": "Learn more",
+        "zh": "了解更多",
+        "ru": "Подробнее"
+      },
+      "button3": {
+        "en": "Learn more",
+        "zh": "了解更多",
+        "ru": "Подробнее"
+      },
+      "button4": {
+        "en": "Learn more",
+        "zh": "了解更多",
+        "ru": "Подробнее"
+      },
+      "button5": {
+        "en": "Learn more",
+        "zh": "了解更多",
+        "ru": "Подробнее"
+      },
+      "button6": {
+        "en": "Learn more",
+        "zh": "了解更多",
+        "ru": "Подробнее"
+      }
+    },
+    "equipment": {
+      "btitle": {
+        "en": "Software-Hardware Solutions",
+        "zh": "软件硬件一体化解决方案",
+        "ru": "Программно-аппаратные решения"
+      },
+      "item_title1": {
+        "en": "<a href=\"/ups_en\" class=\"t-card__link\" id=\"cardtitle_1333368311\" aria-labelledby=\"cardtitle_1333368311 cardbtn_1333368311\"> <strong>Marine Uninterruptible Power Supplies (UPS)</strong> </a>",
+        "zh": "<a href=\"/ups_cn\" class=\"t-card__link\" id=\"cardtitle_1518389791\" aria-labelledby=\"cardtitle_1518389791 cardbtn_1518389791\">\n船用不间断电源(UPS)\n</a>",
+        "ru": "<a href=\"/ups_ru\" class=\"t-card__link\" id=\"cardtitle_1036607631\" aria-labelledby=\"cardtitle_1036607631 cardbtn_1036607631\"> <strong>Источники бесперебойного питания (ИБП) морского исполнения </strong> </a>"
+      },
+      "item_descr1": {
+        "en": "Reliable uninterruptible power supplies adapted for marine operating conditions. Provide backup power to critical shipboard systems—navigation, communications, and control. Hold RMRS and RRR certifications.",
+        "zh": "专为海事环境设计的可靠不间断电源，为船舶关键系统（包括导航、通信与控制）提供备用电力，并持有俄罗斯海事船级社（RMRS）及俄罗斯船级社（RRR）认证。",
+        "ru": "Надёжные источники бесперебойного питания, адаптированные под морские условия эксплуатации. Обеспечивают резервное питание критических судовых систем — навигации, связи, управления. Поддерживают сертификаты РМРС и РРР."
+      },
+      "item_title2": {
+        "en": "<a href=\"/segmentators_gateways_en\" class=\"t-card__link\" id=\"cardtitle_1333368311\" aria-labelledby=\"cardtitle_1333368311 cardbtn_1333368311\"> <strong>OT Network Segmenters &amp; Gateways</strong> </a>",
+        "zh": "<a href=\"/segmentators_gateways_cn\" class=\"t-card__link\" id=\"cardtitle_1518389791\" aria-labelledby=\"cardtitle_1518389791 cardbtn_1518389791\">\nOT网络分段器与安全网关\n</a>",
+        "ru": "<a href=\"/segmentators_gateways_ru\" class=\"t-card__link\" id=\"cardtitle_1036607631\" aria-labelledby=\"cardtitle_1036607631 cardbtn_1036607631\">\nСегментаторы и шлюзы OT-сетей\n</a>"
+      },
+      "item_descr2": {
+        "en": "Hardware solutions for isolating and filtering traffic between IT and OT systems. Protect the vessel’s critical infrastructure from unauthorized access and the lateral spread of threats within the onboard network.",
+        "zh": "用于隔离和过滤IT与OT系统间流量的硬件解决方案，可保护船舶关键基础设施免受未经授权的访问及船载网络内部威胁的横向传播。<br><br>",
+        "ru": "Аппаратные решения для изоляции и фильтрации трафика между ИТ и ОТ-системами. Защита критической инфраструктуры судна от несанкционированного доступа и распространения угроз внутри бортовой сети."
+      },
+      "item_title3": {
+        "en": "<a href=\"/cyber_firewalls_en\" class=\"t-card__link\" id=\"cardtitle_1333368311\" aria-labelledby=\"cardtitle_1333368311 cardbtn_1333368311\"> <strong>Cyber Firewalls (Certified)</strong> </a>",
+        "zh": "<a href=\"/cyber_firewalls_cn\" class=\"t-card__link\" id=\"cardtitle_1518389791\" aria-labelledby=\"cardtitle_1518389791 cardbtn_1518389791\">\n认证级船用防火墙\n</a>",
+        "ru": "<a href=\"/cyber_firewalls_ru\" class=\"t-card__link\" id=\"cardtitle_1036607631\" aria-labelledby=\"cardtitle_1036607631 cardbtn_1036607631\">\nКиберфайерволы (сертифицированные)\n</a>"
+      },
+      "item_descr3": {
+        "en": "Marine-grade, industrial network firewalls. Deep traffic filtering, DPI, access control, and logging. Suitable for shipboard operation; compliant with IACS UR E26/E27 and RMRS requirements.",
+        "zh": "船用工业级网络防火墙，具备深度流量过滤、深度包检测(DPI)、访问控制及日志记录功能，适用于船舶作业环境，符合IACS UR E26/E27统一规范和俄罗斯海事船级社(RMRS)要求。",
+        "ru": "Морские сетевые экраны промышленного уровня. Глубокая фильтрация трафика, DPI, контроль доступа и журналирование. Подходят для эксплуатации на судах, соответствуют требованиям IACS UR E26/E27 и РМРС."
+      },
+      "item_title4": {
+        "en": "<a href=\"/vpn_en\" class=\"t-card__link\" id=\"cardtitle_1333368311\" aria-labelledby=\"cardtitle_1333368311 cardbtn_1333368311\"> <strong>VPN &amp; Secure Remote Access</strong> </a>",
+        "zh": "<a href=\"/vpn_cn\" class=\"t-card__link\" id=\"cardtitle_1518389791\" aria-labelledby=\"cardtitle_1518389791 cardbtn_1518389791\">\nVPN与安全远程接入\n</a>",
+        "ru": "<a href=\"/vpn_ru\" class=\"t-card__link\" id=\"cardtitle_1036607631\" aria-labelledby=\"cardtitle_1036607631 cardbtn_1036607631\">\nVPN и защищённый удалённый доступ\n</a>"
+      },
+      "item_descr4": {
+        "en": "Secure communication channels for vessel servicing and remote operations. Used to connect from shore to navigation and technical systems without risk of data leakage or tampering.",
+        "zh": "为船舶维护与远程操作提供安全通信信道，实现从岸基对导航及技术系统的无风险连接，杜绝数据泄露或篡改。<br><br>",
+        "ru": "Безопасные каналы связи для обслуживания судов и удалённого управления. Используются для подключения с берега к навигационным и техническим системам без риска утечки или вмешательства."
+      },
+      "item_title5": {
+        "en": "<a href=\"/siem_soc_en\" class=\"t-card__link\" id=\"cardtitle_1333368311\" aria-labelledby=\"cardtitle_1333368311 cardbtn_1333368311\"> <strong>Turnkey SIEM / SOC Services</strong> </a>",
+        "zh": "<a href=\"/siem_soc_cn\" class=\"t-card__link\" id=\"cardtitle_1518389791\" aria-labelledby=\"cardtitle_1518389791 cardbtn_1518389791\">\n全托管式SIEM/SOC服务\n</a>",
+        "ru": "<a href=\"/siem_soc_ru\" class=\"t-card__link\" id=\"cardtitle_1036607631\" aria-labelledby=\"cardtitle_1036607631 cardbtn_1036607631\">\nSIEM / SOC-сервисы под ключ\n</a>"
+      },
+      "item_descr5": {
+        "en": "Centralized log collection, event analysis, and incident response. Options: on-prem deployments and a 24/7 cloud SOC. Help achieve compliance with CYBER class notations and IMO/IACS standards.",
+        "zh": "集中式日志采集、事件分析与应急响应。提供本地化部署与7×24小时云端SOC监测两种方案，助力船舶满足CYBER船级符号及IMO/IACS标准合规要求。",
+        "ru": "Централизованный сбор логов, анализ событий и реагирование на инциденты. Варианты: локальные установки и облачный SOC 24/7. Помогают соответствовать требованиям CYBER-классов и стандартов IMO/IACS."
+      },
+      "item_title6": {
+        "en": "<a href=\"/uba_en\" class=\"t-card__link\" id=\"cardtitle_1333368311\" aria-labelledby=\"cardtitle_1333368311 cardbtn_1333368311\"> <strong>UBA &amp; Behavioral Analytics</strong> </a>",
+        "zh": "<a href=\"/uba_cn\" class=\"t-card__link\" id=\"cardtitle_1518389791\" aria-labelledby=\"cardtitle_1518389791 cardbtn_1518389791\">\n用户行为分析(UBA)与行为分析\n</a>",
+        "ru": "<a href=\"/uba_ru\" class=\"t-card__link\" id=\"cardtitle_1036607631\" aria-labelledby=\"cardtitle_1036607631 cardbtn_1036607631\">\nUBA и поведенческий аудит\n</a>"
+      },
+      "item_descr6": {
+        "en": "Systems for analyzing user and crew behavior. Detect anomalies, deviations from standard procedures, and attempted unauthorized access. An effective tool for identifying insider threats.",
+        "zh": "用户及船员行为分析系统，可精准检测异常活动、标准操作偏差及未授权访问企图，是识别内部威胁的有效工具。<br><br>",
+        "ru": "Системы анализа поведения пользователей и экипажа. Обнаружение аномалий, отклонений от штатных действий, попыток несанкционированного доступа. Эффективный инструмент выявления внутренних угроз."
+      },
+      "button1": {
+        "en": "Learn more",
+        "zh": "了解更多",
+        "ru": "Подробнее"
+      },
+      "button2": {
+        "en": "Learn more",
+        "zh": "了解更多",
+        "ru": "Подробнее"
+      },
+      "button3": {
+        "en": "Learn more",
+        "zh": "了解更多",
+        "ru": "Подробнее"
+      },
+      "button4": {
+        "en": "Learn more",
+        "zh": "了解更多",
+        "ru": "Подробнее"
+      },
+      "button5": {
+        "en": "Learn more",
+        "zh": "了解更多",
+        "ru": "Подробнее"
+      },
+      "button6": {
+        "en": "Learn more",
+        "zh": "了解更多",
+        "ru": "Подробнее"
+      }
+    },
+    "partners": {
+      "btitle": {
+        "en": "Partners",
+        "zh": "合作伙伴",
+        "ru": "Наши партнеры"
+      }
+    },
+    "news": {
+      "btitle": {
+        "en": "Company news",
+        "zh": "企业动态",
+        "ru": "Новости компании"
+      }
+    },
+    "contact": {
+      "title": {
+        "en": "<strong>Contacts</strong>",
+        "zh": "联系我们",
+        "ru": "Наши контакты"
+      },
+      "descr": {
+        "en": "<br><br>Phone:<strong> +7 (996) 795-36-09</strong><br>Email:<strong> </strong><strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>",
+        "zh": "<br><br>电话：<strong> +7 (996) 795-36-09</strong><br>邮箱：<strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>",
+        "ru": "<br><br>Телефон:<strong> +7 (996) 795-36-09</strong><br>Email:<strong> </strong><strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>"
+      },
+      "text": {
+        "ru": "Отправляя письмо, я соглашаюсь на обработку персональных данных согласно <a href=\"/privacy\">политике конфиденциальности</a>.",
+        "en": "By sending the email, I consent to the processing of my personal data as described in the <a href=\"/privacy\">privacy policy</a>.",
+        "zh": "发送邮件即表示本人同意依照<a href=\"/privacy\">隐私政策</a>处理个人数据。"
+      },
+      "button1": {
+        "en": "Send request",
+        "zh": "发送请求",
+        "ru": "Отправить"
+      },
+      "placeholder_name": {
+        "en": "Name",
+        "zh": "姓名",
+        "ru": "Имя"
+      },
+      "placeholder_email": {
+        "en": "Email",
+        "zh": "邮箱",
+        "ru": "Email"
+      },
+      "placeholder_phone": {
+        "en": "+1(000)000-0000",
+        "zh": "+1(000)000-0000",
+        "ru": "+1(000)000-0000"
+      },
+      "placeholder_input": {
+        "en": "Company",
+        "zh": "公司名称",
+        "ru": "Компания"
+      },
+      "placeholder_textarea": {
+        "en": " Comment",
+        "zh": " 备注",
+        "ru": "Комментарий "
+      }
+    }
+  }
+}

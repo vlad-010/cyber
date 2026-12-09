@@ -1,0 +1,38 @@
+{
+  "date": "2025-04-30",
+  "translations": {
+    "ru": {
+      "title": "Magellan FMS и КИБЕР НЕВА — партнерство для цифровой трансформации морской отрасли",
+      "summary": "Компании ООО \"МАГЕЛЛАН СОФТ\" (разработчик системы Magellan FMS) и ООО \"КИБЕР НЕВА\" объявляют о стратегическом партнерстве в области цифровизации и обеспечения кибербезопасности морской отрасли.",
+      "body": "<div class=\"t-redactor__tte-view\"><figure data-src=\"/news/3041b4097-image.png\" contenteditable=\"false\">\n                              <img src=\"/news/3041b4097-image.png\"  style=\"\"  >\n                              \n                          </figure><div class=\"t-redactor__text\">Magellan FMS — это современная система управления флотом, охватывающая техническое обслуживание, управление экипажем, безопасность, складской учет, топливный менеджмент и бюджетирование. Решение отличается гибкостью, масштабируемостью и полной адаптацией под нужды судовладельца, включая кастомизацию модулей, поддержку отечественных ОС и работу в условиях отсутствия интернет-соединения.</div><figure data-src=\"/news/0557c5eaa-198183.jpg\" contenteditable=\"false\">\n                              <img src=\"/news/0557c5eaa-198183.jpg\"  style=\"\"  >\n                              \n                          </figure><div class=\"t-redactor__text\">КИБЕР НЕВА — эксперт в сфере кибербезопасности морских объектов, предлагающий комплексную защиту судовых систем в соответствии с новыми международными и российскими стандартами, включая IACS UR E26/E27 и требования РМРС. Компания оказывает услуги по оценке, внедрению и поддержке киберзащиты на всех этапах жизненного цикла судна. </div><figure data-src=\"/news/b520149e2-2094.jpg\" contenteditable=\"false\">\n                              <img src=\"/news/b520149e2-2094.jpg\"  style=\"\"  >\n                              \n                          </figure><div class=\"t-redactor__text\">Партнерство направлено на интеграцию решений Magellan FMS с кибербезопасными архитектурами, что позволит заказчикам получить единое цифровое пространство, безопасное и соответствующее нормативным требованиям. Совместная работа компаний ускорит цифровую трансформацию и повысит устойчивость судов к современным киберугрозам.<br /><br /></div></div>",
+      "image": "/news/1ef353039-2089.jpg",
+      "route": "/tpost/zxeooxdne1-magellan-fms-i-kiber-neva-partnerstvo-dl",
+      "source": "",
+      "author": "korabel.ru",
+      "authorUrl": "https://www.korabel.ru/",
+      "imageAlt": ""
+    },
+    "en": {
+      "title": "Magellan FMS and CYBER NEVA LLC — a partnership for digital transformation of the maritime industry",
+      "summary": "Companies Magellan Soft LLC (developer of the Magellan FMS system) and CYBER NEVA LLC announce a strategic partnership in the field of digitalization and cybersecurity for the maritime industry.",
+      "body": "<p>Magellan FMS covers fleet maintenance, crew management, safety, inventory, fuel management and budgeting. Its modules can be adapted to the shipowner’s needs, support domestic operating systems and work offline.</p><p>CYBER NEVA assesses, implements and supports shipboard cybersecurity throughout a vessel’s life cycle, taking account of IACS UR E26/E27 and Russian Maritime Register of Shipping requirements.</p><p>The partners plan to integrate Magellan FMS with secure system architectures to bring fleet operations into a shared digital environment that meets regulatory requirements and improves cyber resilience.</p>",
+      "image": "/news/3041b4097-image.png",
+      "route": "/tpost/1bnexu6hs1-magellan-fms-and-cyber-neva-llc-a-partne",
+      "source": "",
+      "author": "",
+      "authorUrl": "",
+      "imageAlt": ""
+    },
+    "zh": {
+      "title": "麦哲伦船舶管理系统与赛博涅瓦有限责任公司——携手推动海事行业数字化转型的战略合作伙伴",
+      "summary": "麦哲伦软件有限责任公司（Magellan FMS系统开发商）与赛博涅瓦有限责任公司共同宣布，双方正式建立面向海事行业数字化与网络安全领域的战略合作伙伴关系。<br />\n<br />",
+      "body": "<p>Magellan FMS 船队管理系统涵盖维护保养、船员管理、安全、库存、燃油管理和预算。系统可按船东需求定制模块，支持俄罗斯国产操作系统，也可离线运行。</p><p>赛博涅瓦提供贯穿船舶全生命周期的网络安全评估、实施和支持服务，兼顾 IACS UR E26/E27 及俄罗斯海事船级社的要求。</p><p>双方计划将 Magellan FMS 与安全的系统架构相结合，为船东提供统一、合规的数字化环境，推动数字化转型并提升船舶抵御网络威胁的能力。</p>",
+      "image": "/news/3041b4097-image.png",
+      "route": "/tpost/5mf28x0k01-麦哲伦船舶管理系统与赛博涅瓦有限责任公司——携手推动海事行业数字化转型的战略合作",
+      "source": "",
+      "author": "",
+      "authorUrl": "",
+      "imageAlt": ""
+    }
+  }
+}

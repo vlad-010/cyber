@@ -1,0 +1,38 @@
+{
+  "date": "2025-12-04",
+  "translations": {
+    "ru": {
+      "title": "«Кибер Нева» представляет свои разработки в Шанхае",
+      "summary": "Специалисты компании участвуют в&nbsp;выставке Marintec China.<br />Делегация экспертов ООО «Кибер Нева», российской компании-лидера в&nbsp;области обеспечения киберустойчивости морских объектов...",
+      "body": "",
+      "image": "/news/c31339c38-image.png",
+      "route": "/tpost/marintec-shanghai-ru",
+      "source": "https://www.korabel.ru/news/comments/kiber_neva_predstavlyaet_svoi_razrabotki_v_shanhae.html",
+      "author": "",
+      "authorUrl": "",
+      "imageAlt": ""
+    },
+    "en": {
+      "title": "Cyber Neva presents its developments in Shanghai",
+      "summary": "The company's specialists are participating in the Marintec China exhibition.<br />A delegation of experts from Cyber Neva LLC, a leading Russian company in the field of cyber resilience for maritime facilities...",
+      "body": "<div class=\"t-redactor__tte-view\"><div class=\"t-redactor__text\">The company's specialists are participating in the Marintec China exhibition.<br /><br />A delegation of experts from Cyber Neva LLC, a leading Russian company in the field of cyber resilience for maritime facilities, is on a business visit to Shanghai (PRC). The purpose of the trip is to participate in Marintec China 2025, the world's leading exhibition for shipbuilding and marine technology, as well as to hold talks with Chinese partners and representatives of the Chinese branch of Russian Maritime Register of Shipping LLC.<br /><br />The visit comes against the backdrop of the entry into force in 2024 of mandatory international and national cybersecurity requirements for the maritime fleet, including the RMRS Rules (Part XXI “Cyber Resilience”) and IACS UR E26/E27. Obtaining CYBER class certification for a ship now directly depends on the availability of a certified cybersecurity system, which affects both shipowners and ship equipment manufacturers.<br /><br />Cyber Neva LLC, holding an RMRS certificate of conformity as a cybersecurity inspection company, offers comprehensive solutions to the market. The company acts as a system integrator, providing a full range of services: from the identification of ship computer systems (CS) and the development of all necessary documentation (CS inventory, topological diagrams, recovery plans) to the implementation of certified equipment (such as gateways, switches, and routers) and support in annual inspections.<br /><br />The company's specialists are participating in the Marintec China exhibition.<br /><br />A delegation of experts from Cyber Neva LLC, a leading Russian company in the field of cyber resilience for maritime facilities, is on a business visit to Shanghai (PRC). The purpose of the trip is to participate in Marintec China 2025, the world's leading exhibition for shipbuilding and marine technology, as well as to hold talks with Chinese partners and representatives of the Chinese branch of Russian Maritime Register of Shipping LLC.<br /><br />The visit comes against the backdrop of the entry into force in 2024 of mandatory international and national cybersecurity requirements for the maritime fleet, including the RMRS Rules (Part XXI “Cyber Resilience”) and IACS UR E26/E27. Obtaining CYB class for a ship<br /><br />The visit to Shanghai is a strategic step towards synchronizing approaches to cybersecurity at the global level. Meetings with the RMRS and leading Chinese manufacturers of marine systems will help build effective partnerships.<br /><br />The focus of the negotiations is on concrete cooperation. Cyber Neva offers CS manufacturers and shipowners a full package of services for documenting and preparing their systems for certification, which significantly reduces their workload and costs.<br /><br />Participation in Marintec China also provides the Russian company with a platform to demonstrate its own technological solutions, such as the Cyber Vulnerability Detector (CYBEX) scanner, and to discuss trends in the protection of operational technologies (OT) in maritime transport.</div></div>",
+      "image": "/news/c31339c38-image.png",
+      "route": "/tpost/ik9xiiubg1-cyber-neva-presents-its-developments-in",
+      "source": "",
+      "author": "",
+      "authorUrl": "",
+      "imageAlt": ""
+    },
+    "zh": {
+      "title": "赛博涅瓦在上海展示船舶网络安全技术",
+      "summary": "公司专家在上海参加中国国际海事会展（Marintec China），并与中国合作伙伴及俄罗斯海事船级社中国分支机构代表会谈。",
+      "body": "<p>赛博涅瓦有限责任公司专家代表团赴上海参加中国国际海事会展（Marintec China 2025）。此次访问还安排了与中国合作伙伴及俄罗斯海事船级社中国分支机构代表的会谈。</p><p>自2024年起，船舶须符合新的国际和俄罗斯网络安全要求，包括俄罗斯海事船级社规范第二十一篇《网络韧性》以及国际船级社协会统一要求 UR E26/E27。船舶取得相应网络安全船级符号，直接取决于是否配备经认证的网络安全系统。这关系到船东和船用设备制造商。</p><p>赛博涅瓦持有俄罗斯海事船级社颁发的网络安全检验企业符合性证书。作为系统集成商，公司识别船舶计算机系统，编制系统清单、拓扑图和恢复计划，部署经过认证的网关、交换机和路由器，并为年度检验提供支持。</p><p>此次上海之行旨在协调各方对船舶网络安全的做法。公司与俄罗斯海事船级社及中国主要船用系统制造商就合作开展讨论，为制造商和船东提供完整的文件编制及系统认证准备服务，减轻工作负担和成本。</p><p>展会也是公司展示 CYBEX 网络漏洞扫描器等自研技术、与同行探讨海运运营技术（OT）防护趋势的机会。</p>",
+      "image": "/news/c31339c38-image.png",
+      "route": "/tpost/marintec-shanghai-zh",
+      "source": "",
+      "author": "",
+      "authorUrl": "",
+      "imageAlt": ""
+    }
+  }
+}

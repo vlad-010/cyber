@@ -1,0 +1,9 @@
+<form class="enquiry" action="mailto:projectmanager@cyberneva.ru" method="post" enctype="text/plain">
+  <label>{{name_label}}<input name="name" autocomplete="name" maxlength="120" required></label>
+  <label>{{email_label}}<input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+  <label>{{phone_label}}<input name="phone" type="tel" autocomplete="tel" maxlength="40"></label>
+  <label>{{company_label}}<input name="company" autocomplete="organization" maxlength="180"></label>
+  <label class="full">{{message_label}}<textarea name="message" rows="3" maxlength="4000"></textarea></label>
+  <button type="submit">{{draft_label}}</button>
+  <p class="mail-hint">{{draft_hint}}</p>
+</form>

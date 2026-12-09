@@ -1,0 +1,38 @@
+{
+  "date": "2025-08-20",
+  "translations": {
+    "ru": {
+      "title": "Безопасность в море",
+      "summary": "ООО \"КИБЕР НЕВА\" о современных методах защиты судов",
+      "body": "",
+      "image": "/news/68514afb3-IMG_4798.png",
+      "route": "/tpost/maritime-security-ru",
+      "source": "https://www.korabel.ru/news/comments/kiberbezopasnost_v_more_sovremennye_metody_zaschity_sudov.html",
+      "author": "",
+      "authorUrl": "",
+      "imageAlt": ""
+    },
+    "en": {
+      "title": "Maritime security",
+      "summary": "CYBER NEVA LLC on modern methods of vessel protection",
+      "body": "",
+      "image": "/news/d411ea064-image.png",
+      "route": "/tpost/maritime-security-en",
+      "source": "https://www.korabel.ru/news/comments/kiberbezopasnost_v_more_sovremennye_metody_zaschity_sudov.html",
+      "author": "",
+      "authorUrl": "",
+      "imageAlt": ""
+    },
+    "zh": {
+      "title": "海事安全",
+      "summary": "赛博涅瓦有限责任公司解析船舶防护现代技术",
+      "body": "",
+      "image": "/news/d411ea064-image.png",
+      "route": "/tpost/maritime-security-zh",
+      "source": "https://www.korabel.ru/news/comments/kiberbezopasnost_v_more_sovremennye_metody_zaschity_sudov.html",
+      "author": "",
+      "authorUrl": "",
+      "imageAlt": ""
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "date": "2026-04-23",
+  "translations": {
+    "ru": {
+      "title": "ООО «КИБЕР НЕВА» провело серию партнерских встреч на верфях КНР",
+      "summary": "Целью рабочей поездки стало усиление кибербезопасности строящихся и планируемых к постройке судов под разные сертификационные общества.",
+      "body": "",
+      "image": "/news/b3beac74c-image.png",
+      "route": "/tpost/china-shipyards-ru",
+      "source": "https://www.korabel.ru/news/comments/ooo_kiber_neva_provelo_seriyu_partnerskih_vstrech_na_verfyah_knr.html",
+      "author": "",
+      "authorUrl": "",
+      "imageAlt": ""
+    },
+    "en": {
+      "title": "Cyber Neva held a series of partner meetings at shipyards in China",
+      "summary": "The purpose of the working trip was to strengthen the cybersecurity of vessels under construction and planned for construction under various classification societies.",
+      "body": "",
+      "image": "/news/b3beac74c-image.png",
+      "route": "/tpost/china-shipyards-en",
+      "source": "https://www.korabel.ru/news/comments/ooo_kiber_neva_provelo_seriyu_partnerskih_vstrech_na_verfyah_knr.html",
+      "author": "",
+      "authorUrl": "",
+      "imageAlt": ""
+    },
+    "zh": {
+      "title": "赛博涅瓦公司在中国船厂举行系列合作伙伴会谈，聚焦在建及拟建船舶的网络安全防护",
+      "summary": "此次工作访问旨在加强在建及计划建造船舶的网络安全防护，并满足不同船级社的认证要求。",
+      "body": "",
+      "image": "/news/b3beac74c-image.png",
+      "route": "/tpost/china-shipyards-zh",
+      "source": "https://www.korabel.ru/news/comments/ooo_kiber_neva_provelo_seriyu_partnerskih_vstrech_na_verfyah_knr.html",
+      "author": "",
+      "authorUrl": "",
+      "imageAlt": ""
+    }
+  }
+}

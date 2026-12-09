@@ -1,0 +1,10 @@
+<section id="news" class="company-news" aria-labelledby="news-title">
+  <div class="company-news__heading">
+    <h2 id="news-title" class="t-title t-title_xs">{{heading}}</h2>
+    <div class="company-news__controls" hidden>
+      <button type="button" data-step="-1" aria-label="{{previous}}" aria-controls="news-list">←</button>
+      <button type="button" data-step="1" aria-label="{{next}}" aria-controls="news-list">→</button>
+    </div>
+  </div>
+  <ul id="news-list" tabindex="0" aria-labelledby="news-title">{{cards}}</ul>
+</section>

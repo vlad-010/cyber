@@ -1,0 +1,245 @@
+{
+  "routes": {
+    "en": "/monitoring_en",
+    "ru": "/monitoring_ru",
+    "zh": "/monitoring_cn"
+  },
+  "legacyPages": {
+    "en": "page79922146.html",
+    "ru": "page79833546.html",
+    "zh": "page92253986.html"
+  },
+  "anchors": {
+    "en": {
+      "rec1356773341": "rec1332325791",
+      "rec1333502491": "rec1332325801",
+      "rec1333502501": "rec1332325811",
+      "rec1333502521": "rec1332325831",
+      "rec1356773351": "rec1332325841",
+      "rec1356773361": "rec1332325851"
+    },
+    "ru": {},
+    "zh": {
+      "rec1518393991": "rec1332325791",
+      "rec1518394021": "rec1332325801",
+      "rec1518394031": "rec1332325811",
+      "rec1518394051": "rec1332325831",
+      "rec1518602351": "rec1332325841",
+      "rec1518567591": "rec1332325851"
+    }
+  },
+  "title": {
+    "en": "24/7 support and monitoring",
+    "ru": "Сопровождение и мониторинг 24/7",
+    "zh": "7×24小时支持与监控服务"
+  },
+  "description": {
+    "en": "Event Control, Updates, Reporting",
+    "ru": "Контроль событий, обновления, отчётность",
+    "zh": "事件管控、系统更新与合规报告"
+  },
+  "sections": {
+    "hero": {
+      "title": {
+        "en": "24/7 support and monitoring",
+        "ru": "Сопровождение и мониторинг 24/7",
+        "zh": "7×24小时支持与监控服务"
+      },
+      "descr": {
+        "en": "Event Control, Updates, Reporting",
+        "ru": "Контроль событий, обновления, отчётность",
+        "zh": "事件管控、系统更新与合规报告"
+      },
+      "button1": {
+        "en": "Get a consultation",
+        "ru": "Получить консультацию",
+        "zh": "获取咨询"
+      }
+    },
+    "intro": {
+      "title": {
+        "en": "Guarantee of uninterrupted and secure operation of your fleet",
+        "ru": "Гарантия бесперебойной и безопасной работы вашего флота",
+        "zh": "确保船队持续稳定安全运营"
+      },
+      "text": {
+        "en": "<div style=\"font-size: 18px;\" data-customstyle=\"yes\">Modern vessel systems require not just implementation, but constant professional support. Our support service ensures 24/7 monitoring, prompt incident response, and complete control over the operational status of all IT/OT infrastructure components. We take care of digital security and stability so you can focus on strategic tasks.</div>",
+        "ru": "<div style=\"font-size: 18px;\" data-customstyle=\"yes\">Современные судовые системы требуют не просто внедрения, а постоянного профессионального сопровождения. Наша служба поддержки обеспечивает круглосуточный мониторинг, оперативное реагирование на инциденты и полный контроль работоспособности всех компонентов ИТ/ОТ-инфраструктуры. Мы берем на себя заботу о цифровой безопасности и стабильности, чтобы вы могли сосредоточиться на стратегических задачах.</div>",
+        "zh": "<div style=\"font-size: 18px;\" data-customstyle=\"yes\">现代船舶系统不仅需要部署实施，更需持续的专业支持。我们的护航服务确保持续全天候监控、即时事件响应及全面掌控IT/OT基础设施组件的运行状态。我们负责保障数字安全与系统稳定，让您专注战略决策。</div>"
+      }
+    },
+    "services": {
+      "btitle": {
+        "en": "Integration with IT/OT systems enables",
+        "ru": "Интеграция с ИТ/ОТ системами позволяет",
+        "zh": "IT/OT系统集成能够实现"
+      },
+      "item_title1": {
+        "en": "<strong>24/7/365 monitoring and event control</strong>",
+        "ru": "Круглосуточный мониторинг и контроль событий (24/7/365)",
+        "zh": "7×24×365全天候监控与事件管控<br><br>"
+      },
+      "item_descr1": {
+        "en": "Our specialized monitoring centers (SOC – Security Operations Center) analyze data streams from the entire fleet in real time.<br><ul><li data-list=\"bullet\"><strong>Continuous observation:</strong> Monitoring of network equipment, automation systems (SCADA), sensors, servers, and applications.</li><li data-list=\"bullet\"><strong>Cybersecurity:</strong> Threat monitoring and anomaly detection using SIEM (Security Information and Event Management). Immediate detection of unauthorized access attempts, malware, and security policy violations.</li><li data-list=\"bullet\"><strong>Proactive alerting:</strong> Automatic alerts about critical events and deviations from normal operation are sent to your technical support and ship's crew before a failure occurs.</li></ul>",
+        "ru": "Наши специализированные центры мониторинга (SOC – Security Operations Center) в режиме реального времени анализируют потоки данных со всего флота.<br><ul><li data-list=\"bullet\"><strong>Непрерывное наблюдение:</strong> Контроль работы сетевого оборудования, систем автоматики (SCADA), датчиков, серверов и приложений.</li><li data-list=\"bullet\"><strong>Кибербезопасность:</strong> Мониторинг угроз и аномальной активности с помощью системы SIEM (Security Information and Event Management). Немедленное обнаружение попыток несанкционированного доступа, вредоносного ПО и нарушений политик безопасности.</li><li data-list=\"bullet\"><strong>Проактивное оповещение:</strong> Автоматические алерты о критических событиях и отклонениях от штатного режима работы направляются в вашу техническую поддержку и экипаж судна до момента возникновения сбоя.</li></ul>",
+        "zh": "我们的专业监控中心（SOC-安全运营中心）实时分析全船队数据流。<br><br><ul><li data-list=\"bullet\">持续监测：对网络设备、自动化系统（SCADA）、传感器、服务器及应用程序进行全方位监控。</li><li data-list=\"bullet\">网络安全：通过SIEM系统实现威胁监控与异常检测，即时发现未授权访问、恶意软件及安全策略违规行为。</li><li data-list=\"bullet\">主动预警：在故障发生前，自动向您的技术支持和船员发送关键事件与运行异常的预警信息。</li></ul>"
+      },
+      "item_title2": {
+        "en": "<strong>Update and configuration management</strong>",
+        "ru": "Управление обновлениями и конфигурациями",
+        "zh": "更新与配置管理<br><br>"
+      },
+      "item_descr2": {
+        "en": "Regular software updates are a key element of security and stability.<br><ul><li data-list=\"bullet\"><strong>Centralized patch management:</strong> Scheduled testing and installation of updates for operating systems, antivirus software, and network/vessel equipment firmware, considering shipping regulations.</li><li data-list=\"bullet\"><strong>Configuration control:</strong> Audit and management of system settings to ensure compliance with international standards (IMO, IACS, TMSA, ISO 27001).</li><li data-list=\"bullet\"><strong>Risk minimization:</strong> All work is planned and coordinated to avoid downtime in critical operations.</li></ul>",
+        "ru": "Регулярное обновление программного обеспечения — ключевой элемент безопасности и стабильности.<br><ul><li data-list=\"bullet\"><strong>Централизованное управление патчами:</strong> Плановое тестирование и установка обновлений для операционных систем, антивирусов, firmware сетевого и судового оборудования с учетом регламентов судоходства.</li><li data-list=\"bullet\"><strong>Конфигурационный контроль:</strong> Аудит и управление настройками систем для обеспечения соответствия международным стандартам (IMO, IACS, TMSA, ISO 27001).</li><li data-list=\"bullet\"><strong>Минимизация рисков:</strong> Все работы планируются и согласовываются для исключения простоев в критически важных операциях.</li></ul>",
+        "zh": "定期软件更新是保障系统安全稳定的核心环节。<br><br><ul><li data-list=\"bullet\">集中式补丁管理：根据航运法规要求，对操作系统、防病毒软件及网络/船载设备固件进行计划性测试与更新部署。</li><li data-list=\"bullet\">配置管控：通过系统设置审计与管理，确保符合国际标准（IMO、IACS、TMSA、ISO 27001）。</li><li data-list=\"bullet\">风险最小化：所有维护工作均经周密规划与协调，避免影响关键业务运行。</li></ul>"
+      },
+      "item_title3": {
+        "en": "<strong>Automated reporting and analytics</strong>",
+        "ru": "Автоматизированная отчетность и аналитика",
+        "zh": "自动化报告与分析<br><br>"
+      },
+      "item_descr3": {
+        "en": "Transparency and data for strategic decision-making.<br><ul><li data-list=\"bullet\"><strong>Regular reports:</strong> Daily, weekly, and monthly reports on system status, cybersecurity incidents, completed work, and service availability statistics (SLA).</li><li data-list=\"bullet\"><strong>In-depth analysis:</strong> Analytics on trends and threats, enabling identification of weak spots and infrastructure optimization.</li><li data-list=\"bullet\"><strong>BI-system integration:</strong> Ability to automatically send key performance indicators (KPI) to your corporate business intelligence systems.</li></ul>",
+        "ru": "Прозрачность и данные для принятия стратегических решений.<br><ul><li data-list=\"bullet\"><strong>Регулярные отчеты:</strong> Ежедневные, еженедельные и ежемесячные отчеты о состоянии систем, инцидентах кибербезопасности, выполненных работах и статистике доступности услуг (SLA).</li><li data-list=\"bullet\"><strong>Глубокий анализ:</strong> Аналитика по тенденциям и угрозам, позволяющая выявить слабые места и оптимизировать работу инфраструктуры.</li><li data-list=\"bullet\"><strong>Интеграция с BI-системами:</strong> Возможность автоматической отправки ключевых показателей (KPI) в ваши корпоративные системы бизнес-аналитики.</li></ul>",
+        "zh": "决策透明度与数据支撑<br><br><br><ul><li data-list=\"bullet\">定期报告：按日/周/月生成系统状态、网络安全事件、已完成工单及服务可用性（SLA）统计报告</li><li data-list=\"bullet\">深度分析：提供趋势与威胁分析，精准定位薄弱环节并优化基础设施</li><li data-list=\"bullet\">BI系统集成：自动向企业商业智能系统传输关键绩效指标（KPI）</li></ul>"
+      }
+    },
+    "results": {
+      "btitle": {
+        "en": "Why is this needed?",
+        "ru": "Зачем это нужно?",
+        "zh": "为何需要此项解决方案？"
+      },
+      "item_title1": {
+        "en": "<strong>Reduction of operational risks</strong>",
+        "ru": "<strong>Снижение операционных рисков</strong>",
+        "zh": "运营风险降低"
+      },
+      "item_descr1": {
+        "en": "24/7 monitoring prevents downtime, accidents, and financial losses.",
+        "ru": "Круглосуточный контроль предотвращает простои, аварии и финансовые потери.",
+        "zh": "全天候监控有效预防运营中断、安全事故及财务损失"
+      },
+      "item_title2": {
+        "en": "<strong>Compliance with regulatory requirements</strong>",
+        "ru": "<strong>Соответствие требованиям регуляторов</strong>",
+        "zh": "符合法规要求"
+      },
+      "item_descr2": {
+        "en": "Full adherence to IMO MSC.428(98), IACS UR E26/E27, and other standards regarding cybersecurity and documentation.",
+        "ru": "Полное соблюдение правил IMO MSC.428(98), IACS UR E26/E27 и других стандартов в части кибербезопасности и документооборота.",
+        "zh": "全面遵循IMO MSC.428(98)决议、IACS UR E26/E27统一规范及其他网络安全与文档管理标准"
+      },
+      "item_title3": {
+        "en": "<strong>Resource optimization</strong>",
+        "ru": "<strong>Экономия ресурсов</strong>",
+        "zh": "资源优化"
+      },
+      "item_descr3": {
+        "en": "No need to maintain expensive in-house IT staff for 24/7 support of complex infrastructure.",
+        "ru": "Вам не нужно содержать дорогостоящий штат IT-специалистов для поддержки сложной инфраструктуры 24/7.",
+        "zh": "无需为复杂基础设施的全天候运维维持高成本内部IT团队"
+      },
+      "item_title4": {
+        "en": "<strong>Focus on core business activities</strong>",
+        "ru": "<strong>Фокус на основной деятельности</strong>",
+        "zh": "专注核心业务发展"
+      },
+      "item_descr4": {
+        "en": "You can trust the reliability of your systems, while your team concentrates on logistics and fleet management.",
+        "ru": "Вы уверены в надежности своих систем, а ваша команда может concentrate на логистике и управлении флотом.",
+        "zh": "您可完全信赖系统的可靠性，让你的团队专注物流与船队管理。"
+      }
+    },
+    "advantages": {
+      "btitle": {
+        "en": "<strong>Why clients choose us?</strong>",
+        "ru": "<strong>Почему выбирают нас?</strong>",
+        "zh": "客户为何选择我们？"
+      },
+      "item_title1": {
+        "en": "<strong style=\"color: rgb(255, 255, 255);\">Certified Equipment</strong>",
+        "ru": "Сертифицированное оборудование",
+        "zh": "<strong style=\"color: rgb(255, 255, 255);\">认证设备</strong>"
+      },
+      "item_descr1": {
+        "en": "<span style=\"color: rgb(255, 255, 255);\">Compliance with RMRS requirements and international standards</span>",
+        "ru": "Соответствие требованиям РМРС и международным стандартам",
+        "zh": "<span style=\"color: rgb(255, 255, 255);\">符合俄罗斯海事船级社（RMRS）及国际标准要求</span>"
+      },
+      "item_title2": {
+        "en": "<strong>Wide range</strong>",
+        "ru": "Широкий ассортимент",
+        "zh": "<strong>产品系列齐全</strong>"
+      },
+      "item_descr2": {
+        "en": "Solutions for any task",
+        "ru": "Решения для любых задач",
+        "zh": "全方位解决方案"
+      },
+      "item_title3": {
+        "en": "<strong>Durability and reliability</strong>",
+        "ru": "Долговечность и надежность",
+        "zh": "<strong>持久耐用，可靠保障</strong>"
+      },
+      "item_descr3": {
+        "en": "Resistance to harsh marine conditions",
+        "ru": "Устойчивость к агрессивным морским условиям",
+        "zh": "抵御严苛海事环境"
+      },
+      "item_title4": {
+        "en": "<strong>Technical support</strong>",
+        "ru": "Техническая поддержка",
+        "zh": "技术支持"
+      },
+      "item_descr4": {
+        "en": "Assistance with selection and maintenance",
+        "ru": "Помощь в подборе и обслуживании",
+        "zh": "选型与维护支持"
+      }
+    },
+    "contact": {
+      "title": {
+        "en": "Contact us",
+        "ru": "Свяжитесь с нами",
+        "zh": "联系我们"
+      },
+      "descr": {
+        "en": "\"CYBER NEVA LLC\" – comprehensive cyber resilience solutions for shipboard IT and OT systems.<br><br>Phone:<strong> +7 (996) 795-36-09</strong><br>Email:<strong> </strong><strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>",
+        "ru": "«КИБЕР НЕВА» – комплексные решения по киберустойчивости судовых ИТ- и ОТ-систем.<br><br><br>Телефон:<strong> +7 (996) 795-36-09</strong><br>Email:<strong> </strong><strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>",
+        "zh": "赛博 涅瓦 - <strong>船用与港口不间断电源系统</strong><br><br>电话：<strong> +7 (996) 795-36-09</strong><br>邮箱：<strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>"
+      },
+      "text": {
+        "ru": "Отправляя письмо, я соглашаюсь на обработку персональных данных согласно <a href=\"/privacy\">политике конфиденциальности</a>.",
+        "en": "By sending the email, I consent to the processing of my personal data as described in the <a href=\"/privacy\">privacy policy</a>.",
+        "zh": "发送邮件即表示本人同意依照<a href=\"/privacy\">隐私政策</a>处理个人数据。"
+      },
+      "button1": {
+        "en": "Send request",
+        "ru": "Отправить",
+        "zh": "发送请求"
+      },
+      "placeholder_name": {
+        "en": "Name",
+        "ru": "Имя",
+        "zh": "姓名"
+      },
+      "placeholder_email": {
+        "en": "Email",
+        "ru": "Email",
+        "zh": "邮箱"
+      },
+      "placeholder_phone": {
+        "en": "Phone",
+        "ru": "Phone",
+        "zh": "+1(000)000-0000"
+      },
+      "placeholder_input": {
+        "en": "Company",
+        "ru": "Компания",
+        "zh": "公司名称"
+      }
+    }
+  }
+}

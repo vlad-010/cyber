@@ -1,0 +1,211 @@
+{
+  "routes": {
+    "ru": "/vpn_ru",
+    "en": "/vpn_en",
+    "zh": "/vpn_cn"
+  },
+  "legacyPages": {
+    "ru": "page79927456.html",
+    "en": "page81511006.html",
+    "zh": "page92254106.html"
+  },
+  "anchors": {
+    "ru": {},
+    "en": {
+      "rec1357983731": "rec1333573971",
+      "rec1357981211": "rec1333573981",
+      "rec1357981221": "rec1333573991",
+      "rec1357985771": "rec1333574011",
+      "rec1357985781": "rec1333574021"
+    },
+    "zh": {
+      "rec1518395431": "rec1333573971",
+      "rec1518395461": "rec1333573981",
+      "rec1518395471": "rec1333573991",
+      "rec1518603691": "rec1333574011",
+      "rec1518569011": "rec1333574021"
+    }
+  },
+  "title": {
+    "ru": "VPN и защищённый удалённый доступ",
+    "en": "VPN and secure remote access",
+    "zh": "VPN与安全远程接入"
+  },
+  "description": {
+    "ru": "Безопасные каналы связи для обслуживания судов и удалённого управления. Используются для подключения с берега к навигационным и техническим системам без риска утечки или вмешательства.",
+    "en": "Secure communication channels for vessel maintenance and remote management. Used for shore-based connections to navigation and technical systems without risk of data leakage or interference.",
+    "zh": "用于船舶维护和远程管理的安全通信通道。实现岸基与导航及技术系统的连接，同时确保无数据泄露或干扰风险。"
+  },
+  "sections": {
+    "hero": {
+      "title": {
+        "ru": "VPN и защищённый удалённый доступ",
+        "en": "VPN and secure remote access",
+        "zh": "VPN与安全远程接入"
+      },
+      "descr": {
+        "ru": "Безопасные каналы связи для обслуживания судов и удалённого управления. Используются для подключения с берега к навигационным и техническим системам без риска утечки или вмешательства.",
+        "en": "Secure communication channels for vessel maintenance and remote management. Used for shore-based connections to navigation and technical systems without risk of data leakage or interference.",
+        "zh": "用于船舶维护和远程管理的安全通信通道。实现岸基与导航及技术系统的连接，同时确保无数据泄露或干扰风险。"
+      },
+      "button1": {
+        "ru": "Получить консультацию",
+        "en": "Get a consultation",
+        "zh": "获取咨询"
+      }
+    },
+    "intro": {
+      "title": {
+        "ru": "Безопасные каналы связи для дистанционного обслуживания судовых систем",
+        "en": "Secure communication channels for remote maintenance of vessel systems",
+        "zh": "船舶系统远程维护的安全通信通道"
+      },
+      "text": {
+        "ru": "Современные решения защищённого удалённого доступа для морской отрасли. Обеспечиваем безопасное подключение к критическим системам судна с соблюдением требований международных регуляторов.",
+        "en": "Modern secure remote access solutions for the maritime industry. We ensure safe connectivity to vessel critical systems while complying with international regulatory requirements.",
+        "zh": "现代海事远程接入解决方案：为船舶关键系统提供安全连接，全面符合国际法规要求"
+      }
+    },
+    "features": {
+      "btitle": {
+        "ru": "Почему необходим защищённый удалённый доступ?",
+        "en": "Why is secure remote access necessary?",
+        "zh": "为什么需要安全的远程访问？"
+      },
+      "bdescr": {
+        "ru": "Цифровизация судоходства требует новых подходов к техническому обслуживанию и управлению системами. Наши решения решают ключевые задачи:",
+        "en": "The digitalization of shipping requires new approaches to technical maintenance and system management. Our solutions address key challenges",
+        "zh": "航运数字化要求技术维护与系统管理采用全新方法。我们的解决方案直面以下核心挑战："
+      },
+      "item_title1": {
+        "ru": "<strong>Безопасное подключение специалистов к судовым системам с берега</strong>",
+        "en": "<strong>Secure remote access for shore-based specialists</strong>",
+        "zh": "为岸基专家提供的安全远程接入解决方案"
+      },
+      "item_descr1": {
+        "ru": "Организация защищённых сеансов связи для удалённого обслуживания и диагностики систем судна без необходимости физического присутствия специалистов на борту. Многофакторная аутентификация и контроль доступа обеспечивают защиту от несанкционированного подключения.",
+        "en": "Establishment of protected communication sessions for remote vessel system maintenance and diagnostics without requiring physical presence of specialists onboard. Multi-factor authentication and access control prevent unauthorized connections.",
+        "zh": "建立用于船舶系统远程维护与诊断的受保护通信会话，无需专家亲临现场。多因素认证与访问控制机制有效阻止未授权连接。"
+      },
+      "item_title2": {
+        "ru": "<strong>Защита от кибератак при передаче критических данных</strong>",
+        "en": "<strong>Protection against cyber attacks during critical data transmission</strong>",
+        "zh": "在关键数据传输过程中防范网络攻击"
+      },
+      "item_descr2": {
+        "ru": "Сквозное шифрование трафика и использование сертифицированных средств криптографической защиты предотвращают перехват использование данных при передаче через спутниковые и другие каналы связи.",
+        "en": "End-to-end traffic encryption and certified cryptographic tools prevent data interception during transmission via satellite and other communication channels.",
+        "zh": "端到端流量加密与认证密码工具有效防止数据在卫星及其他通信信道传输过程中被截获。"
+      },
+      "item_title3": {
+        "ru": "<strong>Соответствие требованиям IMO, IACS, РМРС</strong>",
+        "en": "<strong>Compliance with IMO, IACS, and RMRS requirements</strong>",
+        "zh": "符合国际海事组织（IMO）、国际船级社协会（IACS）及俄罗斯海事船级社（RMRS）要求"
+      },
+      "item_descr3": {
+        "ru": "Полное соблюдение международных стандартов кибербезопасности морских судов, включая требования к удалённому доступу, аудиту и журналированию всех операций.",
+        "en": "Full adherence to international maritime cybersecurity standards, including requirements for remote access, auditing, and logging of all operations.",
+        "zh": "完全遵循国际海事网络安全标准，涵盖远程访问、审计及全操作日志记录要求。"
+      },
+      "item_title4": {
+        "ru": "<strong>Сокращение расходов на логистику специалистов</strong>",
+        "en": "<strong>Reduced specialist logistics costs</strong>",
+        "zh": "降低专家差旅成本"
+      },
+      "item_descr4": {
+        "ru": "Уменьшение затрат на командировки и транспортировку технических специалистов благодаря возможности удалённого решения до 90% инцидентов и проведения плановых работ онлайн.",
+        "en": "Decreased expenses for business trips and transportation of technical specialists through remote resolution of up to 90% of incidents and online scheduled maintenance.",
+        "zh": "通过远程解决高达90%的故障隐患及在线定期维护，显著降低技术专家的差旅与交通支出"
+      }
+    },
+    "advantages": {
+      "btitle": {
+        "ru": "<strong>Почему выбирают нас?</strong>",
+        "en": "<strong>Why clients choose us?</strong>",
+        "zh": "客户为何选择我们？"
+      },
+      "item_title1": {
+        "ru": "Сертифицированное оборудование",
+        "en": "<strong style=\"color: rgb(255, 255, 255);\">Certified Equipment</strong>",
+        "zh": "<strong style=\"color: rgb(255, 255, 255);\">认证设备</strong>"
+      },
+      "item_descr1": {
+        "ru": "Соответствие требованиям РМРС и международным стандартам",
+        "en": "<span style=\"color: rgb(255, 255, 255);\">Compliance with RMRS requirements and international standards</span>",
+        "zh": "<span style=\"color: rgb(255, 255, 255);\">符合俄罗斯海事船级社（RMRS）及国际标准要求</span>"
+      },
+      "item_title2": {
+        "ru": "Широкий ассортимент",
+        "en": "<strong>Wide range</strong>",
+        "zh": "<strong>产品系列齐全</strong>"
+      },
+      "item_descr2": {
+        "ru": "Решения для любых задач",
+        "en": "Solutions for any task",
+        "zh": "全方位解决方案"
+      },
+      "item_title3": {
+        "ru": "Долговечность и надежность",
+        "en": "<strong>Durability and reliability</strong>",
+        "zh": "<strong>持久耐用，可靠保障</strong>"
+      },
+      "item_descr3": {
+        "ru": "Устойчивость к агрессивным морским условиям",
+        "en": "Resistance to harsh marine conditions",
+        "zh": "抵御严苛海事环境"
+      },
+      "item_title4": {
+        "ru": "Техническая поддержка",
+        "en": "<strong>Technical support</strong>",
+        "zh": "技术支持"
+      },
+      "item_descr4": {
+        "ru": "Помощь в подборе и обслуживании",
+        "en": "Assistance with selection and maintenance",
+        "zh": "选型与维护支持"
+      }
+    },
+    "contact": {
+      "title": {
+        "ru": "Свяжитесь с нами",
+        "en": "Contact us",
+        "zh": "联系我们"
+      },
+      "descr": {
+        "ru": "«КИБЕР НЕВА» – системы бесперебойного питания для морских и портовых систем! <br><br><br>Телефон:<strong> +7 (996) 795-36-09</strong><br>Email:<strong> </strong><strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>",
+        "en": "\"CYBER NEVA LLC\" – comprehensive cyber resilience solutions for shipboard IT and OT systems.<br><br>Phone:<strong> +7 (996) 795-36-09</strong><br>Email:<strong> </strong><strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>",
+        "zh": "赛博 涅瓦 - <strong>船用与港口不间断电源系统</strong><br><br>电话：<strong> +7 (996) 795-36-09</strong><br>邮箱：<strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>"
+      },
+      "text": {
+        "ru": "Отправляя письмо, я соглашаюсь на обработку персональных данных согласно <a href=\"/privacy\">политике конфиденциальности</a>.",
+        "en": "By sending the email, I consent to the processing of my personal data as described in the <a href=\"/privacy\">privacy policy</a>.",
+        "zh": "发送邮件即表示本人同意依照<a href=\"/privacy\">隐私政策</a>处理个人数据。"
+      },
+      "button1": {
+        "ru": "Отправить",
+        "en": "Send request",
+        "zh": "发送请求"
+      },
+      "placeholder_name": {
+        "ru": "Имя",
+        "en": "Name",
+        "zh": "姓名"
+      },
+      "placeholder_email": {
+        "ru": "Email",
+        "en": "Email",
+        "zh": "邮箱"
+      },
+      "placeholder_phone": {
+        "ru": "Phone",
+        "en": "Phone",
+        "zh": "+1(000)000-0000"
+      },
+      "placeholder_input": {
+        "ru": "Компания",
+        "en": "Company",
+        "zh": "公司名称"
+      }
+    }
+  }
+}

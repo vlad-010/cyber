@@ -1,0 +1,235 @@
+{
+  "routes": {
+    "ru": "/crew_and_it_team_training_ru",
+    "en": "/crew_and_it_team_training_en",
+    "zh": "/crew_and_it_team_training_cn"
+  },
+  "legacyPages": {
+    "ru": "page71898551.html",
+    "en": "page81513326.html",
+    "zh": "page92254146.html"
+  },
+  "anchors": {
+    "ru": {},
+    "en": {
+      "rec1358014461": "rec1145446781",
+      "rec1358012711": "rec1145446786",
+      "rec1358012721": "rec1145446791",
+      "rec1358012741": "rec1145446801",
+      "rec1358014761": "rec1145446806",
+      "rec1358014771": "rec1145446811"
+    },
+    "zh": {
+      "rec1518396111": "rec1145446781",
+      "rec1518396141": "rec1145446786",
+      "rec1518396151": "rec1145446791",
+      "rec1518396171": "rec1145446801",
+      "rec1518604751": "rec1145446806",
+      "rec1518570601": "rec1145446811"
+    }
+  },
+  "title": {
+    "ru": "Обучение экипажа и ИТ-команд",
+    "en": "Crew and IT team training",
+    "zh": "船员与IT团队培训"
+  },
+  "description": {
+    "ru": "Тренинги, фишинг-симуляции, сертификация",
+    "en": "Training, phishing simulations, certification",
+    "zh": "培训、钓鱼模拟、认证"
+  },
+  "sections": {
+    "hero": {
+      "title": {
+        "ru": "Обучение экипажа и ИТ-команд",
+        "en": "Crew and IT team training",
+        "zh": "船员与IT团队培训"
+      },
+      "descr": {
+        "ru": "Тренинги, фишинг-симуляции, сертификация",
+        "en": "Training, phishing simulations, certification",
+        "zh": "培训、钓鱼模拟、认证"
+      },
+      "button1": {
+        "ru": "Получить консультацию",
+        "en": "Get a consultation",
+        "zh": "获取咨询"
+      }
+    },
+    "intro": {
+      "title": {
+        "ru": "Создаём киберосознанность на борту и в ИТ‑операциях",
+        "en": "Building cyber awareness onboard and in IT operations",
+        "zh": "在船上及IT运营中构建网络安全意识"
+      },
+      "text": {
+        "ru": "<div style=\"font-size: 18px;\" data-customstyle=\"yes\">Повышение уровня безопасности начинается с образования: обучение экипажа и ИТ‑команд — это не просто формальность, а фундамент эффективной защиты. Наши тренинги по кибергигиене, реалистичные фишинг‑симуляции и сертификация по стандартам IMO формируют «человеческий щит», снижая риски, связанные с человеческим фактором. По данным DNV, около 97 % атак основаны на социальной инженерии . А согласно Verizon, 74 % случаев утечек начинаются именно из‑за ошибок персонала .</div>",
+        "en": "<div style=\"font-size: 18px;\" data-customstyle=\"yes\">Security improvement begins with education: training for crew and IT teams is not just a formality, but the foundation of effective protection. Our cyber hygiene training, realistic phishing simulations, and IMO-standard certification build a \"human shield,\" reducing risks associated with the human factor.<br>According to DNV, approximately 97% of attacks are based on social engineering. And according to Verizon, 74% of data breaches start precisely due to personnel errors.</div>",
+        "zh": "<div style=\"font-size: 18px;\" data-customstyle=\"yes\">安全提升始于教育：针对船员和IT团队的培训不仅是形式要求，更是构建有效防护的基石。我们的网络卫生培训、逼真的钓鱼模拟和符合国际海事组织标准的认证体系，共同构筑起一道『人为防线』，有效降低人为因素导致的风险。<br><br>根据DNV统计，约97%的网络攻击基于社会工程学手段。而Verizon数据显示，高达74%的数据泄露事件最初都源于人为失误。</div>"
+      }
+    },
+    "services": {
+      "btitle": {
+        "ru": "Обучение экипажа и ИТ‑команд",
+        "en": "Crew and IT team training",
+        "zh": "<strong>机组和IT团队培训</strong>"
+      },
+      "item_title1": {
+        "ru": "Тренинги по кибербезопасности для экипажа",
+        "en": "<strong>Cybersecurity training for crew members</strong>",
+        "zh": "船员网络安全培训"
+      },
+      "item_descr1": {
+        "ru": "Проведение регулярных e‑learning модулей, охватывающих основы цифровой гигиены на борту: безопасное управление паролями, защита электронной почты, контроль использования USB и других съёмных носителей.",
+        "en": "Regular e-learning modules covering fundamentals of digital hygiene onboard: secure password management, email protection, controlled use of USB and other removable media.",
+        "zh": "定期的电子学习模块，涵盖船上数字卫生基础知识：安全密码管理、电子邮件保护、以及USB和其他可移动媒体的受控使用。"
+      },
+      "item_title2": {
+        "ru": "Фишинг‑симуляции для проверки бдительности",
+        "en": "<strong>Phishing simulations to test vigilance</strong>",
+        "zh": "钓鱼模拟测试"
+      },
+      "item_descr2": {
+        "ru": "Использование периодических тестов — реалистичных фишинг‑оферт — позволяет оценить, насколько экипаж распознаёт и реагирует на потенциальные угрозы. Это не только повышает уровень бдительности, но и снижает количество успешных атак .",
+        "en": "Periodic realistic phishing tests assess the crew’s ability to recognize and respond to potential threats. This not only raises alertness but also reduces the success rate of attacks.",
+        "zh": "定期的逼真网络钓鱼测试用于评估船员识别和应对潜在威胁的能力。这不仅能提高警惕性，还能降低攻击的成功率。"
+      },
+      "item_title3": {
+        "ru": "Сертификация персонала по стандартам IMO",
+        "en": "<strong>IMO-compliant personnel certification</strong>",
+        "zh": "<strong>符合国际海事组织要求的人员认证</strong>"
+      },
+      "item_descr3": {
+        "ru": "После завершения курсов члены экипажа и сотрудники ИТ‑службы получают официальные электронные сертификаты, подтверждающие знание стандартов MSC.428(98) и MSC‑FAL.1/Circ.3. Это обеспечивает документальную доказуемость соответствия ISM‑системы требованиям IMO",
+        "en": "Upon course completion, crew members and IT staff receive official electronic certificates verifying knowledge of standards MSC.428(98) and MSC-FAL.1/Circ.3. This provides documented proof of ISM system compliance with IMO requirements.",
+        "zh": "课程结束后，船员和IT人员将获得官方电子证书，证明其已了解MSC.428(98)和MSC-FAL.1/Circ.3号标准。这为ISM体系符合IMO要求提供了书面证据。"
+      }
+    },
+    "results": {
+      "btitle": {
+        "ru": "Зачем это нужно?",
+        "en": "Why is this needed?",
+        "zh": "Why is this needed?"
+      },
+      "item_title1": {
+        "ru": "Снизить человеческий фактор",
+        "en": "<strong>Reduce the human factor</strong>",
+        "zh": "减少人为因素"
+      },
+      "item_descr1": {
+        "ru": "Около 97 % атак начинаются с социальной инженерии",
+        "en": "Approximately 97% of attacks begin with social engineering.",
+        "zh": "大约97%的攻击始于社会工程学。"
+      },
+      "item_title2": {
+        "ru": "Соответствовать регуляциям",
+        "en": "<strong>Comply with regulations</strong>",
+        "zh": "遵守法规"
+      },
+      "item_descr2": {
+        "ru": "MSC.428(98) требует, чтобы обучение и проверка экипажа были частью системы управления безопасностью (SMS) после 1 января 2021 г.",
+        "en": "MSC.428(98) requires crew training and assessment to be part of the Safety Management System (SMS) after January 1, 2021.",
+        "zh": "MSC.428(98)号决议要求自2021年1月1日起，船员培训和评估须纳入安全管理体系（SMS）。"
+      },
+      "item_title3": {
+        "ru": "Увеличить устойчивость к кибератакам",
+        "en": "<strong>Increase resilience to cyber attacks</strong>",
+        "zh": "提升对网络攻击的抵御能力"
+      },
+      "item_descr3": {
+        "ru": "Регулярные симуляции повышают готовность реагировать на реальные инциденты .",
+        "en": "Regular simulations improve readiness to respond to real incidents.",
+        "zh": "定期模拟演练能提升应对真实事件的能力。"
+      }
+    },
+    "advantages": {
+      "btitle": {
+        "ru": "<strong>Почему выбирают нас?</strong>",
+        "en": "<strong>Why clients choose us?</strong>",
+        "zh": "客户为何选择我们？"
+      },
+      "item_title1": {
+        "ru": "Сертифицированное оборудование",
+        "en": "<strong style=\"color: rgb(255, 255, 255);\">Certified Equipment</strong>",
+        "zh": "<strong style=\"color: rgb(255, 255, 255);\">认证设备</strong>"
+      },
+      "item_descr1": {
+        "ru": "Соответствие требованиям РМРС и международным стандартам",
+        "en": "<span style=\"color: rgb(255, 255, 255);\">Compliance with RMRS requirements and international standards</span>",
+        "zh": "<span style=\"color: rgb(255, 255, 255);\">符合俄罗斯海事船级社（RMRS）及国际标准要求</span>"
+      },
+      "item_title2": {
+        "ru": "Широкий ассортимент",
+        "en": "<strong>Wide range</strong>",
+        "zh": "<strong>产品系列齐全</strong>"
+      },
+      "item_descr2": {
+        "ru": "Решения для любых задач",
+        "en": "Solutions for any task",
+        "zh": "全方位解决方案"
+      },
+      "item_title3": {
+        "ru": "Долговечность и надежность",
+        "en": "<strong>Durability and reliability</strong>",
+        "zh": "<strong>持久耐用，可靠保障</strong>"
+      },
+      "item_descr3": {
+        "ru": "Устойчивость к агрессивным морским условиям",
+        "en": "Resistance to harsh marine conditions",
+        "zh": "抵御严苛海事环境"
+      },
+      "item_title4": {
+        "ru": "Техническая поддержка",
+        "en": "<strong>Technical support</strong>",
+        "zh": "技术支持"
+      },
+      "item_descr4": {
+        "ru": "Помощь в подборе и обслуживании",
+        "en": "Assistance with selection and maintenance",
+        "zh": "选型与维护支持"
+      }
+    },
+    "contact": {
+      "title": {
+        "ru": "Свяжитесь с нами",
+        "en": "Contact us",
+        "zh": "联系我们"
+      },
+      "descr": {
+        "ru": "«КИБЕР НЕВА» – комплексные решения по киберустойчивости судовых ИТ- и ОТ-систем.<br><br><br>Телефон:<strong> +7 (996) 795-36-09</strong><br>Email:<strong> </strong><strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>",
+        "en": "\"CYBER NEVA LLC\" – comprehensive cyber resilience solutions for shipboard IT and OT systems.<br><br>Phone:<strong> +7 (996) 795-36-09</strong><br>Email:<strong> </strong><strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>",
+        "zh": "赛博 涅瓦 - <strong>船用与港口不间断电源系统</strong><br><br>电话：<strong> +7 (996) 795-36-09</strong><br>邮箱：<strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>"
+      },
+      "text": {
+        "ru": "Отправляя письмо, я соглашаюсь на обработку персональных данных согласно <a href=\"/privacy\">политике конфиденциальности</a>.",
+        "en": "By sending the email, I consent to the processing of my personal data as described in the <a href=\"/privacy\">privacy policy</a>.",
+        "zh": "发送邮件即表示本人同意依照<a href=\"/privacy\">隐私政策</a>处理个人数据。"
+      },
+      "button1": {
+        "ru": "Отправить",
+        "en": "Send request",
+        "zh": "发送请求"
+      },
+      "placeholder_name": {
+        "ru": "Имя",
+        "en": "Name",
+        "zh": "姓名"
+      },
+      "placeholder_email": {
+        "ru": "Email",
+        "en": "Email",
+        "zh": "邮箱"
+      },
+      "placeholder_phone": {
+        "ru": "Phone",
+        "en": "Phone",
+        "zh": "+1(000)000-0000"
+      },
+      "placeholder_input": {
+        "ru": "Компания",
+        "en": "Company",
+        "zh": "公司名称"
+      }
+    }
+  }
+}

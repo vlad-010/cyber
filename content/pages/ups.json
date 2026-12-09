@@ -1,0 +1,240 @@
+{
+  "routes": {
+    "ru": "/ups_ru",
+    "en": "/ups_en",
+    "zh": "/ups_cn"
+  },
+  "legacyPages": {
+    "ru": "page71121139.html",
+    "en": "page79912186.html",
+    "zh": "page92253866.html"
+  },
+  "anchors": {
+    "ru": {},
+    "en": {
+      "rec1333369811": "rec1114926466",
+      "rec1333369821": "rec1114976036",
+      "rec1333369831": "rec1119754156",
+      "rec1333369841": "rec1114919876",
+      "rec1333369851": "rec1125075556",
+      "rec1333369861": "rec1125052421"
+    },
+    "zh": {
+      "rec1518392701": "rec1114926466",
+      "rec1518392731": "rec1114976036",
+      "rec1518392741": "rec1119754156",
+      "rec1518392751": "rec1114919876",
+      "rec1518392761": "rec1125075556",
+      "rec1518555991": "rec1125052421"
+    }
+  },
+  "title": {
+    "ru": "Источники бесперебойного питания (ИБП) морского исполнения ",
+    "en": "Uninterruptible power supply (UPS) systems for marine applications",
+    "zh": "船用级不间断电源(UPS)"
+  },
+  "description": {
+    "ru": "Обеспечение надежного электропитания для судовых и портовых систем",
+    "en": "ensuring reliable power supply for shipboard and port systems",
+    "zh": "为船舶及港口系统提供可靠电力保障"
+  },
+  "sections": {
+    "hero": {
+      "title": {
+        "ru": "<strong>Источники бесперебойного питания (ИБП) морского исполнения </strong>",
+        "en": "<strong>Marine uninterruptible power supplies (UPS)</strong>",
+        "zh": "船用级不间断电源(UPS)"
+      },
+      "descr": {
+        "ru": "Обеспечение надежного электропитания для судовых и портовых систем",
+        "en": "Ensuring reliable power supply for shipboard and port systems",
+        "zh": "为船舶及港口系统提供可靠电力保障"
+      },
+      "button1": {
+        "ru": "Получить консультацию",
+        "en": "Get a consultation",
+        "zh": "获取咨询"
+      }
+    },
+    "intro": {
+      "title": {
+        "ru": "Обеспечение надежного электропитания для судовых и портовых систем",
+        "en": "Ensuring reliable power supply for shipboard and port systems",
+        "zh": "为船舶与港口基础设施提供稳定电力保障"
+      },
+      "text": {
+        "ru": "Современные суда и морские объекты оснащены сложными компьютеризированными системами, отвечающими за навигацию, энергетические установки, грузопереработку и другие критические функции. Перебой в электропитании может привести к сбоям в работе оборудования, создавая угрозу для безопасности судна, экипажа и окружающей среды.",
+        "en": "Modern vessels and maritime facilities are equipped with complex computerized systems responsible for navigation, propulsion and power systems, cargo handling, and other critical functions. Any interruption in power supply can cause equipment malfunctions, posing risks to the safety of the vessel, the crew, and the environment.",
+        "zh": "现代船舶及海事设施普遍配备负责导航、推进与动力系统、货物装卸及其他关键功能的复杂计算机化控制系统。任何电力供应中断都可能导致设备故障，从而对船舶、船员及环境安全构成威胁。"
+      }
+    },
+    "features": {
+      "btitle": {
+        "ru": "<strong>Преимущества ИБП морского исполнения</strong>",
+        "en": "<strong>Advantages of Marine-Grade UPS</strong>",
+        "zh": "船用级UPS核心优势"
+      },
+      "bdescr": {
+        "ru": "Почему наши ИБП морского исполнения — лучший выбор?",
+        "en": "Why are our marine-grade UPS the best choice?",
+        "zh": "为何我们的船用级不间断电源(UPS)是最佳选择？"
+      },
+      "item_title1": {
+        "ru": "Надежность в экстремальных условиях",
+        "en": "<strong>Reliability in extreme conditions</strong>",
+        "zh": "极端工况可靠性"
+      },
+      "item_descr1": {
+        "ru": "- Устойчивость к влаге, солевому туману, вибрациям и перепадам температур<br>- Климатическое исполнение ОМ5 (работа в условиях высокой влажности и образования конденсата)",
+        "en": "- Resistance to moisture, salt fog, vibration, and temperature swings<br>- OM5 climatic rating (operation in conditions of high humidity and condensation)",
+        "zh": "<ul><li data-list=\"bullet\">耐潮湿/防盐雾/抗振动/宽温域工作</li><li data-list=\"bullet\">OM5气候等级认证（高湿度冷凝环境正常运行）</li></ul>"
+      },
+      "item_title2": {
+        "ru": "Технология двойного преобразования",
+        "en": "<strong>Double-conversion technology</strong>",
+        "zh": "在线双转换技术"
+      },
+      "item_descr2": {
+        "ru": "- Стабильное и качественное электропитание при нестабильном входном напряжении<br>- Чистая синусоида на выходе для чувствительного судового оборудования",
+        "en": "- Stable, high-quality power even with unstable input voltage<br>- Pure sine-wave output for sensitive shipboard equipment",
+        "zh": "<ul><li data-list=\"bullet\">输入电压波动时保持稳定输出</li><li data-list=\"bullet\">为敏感船载设备提供纯净正弦波输出</li></ul>"
+      },
+      "item_title3": {
+        "ru": "Широкий диапазон мощности",
+        "en": "<strong>Wide power range</strong>",
+        "zh": "全功率段覆盖"
+      },
+      "item_descr3": {
+        "ru": "- От 1 кВА до 200 кВА – решения для любых задач, от малых судовых систем до крупных портовых объектов",
+        "en": "- From 1 kVA to 200 kVA — solutions for any task, from small shipboard systems to large port facilities",
+        "zh": "<ul><li data-list=\"bullet\">功率范围：1-200千伏安(kVA)——涵盖从小型船载系统到大型港口设施的全场景解决方案</li></ul>"
+      },
+      "item_title4": {
+        "ru": "Сертификация и долговечность",
+        "en": "<strong>Certification &amp; Durability</strong>",
+        "zh": "认证资质与耐久性能"
+      },
+      "item_descr4": {
+        "ru": "- Все ИБП имеют сертификаты РМРС, подтверждающие соответствие требованиям безопасности<br>- Срок эксплуатации - до 25 лет<br>- Минимальное техническое обслуживание",
+        "en": "- All UPS units carry RMRS certificates, confirming compliance with safety requirements<br>- Service life up to 25 years<br>- Minimal maintenance",
+        "zh": "<ul><li data-list=\"bullet\">全系列通过俄罗斯海事船级社(RMRS)认证，符合安全规范要求</li><li data-list=\"bullet\">使用寿命长达25年</li><li data-list=\"bullet\">维护成本极低</li></ul>"
+      }
+    },
+    "equipment": {
+      "btitle": {
+        "ru": "<strong>Основные модели ИБП морского исполнения </strong>",
+        "en": "<strong>Key Marine-Grade UPS Models</strong>",
+        "zh": "船用级UPS重点型号"
+      },
+      "item_title1": {
+        "ru": "<strong>Однофазные ИБП (1–10 кВА)</strong>",
+        "en": "<strong>Single-phase UPS (1–10 kVA)</strong>",
+        "zh": "单相不间断电源（1-10千伏安）"
+      },
+      "item_descr1": {
+        "ru": "✔ Мощность: от 1 до 10 кВА <br>✔ Технология двойного преобразования <br>✔ Широкий диапазон входного напряжения (120–290 В) <br>✔ Встроенная защита от перенапряжения <br>✔ Поддержка плат сетевого управления (ПСУ) <br>✔ Сертификат типового одобрения РМРС",
+        "en": "✔ Power: 1–10 kVA<br>✔ Double-conversion topology<br>✔ Wide input voltage range: 120–290 V<br>✔ Built-in surge/overvoltage protection<br>✔ Support for network management cards (NMC/SNMP)<br>✔ RMRS Type Approval Certificate",
+        "zh": "✔ 功率：1-10千伏安(kVA) <br>✔ 双变换拓扑结构<br>✔ 宽输入电压范围：120-290伏<br>✔ 内置浪涌/过电压保护<br>✔ 支持网络管理卡（NMC/SNMP协议）<br>✔ 持有俄罗斯海事船级社型式认可证书"
+      },
+      "item_title2": {
+        "ru": "<strong>Трехфазные ИБП (10–200 кВА)</strong>",
+        "en": "<strong>Three-phase UPS (10–200 kVA)</strong>",
+        "zh": "三相不间断电源（10-200千伏安）"
+      },
+      "item_descr2": {
+        "ru": "✔ Мощность: от 10 до 200 кВА <br>✔ Коэффициент выходной мощности = 1 <br>✔ Встроенные реле контроля изоляции <br>✔ Система принудительной вентиляции и обогрева шкафа <br>✔ Степень защиты IP22-IP44<br>✔ Сертификат типового одобрения РМРС",
+        "en": "✔ Power: 10–200 kVA<br>✔ Output power factor: 1 (unity PF)<br>✔ Built-in insulation monitoring relays<br>✔ Forced ventilation and cabinet heaters<br>✔ Ingress protection rating: IP22–IP44<br>✔ RMRS Type Approval Certificate",
+        "zh": "✔ 额定功率：10-200千伏安<br>✔ 输出功率因数：1（纯阻性负载）<br>✔ 内置绝缘监测继电器<br>✔ 强制风冷与机柜加热系统<br>✔ 防护等级：IP22至IP44<br>✔ 俄罗斯海事船级社型式认可证书"
+      }
+    },
+    "advantages": {
+      "btitle": {
+        "ru": "<strong>Почему выбирают нас?</strong>",
+        "en": "<strong>Why clients choose us?</strong>",
+        "zh": "客户为何选择我们？"
+      },
+      "item_title1": {
+        "ru": "Сертифицированное оборудование",
+        "en": "<strong style=\"color: rgb(255, 255, 255);\">Certified Equipment</strong>",
+        "zh": "<strong style=\"color: rgb(255, 255, 255);\">认证设备</strong>"
+      },
+      "item_descr1": {
+        "ru": "Соответствие требованиям РМРС и международным стандартам",
+        "en": "<span style=\"color: rgb(255, 255, 255);\">Compliance with RMRS requirements and international standards</span>",
+        "zh": "<span style=\"color: rgb(255, 255, 255);\">符合俄罗斯海事船级社（RMRS）及国际标准要求</span>"
+      },
+      "item_title2": {
+        "ru": "Широкий ассортимент",
+        "en": "<strong>Wide range</strong>",
+        "zh": "<strong>产品系列齐全</strong>"
+      },
+      "item_descr2": {
+        "ru": "Решения для любых задач",
+        "en": "Solutions for any task",
+        "zh": "全方位解决方案"
+      },
+      "item_title3": {
+        "ru": "Долговечность и надежность",
+        "en": "<strong>Durability and reliability</strong>",
+        "zh": "<strong>持久耐用，可靠保障</strong>"
+      },
+      "item_descr3": {
+        "ru": "Устойчивость к агрессивным морским условиям",
+        "en": "Resistance to harsh marine conditions",
+        "zh": "抵御严苛海事环境"
+      },
+      "item_title4": {
+        "ru": "Техническая поддержка",
+        "en": "<strong>Technical support</strong>",
+        "zh": "技术支持"
+      },
+      "item_descr4": {
+        "ru": "Помощь в подборе и обслуживании",
+        "en": "Assistance with selection and maintenance",
+        "zh": "选型与维护支持"
+      }
+    },
+    "contact": {
+      "title": {
+        "ru": "Свяжитесь с нами",
+        "en": "Contact us",
+        "zh": "联系我们"
+      },
+      "descr": {
+        "ru": "«КИБЕР НЕВА» – системы бесперебойного питания для морских и портовых систем! <br><br><br>Телефон:<strong> +7 (996) 795-36-09</strong><br>Email:<strong> </strong><strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>",
+        "en": "«CYBER NEVA» — Uninterruptible power systems for marine and port systems!<br><br><br>Phone:<strong> +7 (996) 795-36-09</strong><br>Email:<strong> </strong><strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>",
+        "zh": "赛博 涅瓦 - <strong>船用与港口不间断电源系统</strong><br><br>电话：<strong> +7 (996) 795-36-09</strong><br>邮箱：<strong style=\"color: rgb(255, 133, 133);\"><a href=\"mailto:projectmanager@cyberneva.ru\" style=\"color: rgb(255, 133, 133);\">projectmanager@cyberneva.ru</a></strong>"
+      },
+      "text": {
+        "ru": "Отправляя письмо, я соглашаюсь на обработку персональных данных согласно <a href=\"/privacy\">политике конфиденциальности</a>.",
+        "en": "By sending the email, I consent to the processing of my personal data as described in the <a href=\"/privacy\">privacy policy</a>.",
+        "zh": "发送邮件即表示本人同意依照<a href=\"/privacy\">隐私政策</a>处理个人数据。"
+      },
+      "button1": {
+        "ru": "Отправить",
+        "en": "Send request",
+        "zh": "发送请求"
+      },
+      "placeholder_name": {
+        "ru": "Имя",
+        "en": "Name",
+        "zh": "姓名"
+      },
+      "placeholder_email": {
+        "ru": "Email",
+        "en": "Email",
+        "zh": "邮箱"
+      },
+      "placeholder_phone": {
+        "ru": "Phone",
+        "en": "Phone",
+        "zh": "+1(000)000-0000"
+      },
+      "placeholder_input": {
+        "ru": "Компания",
+        "en": "Company",
+        "zh": "公司名称"
+      }
+    }
+  }
+}
