@@ -31,16 +31,35 @@ if (portalButton) portalButton.addEventListener('click', () => {
   const note = document.getElementById('access-note');
   note.hidden = false; note.focus();
 });
-// Restore the published moving backgrounds only when visible. The local cover is the fallback.
-if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  const observer = new IntersectionObserver(entries => {
-    for (const {target, isIntersecting} of entries) {
-      if (!isIntersecting || !target.offsetWidth) continue;
-      const frame = document.createElement('iframe');
-      frame.src = 'https://kinescope.io/embed/' + encodeURIComponent(target.dataset.backgroundVideo) + '?autoplay=1&muted=1&loop=1&controls=0';
-      frame.allow = 'autoplay'; frame.tabIndex = -1; frame.title = 'Background video'; frame.setAttribute('aria-hidden','true');
-      target.append(frame); observer.unobserve(target);
-    }
-  });
-  for (const cover of document.querySelectorAll('[data-background-video]')) observer.observe(cover);
+// Reveal a background player only after playback starts. The local photo remains visible offline.
+const covers = document.querySelectorAll('[data-background-video]');
+if (covers.length && 'IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  window.onKinescopeIframeAPIReady = factory => {
+    const observer = new IntersectionObserver(entries => {
+      for (const {target, isIntersecting} of entries) {
+        if (!isIntersecting || !target.offsetWidth) continue;
+        observer.unobserve(target);
+        const frame = document.createElement('iframe');
+        frame.id = target.id + '-video';
+        frame.title = 'Background video';
+        frame.tabIndex = -1;
+        frame.setAttribute('aria-hidden', 'true');
+        target.append(frame);
+        factory.create(frame.id, {
+          url: 'https://kinescope.io/' + encodeURIComponent(target.dataset.backgroundVideo),
+          size: { width: '100%', height: '100%' },
+          behavior: { autoPlay: true, muted: true, loop: true, keyboard: false },
+          ui: { controls: false }
+        }).then(player => {
+          player.on(player.Events.Playing, () => target.classList.add('playing'));
+          player.on(player.Events.Error, () => target.classList.remove('playing'));
+        }).catch(() => target.classList.remove('playing'));
+      }
+    });
+    covers.forEach(cover => observer.observe(cover));
+  };
+  const sdk = document.createElement('script');
+  sdk.src = 'https://player.kinescope.io/latest/iframe.player.js';
+  sdk.async = true;
+  document.head.append(sdk);
 }

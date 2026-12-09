@@ -38,3 +38,5 @@ body.t-body{margin:0;background:var(--navy);font-family:Arial,Helvetica,sans-ser
 .t106 .t-text{overflow-wrap:anywhere}
 @media(max-width:1090px){.menu-toggle{display:block;cursor:pointer;border:1px solid #91a8b8;border-radius:5px;color:white;background:transparent;font-size:23px;padding:3px 10px}.masthead nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--navy);padding:18px 22px;max-height:75vh;overflow:auto;font-size:16px;align-items:stretch}.masthead nav.open{display:flex;flex-direction:column}.masthead details div{position:static;margin-top:6px;box-shadow:none}.masthead nav>a{padding:6px 0}.masthead nav>.portal-link{padding:8px 12px;align-self:flex-start}.masthead-logo img{width:130px}.masthead{min-height:58px}.lang-links{gap:14px}}
 @media(max-width:600px){.enquiry{grid-template-columns:1fr}.partners-grid{grid-template-columns:repeat(3,1fr);gap:8px}.partners-grid a{height:62px}.partners-grid img{max-height:43px}.site-footer{font-size:14px}}
+
+.t-cover__carrier iframe{opacity:0}.t-cover__carrier.playing iframe{opacity:1}
