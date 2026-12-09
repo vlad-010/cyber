@@ -7,27 +7,66 @@
     </div>
     <div class="catalog-viewer">
       <div class="catalog-figures" aria-live="polite">{{model_figures}}</div>
-      <div class="catalog-picker" role="group" aria-label="{{catalog.current}}" hidden>{{model_choices}}</div>
+      <nav class="catalog-picker" aria-label="{{catalog.current}}">{{model_choices}}</nav>
     </div>
   </section>
-  <section id="models" class="catalog-models">{{model_table}}</section>
-  <div class="catalog-details">
-    <section>
-      <h2>{{catalog.specs}}</h2>
-      <dl>
-        <div><dt>{{catalog.input}}</dt><dd>{{catalog.input_value}}</dd></div>
-        <div><dt>{{catalog.output}}</dt><dd>{{catalog.output_value}}</dd></div>
-        <div><dt>{{catalog.temperature}}</dt><dd>{{catalog.temp_value}}</dd></div>
-        <div><dt>{{catalog.housing}}</dt><dd>IP20</dd></div>
-      </dl>
-    </section>
-    <section class="catalog-docs">
-      <h2>{{catalog.docs}}</h2>
-      <a class="catalog-action" href="{{catalog_pdf}}" download hreflang="ru">{{catalog.pdf}} <span aria-hidden="true">↓</span></a>
-      <p>{{catalog.pdf_note}}</p>
-      <a href="/tpost/ipiv-mr-power-supplies-{{lang}}/">{{catalog.certificate}}</a>
-    </section>
-  </div>
+  <nav class="catalog-index" aria-label="{{handbook.catalog_nav}}">
+    <a href="#models">{{handbook.models_short}}</a><a href="#system">{{handbook.system}}</a>
+    <a href="#modules">{{handbook.options}}</a><a href="#mounting">{{handbook.draw_short}}</a>
+    <a href="#documents">{{handbook.docs_short}}</a><a href="#ordering">{{handbook.support}}</a>
+  </nav>
+  <section id="models" class="catalog-models catalog-section">
+    <h2>{{catalog.table}}</h2>
+    <ul class="model-grid">{{model_cards}}</ul>
+    <details class="model-comparison"><summary>{{catalog.compare}}</summary>{{model_table}}</details>
+  </section>
+  <section id="system" class="catalog-section system-intro">
+    <div class="catalog-split">
+      <div><h2>{{handbook.system}}</h2><p>{{handbook.system_text}}</p><a href="https://pk-opti.ru/">{{handbook.source_site}}</a></div>
+      <img class="system-photo" src="/images/ipiv-mr/bridge-delivery.webp" alt="" loading="lazy">
+    </div>
+    <div class="catalog-split system-scheme">
+      <a class="diagram-link" href="/images/ipiv-mr/system-diagram.webp"><img src="/images/ipiv-mr/system-diagram.webp" alt="{{handbook.scheme_alt}}" loading="lazy"></a>
+      <div><h3>{{handbook.scheme}}</h3><p>{{handbook.scheme_text}}</p></div>
+    </div>
+  </section>
+  <section id="specifications" class="catalog-section catalog-specifications">
+    <h2>{{catalog.specs}}</h2>
+    <dl class="catalog-specs">
+      <div><dt>{{catalog.input}}</dt><dd>{{catalog.input_value}}</dd></div>
+      <div><dt>{{catalog.output}}</dt><dd>{{catalog.output_value}}</dd></div>
+      <div><dt>{{catalog.temperature}}</dt><dd>{{catalog.temp_value}}</dd></div>
+      <div><dt>{{handbook.cold}}</dt><dd>−45 °C</dd></div>
+      <div><dt>{{catalog.housing}}</dt><dd>IP20</dd></div>
+    </dl>
+    <div class="catalog-columns"><div><h3>{{handbook.electrical}}</h3><p>{{handbook.electrical_text}}</p></div>
+      <div><h3>{{handbook.protection}}</h3><p>{{handbook.protection_text}}</p></div></div>
+  </section>
+  <section id="modules" class="catalog-section catalog-modules">
+    <h2>{{handbook.options}}</h2><p class="module-status">{{handbook.status}}</p>
+    {{catalog_modules}}
+  </section>
+  <section id="mounting" class="catalog-section catalog-mounting">
+    <div class="catalog-split">
+      <div><h2>{{handbook.installation}}</h2><p>{{handbook.mount_text}}</p></div>
+      <div class="drawing-pair">
+        <a class="diagram-link" href="/images/ipiv-mr/mount-plate-a.webp"><img src="/images/ipiv-mr/mount-plate-a.webp" alt="{{handbook.drawing_a}}" loading="lazy"></a>
+        <a class="diagram-link" href="/images/ipiv-mr/mount-plate-b.webp"><img src="/images/ipiv-mr/mount-plate-b.webp" alt="{{handbook.drawing_b}}" loading="lazy"></a>
+      </div>
+    </div>
+  </section>
+  <section id="documents" class="catalog-section catalog-docs">
+    <h2>{{handbook.documentation}}</h2><p>{{handbook.doc_text}}</p>
+    <div class="docs-previews">
+      <a href="{{catalog_pdf}}#page=5"><img src="/images/ipiv-mr/conformity-docs.webp" alt="" loading="lazy"><strong>{{handbook.approvals}}</strong></a>
+      <a href="{{catalog_pdf}}#page=6"><img src="/images/ipiv-mr/engineering-docs.webp" alt="" loading="lazy"><strong>{{handbook.engineering}}</strong></a>
+    </div>
+    <div class="document-actions"><a class="catalog-action" href="{{catalog_pdf}}" download hreflang="ru">{{catalog.pdf}} ↓</a><a href="/tpost/ipiv-mr-power-supplies-{{lang}}/">{{catalog.certificate}}</a></div><small>{{catalog.pdf_note}}</small>
+  </section>
+  <section id="ordering" class="catalog-section catalog-ordering"><div class="catalog-split">
+    <div><h2>{{handbook.support}}</h2><p>{{handbook.support_text}}</p></div>
+    <address><div><a href="mailto:akarelskiy@cyberneva.ru">akarelskiy@cyberneva.ru</a><a href="tel:+79217433663">+7 (921) 743-36-63</a></div>
+      <div><a href="mailto:projectmanager@cyberneva.ru">projectmanager@cyberneva.ru</a><a href="tel:+79967953609">+7 (996) 795-36-09</a></div></address>
+  </div></section>
 </div>
-{{contact_block}}
 <script src="/js/power-catalog.js" defer></script>

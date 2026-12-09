@@ -4,7 +4,7 @@
     "ru": {
       "title": "Безопасность в море",
       "summary": "ООО \"КИБЕР НЕВА\" о современных методах защиты судов",
-      "body": "",
+      "body": "<p>В интервью «Корабел.ру» генеральный директор «КИБЕР НЕВА» Евгения Гузенко рассказала, как компания готовит судно и экипаж к киберинцидентам. Аудит начинается с перечня оборудования и программного обеспечения: специалисты выясняют, какие системы критичны для судна и как они связаны.</p><p>По результатам обследования команда проектирует зоны безопасности, подбирает средства защиты, готовит документацию и проводит приёмочные испытания. На тренировках экипаж отрабатывает действия при фишинге, потере навигации и нарушении работы беспроводной сети.</p><p>После инцидента важно изолировать затронутый сегмент, восстановить работу и разобрать случившееся. Результаты разбора используют при обновлении планов реагирования.</p>",
       "image": "/news/68514afb3-IMG_4798.png",
       "route": "/tpost/maritime-security-ru",
       "source": "https://www.korabel.ru/news/comments/kiberbezopasnost_v_more_sovremennye_metody_zaschity_sudov.html",
@@ -15,7 +15,7 @@
     "en": {
       "title": "Maritime security",
       "summary": "CYBER NEVA LLC on modern methods of vessel protection",
-      "body": "",
+      "body": "<p>In an interview with Korabel.ru, Cyber Neva CEO Evgeniya Guzenko described how the company helps ships and crews prepare for cyber incidents. An audit starts with an inventory of hardware and software to identify critical onboard systems and their connections.</p><p>The team then designs security zones, selects protective measures, prepares documentation and conducts acceptance tests. Crew exercises cover phishing, loss of navigation and compromised wireless networks.</p><p>Incident response includes isolating the affected segment, restoring operations and reviewing what happened. The findings inform the next revision of the response plan.</p>",
       "image": "/news/d411ea064-image.png",
       "route": "/tpost/maritime-security-en",
       "source": "https://www.korabel.ru/news/comments/kiberbezopasnost_v_more_sovremennye_metody_zaschity_sudov.html",
@@ -26,7 +26,7 @@
     "zh": {
       "title": "海事安全",
       "summary": "赛博涅瓦有限责任公司解析船舶防护现代技术",
-      "body": "",
+      "body": "<p>在接受 Korabel.ru 采访时，赛博涅瓦总经理叶夫根尼娅·古坚科介绍了公司如何帮助船舶和船员应对网络安全事件。审计从软硬件清单入手，以确定船上的关键系统及其相互连接方式。</p><p>团队据此设计划分安全区域、选择防护措施、编制文件并开展验收试验。船员通过演练学习如何应对网络钓鱼、导航中断和无线网络受损。</p><p>事件发生后，需要隔离受影响的网段、恢复运行并复盘，再根据调查结果更新应急预案。</p>",
       "image": "/news/d411ea064-image.png",
       "route": "/tpost/maritime-security-zh",
       "source": "https://www.korabel.ru/news/comments/kiberbezopasnost_v_more_sovremennye_metody_zaschity_sudov.html",

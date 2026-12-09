@@ -44,6 +44,8 @@ def translated(mapping, field, allow_empty=False):
 
 
 def path_url(route):
+    if route.endswith('.html'):
+        return route
     return route.rstrip('/') + '/'
 
 
@@ -56,7 +58,7 @@ def page_meta(routes, lang, title, description):
     links += f'<link rel="alternate" hreflang="x-default" href="{BASE}{quote(path_url(routes["ru"]))}">'
     brand = {'ru': 'Логотип КИБЕР НЕВА', 'en': 'Cyber Neva logo', 'zh': '赛博涅瓦标志'}
     share = render(layout('share'), {'share_url': BASE + '/images/cyber-neva-share.jpg', 'share_alt': brand[lang]})
-    return dict(lang=lang, page_title=escape(title), meta_description=escape(plain(description)), social_image=share,
+    return dict(lang=lang, page_title=escape(title), meta_description=escape(plain(description)), social_image=share, robots_meta='',
                 canonical=BASE + quote(path_url(routes[lang])), alternates=links)
 
 
@@ -66,7 +68,7 @@ def write_text(out, name, text):
     target.write_text(text, encoding='utf-8')
 
 
-def article_html(routes, lang, item, home, day=None):
+def article_html(routes, lang, item, home, contact_block, day=None):
     image = item.get('image', '')
     body = item.get('body', '')
     source = item.get('source', '')
@@ -76,12 +78,14 @@ def article_html(routes, lang, item, home, day=None):
     cover = ''
     if image and not re.search(r'<(?:img|iframe|video)\b', body, re.I):
         cover = f'<img class="cover" src="{escape(image)}" alt="{escape(item.get("imageAlt") or item["title"])}">'
+        if item.get('imageCaption'):
+            cover = f'<figure class="news-cover">{cover}<figcaption>{escape(item["imageCaption"])}</figcaption></figure>'
     nav = []
     for key in LANGS:
         current = ' aria-current="page"' if key == lang else ''
         nav.append(f'<a href="{escape(path_url(routes[key]))}" lang="{key}" hreflang="{key}"{current}>{NAMES[key]}</a>')
     data = page_meta(routes, lang, item['title'], item['summary'])
-    data.update(home=home, back_url=home + ('#news' if day else ''), back_label=NEWS[lang] if day else HOME[lang],
+    data.update(home=home, contact_block=contact_block, back_url=home + ('#news' if day else ''), back_label=NEWS[lang] if day else HOME[lang],
                 language_label=LANG_LABEL[lang], language_links=''.join(nav),
                 date_line=f'<time datetime="{day}">{date.fromisoformat(day):%d.%m.%Y}</time>' if day else '',
                 cover=cover, summary='<div class="summary">'+item['summary']+'</div>' if item['summary'] and (not body or not day) else '',
@@ -133,7 +137,6 @@ def sitemap(out, name, routes, index=False):
 def public_assets(out):
     shutil.copytree(ROOT/'assets', out, dirs_exist_ok=True)
     write_text(out, 'robots.txt', f'User-agent: *\nDisallow: /members/\nSitemap: {BASE}/sitemap.xml\nSitemap: {BASE}/sitemap-feeds.xml\n')
-    write_text(out, '404.html', '<!doctype html><html lang="ru"><meta charset="utf-8"><title>404 · Cyber Neva</title><h1>404</h1><a href="/">Cyber Neva</a></html>')
 
 
 def language_links(routes, current):
@@ -154,28 +157,58 @@ def navbar(pages, lang, nav):
     }
 
 
+def component_catalog(page, lang):
+    labels = {key: values[lang] for key, values in page['sections']['handbook'].items()}
+    template = layout('catalog-module')
+    blocks = []
+    for module in page['modules']:
+        columns = [labels[key] for key in module['columns']]
+        headings = ''.join(f'<th scope="col">{escape(label)}</th>' for label in columns)
+        rows = []
+        for row in module['rows']:
+            if len(row) != len(columns):
+                raise ValueError(f'Column count mismatch in {module["key"]}')
+            cells = ''.join(f'<td data-label="{escape(label)}">{escape(value)}</td>'
+                            for label, value in zip(columns[1:], row[1:]))
+            rows.append(f'<tr><th scope="row">{escape(row[0])}</th>{cells}</tr>')
+        drawings = ''.join(f'<a href="/images/ipiv-mr/{file}.webp">{escape(labels[key])}</a>'
+                           for key, file in module['drawings'])
+        blocks.append(render(template, dict(
+            title=labels[module['key']+'_name'], description=labels[module['key']+'_text'],
+            photo=module['image'], variants=labels['versions'], headings=headings, rows=''.join(rows),
+            drawings=drawings, source=page['document']+'#page='+str(module['page']), pdf_label=labels['docs_link'])))
+    return ''.join(blocks)
+
+
 def power_catalog(page, lang):
     labels = {key: value[lang] for key, value in page['sections']['catalog'].items()}
-    rows, choices, figures = [], [], []
+    rows, choices, figures, cards = [], [], [], []
+    card_template = layout('catalog-card')
     for model in page['models']:
         amps, sku = model['amps'], escape(model['sku'])
         name = escape(model['model'])
         group = escape(labels['group_pattern'].format(amps=amps))
         power = f'{model["watts"]} {labels["watt"]}'
+        peak = model['peak_amps'].replace('.', ',') if lang == 'ru' else model['peak_amps']
+        model_id = 'model-' + sku
+        image = escape(model['image'])
         rows.append(f'<tr><th scope="row" data-label="{escape(labels["sku"])}">{sku}</th>'
                     f'<td lang="ru">{name.replace("/", "/<wbr>")}</td><td>{group}</td>'
-                    f'<td data-label="{escape(labels["power"])}">{power}</td></tr>')
-        selected = amps == 20
-        choices.append(f'<button type="button" data-model="{amps}" aria-pressed="{str(selected).lower()}">'
-                       f'{amps} {labels["amp"]}</button>')
-        hidden = '' if selected else ' hidden'
-        figures.append(f'<figure data-amps="{amps}"{hidden}><img src="{escape(model["image"])}" alt="{name}">'
+                    f'<td data-label="{escape(labels["power"])}">{power}</td>'
+                    f'<td data-label="{escape(labels["peak"])}">{peak} {labels["amp"]}</td></tr>')
+        choices.append(f'<a href="#{model_id}">{amps} {labels["amp"]}</a>')
+        default = ' data-default' if amps == 20 else ''
+        figures.append(f'<figure id="{model_id}" data-amps="{amps}"{default}><img src="{image}" alt="{name}">'
                        f'<figcaption><strong>{amps} {labels["amp"]} · {power}</strong>'
                        f'<span>{labels["sku"]} {sku}</span></figcaption></figure>')
+        cards.append(render(card_template, dict(model_id=model_id, image=image, series=labels['series'],
+                            current=f'{amps} {labels["amp"]}', voltage=labels['voltage'], power=power,
+                            sku_label=labels['sku'], sku=sku)))
     table = (f'<table class="product-models"><caption>{labels["table"]}</caption><thead><tr>' +
-             ''.join(f'<th scope="col">{labels[k]}</th>' for k in ('sku', 'name', 'group', 'power')) +
+             ''.join(f'<th scope="col">{labels[k]}</th>' for k in ('sku', 'name', 'group', 'power', 'peak')) +
              '</tr></thead><tbody>' + ''.join(rows) + '</tbody></table>')
     return dict(model_table=table, model_choices=''.join(choices), model_figures=''.join(figures),
+                model_cards=''.join(cards), catalog_intro=labels['catalog_intro'], catalog_open=labels['open'],
                 catalog_url=path_url(page['routes'][lang]), catalog_label=labels['catalog_link'],
                 catalog_pdf=page['document'])
 
@@ -186,20 +219,23 @@ def build(out):
     nav = read_json(ROOT/'content/navigation.json')
     ui = read_json(ROOT/'content/interface.json')
     catalogs = {lang: power_catalog(pages['ipiv-mr'], lang) for lang in LANGS}
-    contact_media = {
-        'home': ('5MCyCngUfBCXCPX6jRKWod', '/images/home-contact-poster.jpg'),
-        'inner': ('mySLSjYDDXof9mKwzBfELQ', '/images/inner-contact-poster.jpg'),
+    interface = {
+        lang: {key: translated(value, key)[lang] for key, value in ui.items()}
+        for lang in LANGS
     }
+    contact_template = layout('contact')
+    contacts = {lang: render(contact_template, interface[lang]) for lang in LANGS}
+    error_routes = {'ru':'/404.html', 'en':'/en/404.html', 'zh':'/zh/404.html'}
     portal_routes = {'ru':'/members/login','en':'/en/members/login','zh':'/zh/members/login'}
     localized = {r: page['routes'] for page in pages.values() for r in page['routes'].values()}
-    written = set()
-    def publish(route, text):
+    written = {}
+    def publish(route, text, lang):
         if not route.startswith('/') or route.startswith('//') or any(x in ('.','..') for x in route.split('/')) or any(x in route for x in ('?','#','\\')):
             raise ValueError(f'Invalid route: {route}')
         name = (PurePosixPath(route.lstrip('/'))/'index.html').as_posix()
         if name in written or (out/name).exists():
             raise ValueError(f'Duplicate route: {route}')
-        written.add(name)
+        written[name] = lang
         write_text(out,name,text)
 
     articles = sorted(((p.stem,read_json(p)) for p in (ROOT/'content/news').glob('*.json')), key=lambda v:(v[1]['date'],v[0]), reverse=True)
@@ -217,18 +253,17 @@ def build(out):
         date.fromisoformat(day)
         items=translated(article['translations'],key)
         routes={lang:item['route'] for lang,item in items.items()}
-        for field in ('title','summary','route'):
+        for field in ('title','summary','route','image'):
             translated({lang:item.get(field,'') for lang,item in items.items()},key+'.'+field)
-        # A link-only publication needs a destination. A new article needs content in each language.
         for lang,item in items.items():
             if '{{model_table}}' in item.get('body', ''):
                 item = {**item, 'body': render(item['body'], catalogs[lang])}
-            if not item.get('body') and not item.get('source') and not article.get('summaryOnly',False):
-                raise ValueError(f'{key}/{lang}: body or source is required')
+            if not plain(re.sub(r'<a\b[^>]*>.*?</a>', '', item.get('body',''), flags=re.I | re.S)):
+                raise ValueError(f'{key}/{lang}: full article text is required')
             for image in [item.get('image',''), *re.findall(r'<img\b[^>]*\bsrc="([^"]+)"',item.get('body',''))]:
                 if image and (not image.startswith('/') or not (out/image[1:]).is_file()):
                     raise ValueError(f'{key}/{lang}: missing local image {image}')
-            publish(routes[lang],article_html(routes,lang,item,path_url(pages['main']['routes'][lang]),day))
+            publish(routes[lang],article_html(routes,lang,item,path_url(pages['main']['routes'][lang]),contacts[lang],day),lang)
             url=path_url(routes[lang])
             feed_maps[lang].append(url)
             cards[lang].append(news_card(item,day))
@@ -252,7 +287,7 @@ def build(out):
             for lang,item in items.items():
                 if not all(item.get(f,'').strip() for f in ('title','summary','body')):
                     raise ValueError(f'{key}/{lang}: title, summary and body are required')
-                publish(routes[lang],article_html(routes,lang,item,path_url(pages['main']['routes'][lang])))
+                publish(routes[lang],article_html(routes,lang,item,path_url(pages['main']['routes'][lang]),contacts[lang]),lang)
             continue
         template=layout(key)
         fields={section+'.'+k:translated(v,key+'.'+section+'.'+k) for section,values in page['sections'].items() for k,v in values.items()}
@@ -262,13 +297,14 @@ def build(out):
             values={k:migrated_links(v[lang],lang,localized) for k,v in fields.items()}
             values.update({k:translated(v,k)[lang] for k,v in nav.items()})
             values.update(page_meta(routes,lang,page['title'][lang],page['description'][lang]))
-            values.update({k:translated(v,k)[lang] for k,v in ui.items()})
+            values.update(interface[lang])
             values.update(navbar(pages,lang,nav))
             values.update(catalogs[lang])
+            if key == 'ipiv-mr':
+                values['catalog_modules'] = component_catalog(page, lang)
             values.update(home=path_url(pages['main']['routes'][lang]), portal=path_url(portal_routes[lang]),
                           language_links=language_links(routes,lang), stylesheet=key)
-            video, poster = contact_media['home' if key == 'main' else 'inner']
-            values['contact_block'] = render(layout('contact'), dict(values, contact_video=video, contact_poster=poster))
+            values['contact_block'] = contacts[lang]
             for i,l in enumerate(k for k in LANGS if k!=lang):
                 values['switch_url_'+str(i)]=path_url(routes[l])
                 values['switch_label_'+str(i)]=NAMES[l]
@@ -283,20 +319,33 @@ def build(out):
                 doc=doc.replace('<div id="'+new+'"','<span id="'+old+'"></span><div id="'+new+'"',1)
             values['content']=doc
             doc=render(layout('shell'),values)
-            publish(routes[lang],doc)
+            publish(routes[lang],doc,lang)
             if lang in page.get('legacyPages',{}):
                 old=page['legacyPages'][lang]
                 u=path_url(routes[lang])
                 redirects.append(f'/{old} {u} 301')
                 write_text(out,old,'<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url='+escape(u)+'"><a href="'+escape(u)+'">'+escape(page['title'][lang])+'</a><script>location.replace('+json.dumps(u)+'+location.search+location.hash)</script>')
     for lang in LANGS:
-        values={k:translated(v,k)[lang] for k,v in {**ui, **nav}.items()}
+        values={**interface[lang], **{k:translated(v,k)[lang] for k,v in nav.items()}}
         values.update(page_meta(portal_routes,lang,nav['menu_16'][lang],ui['invite'][lang]))
         values.update(navbar(pages,lang,nav))
         values.update(home=path_url(pages['main']['routes'][lang]),portal=path_url(portal_routes[lang]),
-                      stylesheet='main',language_links=language_links(portal_routes,lang))
+                      stylesheet='main',language_links=language_links(portal_routes,lang),contact_block=contacts[lang])
         values['content']=render(layout('portal'),values)
-        publish(portal_routes[lang],render(layout('shell'),values))
+        publish(portal_routes[lang],render(layout('shell'),values),lang)
+
+        title = values['not_found_title']
+        values.update(page_meta(error_routes,lang,'404 · '+title+' · Cyber Neva',title))
+        values.update(catalogs[lang], stylesheet='not-found', language_links=language_links(error_routes,lang),
+                      robots_meta='<meta name="robots" content="noindex">')
+        values['content'] = render(layout('404'), values)
+        error_page = render(layout('shell'), values)
+        write_text(out, error_routes[lang].lstrip('/'), error_page)
+        # Legacy translated sections use their own directories outside /en/ and /zh/.
+        if lang != 'ru':
+            for name, page_lang in written.items():
+                if page_lang == lang and not name.startswith(lang + '/'):
+                    write_text(out, PurePosixPath(name).parent/'404.html', error_page)
     for old in ('page71604185.html','page71604197.html'):
         redirects.append(f'/{old} / 301')
         write_text(out,old,'<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=/"><a href="/">Cyber Neva</a>')

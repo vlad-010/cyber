@@ -15,7 +15,7 @@
     "en": {
       "title": "How to protect yourself and your fleet from cyber attacks?",
       "summary": "Modern vessels are complex technological systems with computerized controls for navigation, power generation, and cargo operations. However, the increase in automation also raises the risk of cyber attacks on critical shipboard systems.",
-      "body": "",
+      "body": "<p>Navigation, power generation and cargo handling depend on interconnected computer systems. Cyber Neva helps shipyards, shipowners and equipment manufacturers document and assess those systems against the applicable Russian Maritime Register of Shipping rules, including Part XXI, and IACS UR E26/E27.</p><p>For a shipyard, the work begins with an inventory of computer-based systems, a diagram of security zones and communication paths, and a description of the safeguards. The integration team groups systems into zones, configures firewalls and intrusion detection, develops the vessel’s cyber resilience test programme and records the results. Changes to hardware or software must also be reflected in the documentation. For annual surveys, Cyber Neva helps shipowners prepare the evidence and address findings.</p><p>Equipment manufacturers need a system inventory, topology diagrams, a description of security functions, a test programme and secure configuration instructions. The team reviews the design against IEC 62443-3-3 where applicable and considers additional safeguards for connections to untrusted networks. It helps manufacturers document secure development and software updates, prepare guidance for operators and maintain security throughout the product’s life.</p><p>Factory acceptance tests and their reports support the submission to the Register. Coordinating design, testing and documentation helps the customer trace each requirement to a protective measure and to the evidence that it works.</p>",
       "image": "/news/d52041807-image.png",
       "route": "/tpost/fleet-protection-en",
       "source": "https://www.korabel.ru/news/comments/kak_obezopasit_sebya_i_svoy_flot_ot_kiberatak.html",
@@ -26,7 +26,7 @@
     "zh": {
       "title": "如何保护自身及船队免受网络攻击？",
       "summary": "现代船舶是配备计算机化控制系统的复杂技术集成平台，集成了导航、动力与货物操作等核心功能。然而，自动化程度的提升也导致船舶关键系统面临更高的网络攻击风险。<br />\n<br />",
-      "body": "",
+      "body": "<p>船上的导航、供电和货物作业依赖相互连接的计算机系统。赛博涅瓦协助船厂、船东和设备制造商依据适用的俄罗斯海事船级社规范（包括第二十一篇）及 IACS UR E26/E27，记录并评估这些系统。</p><p>对于船厂，工作从编制计算机系统清单、安全区域与通信路径图以及防护措施说明开始。集成团队划分网络区域，配置防火墙和入侵检测系统，制定船舶网络韧性试验方案并记录结果。软硬件变更也须在文件中体现。年度检验时，公司协助船东准备证明材料并处理检验意见。</p><p>设备制造商需要编制系统清单、拓扑图、安全功能说明、试验方案和安全配置手册。团队在适用时参照 IEC 62443-3-3 评估设计，并考虑连接不可信网络所需的补充防护。公司还协助记录安全开发和软件更新流程、编写用户指南，并在整个产品生命周期维护安全。</p><p>工厂验收试验及报告是提交船级社的材料之一。统筹设计、试验和文档工作，有助于客户将每项要求对应到具体防护措施及其验证结果。</p>",
       "image": "/news/d52041807-image.png",
       "route": "/tpost/fleet-protection-zh",
       "source": "https://www.korabel.ru/news/comments/kak_obezopasit_sebya_i_svoy_flot_ot_kiberatak.html",

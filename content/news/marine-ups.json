@@ -4,7 +4,7 @@
     "ru": {
       "title": "Источники бесперебойного питания серии MPX-W010AS-TR для морских судов",
       "summary": "ООО \"КИБЕР НЕВА\", официальный дистрибьютор ООО \"ЗИТ\" (торговая марка ЭНТЕЛ), сообщает о выпуске новых морских ИБП серии MPX-W010AS-TR, соответствующих требованиям Российского морского регистра судоходства (РМРС).",
-      "body": "",
+      "body": "<p>«КИБЕР НЕВА», официальный дистрибьютор ООО «ЗИТ», представила судовые источники бесперебойного питания ЭНТЕЛ серии MPX-W010AS-TR. При нагрузке 10 кВт исполнения LD4AVR, LD5AVR и LD6AVR обеспечивают соответственно 21, 27 и 36 минут автономной работы.</p><p>Все три модели рассчитаны на однофазную сеть 220 В, 50 Гц. Выходное напряжение настраивается в пределах 220–240 В. В комплект входят преобразователь, разделительный трансформатор, карта SNMP и батареи.</p><p>Шкафы имеют степень защиты IP32. Передний доступ для обслуживания и нижний подвод кабелей позволяют разместить систему в ограниченном судовом помещении.</p>",
       "image": "/news/9460aa5aa-image.png",
       "route": "/tpost/marine-ups-ru",
       "source": "https://www.korabel.ru/news/comments/istochniki_bespereboynogo_pitaniya_serii_mpx-w010as-tr_dlya_morskih_sudov.html",
@@ -15,7 +15,7 @@
     "en": {
       "title": "MPX-W010AS-TR uninterruptible power supply series for marine vessels",
       "summary": "CYBER NEVA LLC, an official distributor of ZIT LLC (ENTEL trademark), announces the release of the new marine UPS series MPX-W010AS-TR, which complies with the requirements of the Russian Maritime Register of Shipping (RMRS).",
-      "body": "",
+      "body": "<p>Cyber Neva, an authorised distributor of ZIT, announced the ENTEL MPX-W010AS-TR marine UPS series. At a 10 kW load, the LD4AVR, LD5AVR and LD6AVR variants supply backup power for 21, 27 and 36 minutes respectively.</p><p>All three use a single-phase 220 V, 50 Hz input. Output voltage is adjustable from 220 to 240 V. The package includes a converter, isolation transformer, SNMP card and batteries.</p><p>The IP32 cabinets provide front service access and bottom cable entry for installation in confined spaces aboard ship.</p>",
       "image": "/news/9460aa5aa-image.png",
       "route": "/tpost/marine-ups-en",
       "source": "https://www.korabel.ru/news/comments/istochniki_bespereboynogo_pitaniya_serii_mpx-w010as-tr_dlya_morskih_sudov.html",
@@ -26,7 +26,7 @@
     "zh": {
       "title": "MPX-W010AS-TR 船用不间断电源系列",
       "summary": "<br />赛博涅瓦有限责任公司作为泽特有限责任公司（ENTEL商标）官方经销商，正式发布符合俄罗斯海事船级社（RMRS）规范的新型船用不间断电源系列MPX-W010AS-TR。<br /><br />",
-      "body": "",
+      "body": "<p>作为 ZIT 的授权经销商，赛博涅瓦介绍了 ENTEL MPX-W010AS-TR 系列船用不间断电源。在 10 kW 负载下，LD4AVR、LD5AVR 和 LD6AVR 的后备供电时间分别为 21、27 和 36 分钟。</p><p>三款设备均采用单相 220 V、50 Hz 输入，输出电压可在 220 至 240 V 之间设置。配置包括变换器、隔离变压器、SNMP 卡及蓄电池。</p><p>机柜防护等级为 IP32，支持正面维护和底部进线，便于安装在空间有限的船舱内。</p>",
       "image": "/news/9460aa5aa-image.png",
       "route": "/tpost/marine-ups-zh",
       "source": "https://www.korabel.ru/news/comments/istochniki_bespereboynogo_pitaniya_serii_mpx-w010as-tr_dlya_morskih_sudov.html",

@@ -1,44 +1,122 @@
 @import url("/css/product-models.css");
-.power-catalog { background:#031e31; color:white; font:400 18px/1.5 var(--site-font); }
-.power-catalog *, .power-catalog *::before, .power-catalog *::after { box-sizing:border-box }
-.power-catalog a { color:inherit; text-underline-offset:.24em }
-.power-catalog :focus-visible { outline:3px solid #ec776f; outline-offset:3px }
-.catalog-hero, .catalog-models, .catalog-details { padding-inline:max(20px,calc((100% - 1160px)/2)) }
-.catalog-hero { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(26px,5vw,88px); padding-block:clamp(36px,6vw,92px); align-items:center }
-.catalog-intro h1 { margin:0; max-width:12em; font-size:clamp(38px,5vw,74px); line-height:1.02; letter-spacing:-.035em; font-weight:500; overflow-wrap:break-word }
-.catalog-intro h1 strong { display:block; margin-top:.12em; font-weight:700 }
-.catalog-intro h1 span { display:block; font-size:clamp(19px,2vw,27px); line-height:1.2; letter-spacing:0 }
-.catalog-intro p { margin:24px 0; max-width:37ch }
-.power-catalog .catalog-action { display:inline-flex; align-items:center; gap:18px; padding:13px 20px; border-radius:5px; background:#ff9292; color:#081e31; font-weight:600; text-decoration:none }
-.catalog-action:hover { background:#ffd2ca }
-.catalog-viewer { padding:clamp(16px,2vw,32px); background:#e6f0f2; color:#102d3a; text-align:center }
-.catalog-figures figure { margin:0 }
-.catalog-figures img { display:block; width:100%; height:clamp(200px,24vw,350px); object-fit:contain; margin:0 auto 16px }
-.catalog-figures figcaption strong, .catalog-figures figcaption span { display:block }
-.catalog-figures figcaption strong { font-size:24px }
-.catalog-figures figcaption span { font-size:15px }
-.catalog-picker { display:flex; flex-wrap:wrap; gap:6px; justify-content:center; margin-top:16px }
-.catalog-picker[hidden] { display:none }
-.catalog-picker button { min-width:48px; padding:8px 12px; min-height:44px; background:transparent; border:1px solid #859ba6; border-radius:3px; color:#102d3a; font:600 16px var(--site-font); cursor:pointer }
-.catalog-picker button[aria-pressed="true"] { background:#06263b; border-color:#06263b; color:white }
-@media (prefers-reduced-motion:no-preference) {
-  .catalog-figures figure:not([hidden]) { animation:show-model .24s ease-out }
-  @keyframes show-model { from { opacity:.5; transform:translateY(5px) } to { opacity:1; transform:translateY(0) } }
+
+.power-catalog {
+  --inset: max(20px, calc((100% - 1160px) / 2));
+  --navy: #031e31;
+  --ink: #102d3c;
+  --pale: #e8f1f2;
+  --line: #bfd0d5;
+  background: white;
+  color: var(--ink);
+  font: 400 clamp(16px, 1.45vw, 19px)/1.55 var(--site-font);
 }
-.catalog-models { padding-block:clamp(34px,5vw,70px); background:#fff; color:#0b2639; scroll-margin-top:80px }
-.catalog-models .product-models { margin:0; font-size:clamp(15px,1.6vw,18px) }
-.catalog-models .product-models caption, .catalog-details h2 { font-size:clamp(28px,3.5vw,46px); line-height:1.1; letter-spacing:-.025em; margin:0; font-weight:600 }
-.catalog-models .product-models thead { background:#e6f0f2 }
-.catalog-models .product-models td, .catalog-models .product-models th { border-color:#c9d4d9 }
-.catalog-details { display:grid; grid-template-columns:1.3fr 1fr; gap:clamp(28px,6vw,96px); padding-block:clamp(42px,6vw,85px) }
-.catalog-details dl { margin:24px 0 0 }
-.catalog-details dl div { display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px 20px; padding-block:9px }
-.catalog-details dd { margin:0; font-weight:600 }
-.catalog-docs .catalog-action { margin-top:26px }
-.catalog-docs p { margin:10px 0 22px; font-size:15px }
-@media (max-width:760px) {
-  .catalog-hero, .catalog-details { grid-template-columns:minmax(0,1fr) }
-  .catalog-intro p { margin-block:14px 20px }
-  .catalog-models .product-models { font-size:14px }
-  .catalog-figures img { height:210px }
+.power-catalog *, .power-catalog *::before, .power-catalog *::after { box-sizing: border-box }
+.power-catalog a { color: inherit; text-underline-offset: .22em }
+.power-catalog :focus-visible { outline: 3px solid #da655c; outline-offset: 3px }
+.power-catalog h1, .power-catalog h2, .power-catalog h3, .power-catalog p { margin: 0 }
+.power-catalog h2 { font-size: clamp(29px, 3.5vw, 48px); line-height: 1.1; letter-spacing: -.025em; font-weight: 600 }
+.power-catalog h3 { font-size: clamp(23px, 2.4vw, 33px); line-height: 1.15; font-weight: 600 }
+.power-catalog p { max-width: 75ch; margin-top: 1em }
+.power-catalog img { display: block; max-width: 100% }
+.power-catalog section[id], .catalog-figures figure { scroll-margin-top: 90px }
+.catalog-hero, .catalog-index, .catalog-section { padding-inline: var(--inset) }
+.catalog-section { padding-block: clamp(40px, 5.5vw, 78px) }
+.catalog-hero, .catalog-split, .module-overview, .catalog-columns {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center; gap: clamp(24px, 5vw, 76px);
+}
+.catalog-hero { background: var(--navy); color: white; padding-block: clamp(36px, 5vw, 76px) }
+.catalog-intro h1 { letter-spacing: -.035em; line-height: 1.04; overflow-wrap: anywhere }
+.catalog-intro h1 strong { display: block; margin-top: .12em; font-size: clamp(47px, 5.6vw, 82px) }
+.catalog-intro h1 span { display: block; font-size: clamp(21px, 2.1vw, 30px); font-weight: 500; letter-spacing: 0 }
+.catalog-intro p { max-width: 40ch; margin: 24px 0 }
+.power-catalog .catalog-action {
+  display: inline-flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 13px 20px; border-radius: 5px; background: #ff9292; color: #0b2436; font-weight: 600; text-decoration: none;
+}
+.power-catalog .catalog-action:hover { background: #ffb6ad }
+.catalog-viewer { padding: clamp(18px, 2.3vw, 32px); background: var(--pale); color: var(--ink); text-align: center; border-radius: 6px }
+.catalog-figures figure { display: none; margin: 0 }
+.catalog-figures figure[data-default], .catalog-figures figure:target { display: block }
+.catalog-figures:has(figure:target) figure[data-default]:not(:target) { display: none }
+.catalog-figures img { width: 100%; height: clamp(200px, 21vw, 310px); object-fit: contain; margin: 0 auto 16px }
+.catalog-figures figcaption strong, .catalog-figures figcaption span { display: block }
+.catalog-figures figcaption strong { font-size: 24px }
+.catalog-figures figcaption span { font-size: 15px }
+.catalog-picker { display: flex; flex-wrap: wrap; gap: 7px; justify-content: center; margin-top: 17px }
+.catalog-picker a { display: grid; place-items: center; min-width: 48px; min-height: 44px; padding: 6px 10px; border: 1px solid #899ea8; border-radius: 4px; font-size: 16px; text-decoration: none }
+.catalog-picker a[aria-current="true"], .catalog-picker a:hover { color: white; background: var(--navy); border-color: var(--navy) }
+.catalog-index { display: flex; flex-wrap: wrap; gap: 0 26px; padding-block: 10px; background: #0b3046; color: white; font-size: 16px }
+.catalog-index a, .module-links a, .document-actions > a { display: inline-flex; align-items: center; min-height: 44px }
+.catalog-index a { text-decoration: none }
+.catalog-index a:hover { text-decoration: underline }
+.model-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(12px, 1.6vw, 24px); padding: 0; margin: 28px 0; list-style: none }
+.model-card { display: flex; flex-direction: column; height: 100%; padding: clamp(14px, 1.8vw, 25px); border: 1px solid var(--line); border-radius: 6px; text-decoration: none }
+.model-card img { width: 100%; height: clamp(135px, 12vw, 180px); object-fit: contain; margin-bottom: 21px }
+.model-card strong { margin-bottom: .3em; font-size: clamp(17px, 1.5vw, 22px); line-height: 1.2 }
+.model-card small { color: #455e69; margin-top: 7px }
+.model-card:hover { background: #f3f7f7; border-color: #638697 }
+.model-comparison { padding-block: 3px; border-block: 1px solid var(--line) }
+.model-comparison summary { padding: 12px 0; cursor: pointer; font-size: 1.05em; font-weight: 600 }
+.model-comparison summary::marker { color: #28708a }
+.model-comparison table { width: 100%; margin: 0 0 12px; color: var(--ink); border-collapse: collapse; font-size: clamp(14px, 1.3vw, 17px); line-height: 1.4 }
+.model-comparison table caption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+.model-comparison table thead { background: var(--pale) }
+.model-comparison table th, .model-comparison table td { padding: .72em; text-align: start; vertical-align: top; border-bottom: 1px solid var(--line) }
+.system-intro, .catalog-mounting { background: var(--pale) }
+.system-photo { width: 100%; max-height: 350px; object-fit: cover; border-radius: 5px }
+.system-scheme { margin-top: clamp(30px, 4vw, 62px) }
+.diagram-link, .docs-previews a { display: block; background: white; border: 1px solid var(--line); border-radius: 5px; overflow: hidden }
+.diagram-link { cursor: zoom-in }
+.diagram-link img { width: 100%; object-fit: contain }
+.system-scheme .diagram-link img { max-height: 365px }
+.catalog-specifications, .catalog-ordering { background: var(--navy); color: white }
+.catalog-specs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); margin: 26px 0 36px; gap: 16px 24px }
+.catalog-specs div { padding-top: 12px; border-top: 1px solid #516877 }
+.catalog-specs dt { font-size: .9em; color: #c3d4db }
+.catalog-specs dd { margin: 6px 0 0; font-weight: 600 }
+.catalog-columns { align-items: start }
+.module-status { color: #405b69 }
+.catalog-module { margin-top: clamp(28px, 4vw, 54px) }
+.module-overview { grid-template-columns: minmax(155px, .54fr) minmax(0, 1.46fr); gap: clamp(20px, 4vw, 50px); margin-bottom: 20px }
+.module-photo { display: grid; place-items: center; background: #f3f6f6; padding: 18px; border-radius: 5px }
+.module-photo img { width: 100%; height: clamp(140px, 13vw, 190px); object-fit: contain }
+.module-links, .document-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0 22px; margin-top: 15px }
+.module-links a { color: #195a70; font-size: .92em }
+.drawing-pair, .docs-previews { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px }
+.drawing-pair img { height: clamp(140px, 15vw, 230px) }
+.docs-previews { margin-top: 24px }
+.docs-previews img { width: 100%; height: clamp(120px, 17vw, 235px); object-fit: contain; padding: 10px; background: #f3f6f6 }
+.docs-previews strong { display: block; padding: 12px 16px; line-height: 1.3 }
+.document-actions { margin: 24px 0 8px }
+.catalog-ordering address { display: grid; gap: 15px; font-style: normal }
+.catalog-ordering address a { display: block; width: fit-content; overflow-wrap: anywhere }
+@media (max-width: 950px) {
+  .model-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+}
+@media (max-width: 760px) {
+  .catalog-hero, .catalog-split, .catalog-columns { grid-template-columns: minmax(0, 1fr) }
+  .catalog-viewer { max-width: 540px; width: 100%; justify-self: center }
+  .catalog-figures img { height: 200px }
+  .system-scheme > div { grid-row: 1 }
+  .catalog-index { column-gap: 16px }
+  .model-comparison .module-table, .module-table tbody { display: block }
+  .module-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+  .module-table thead th { position: absolute; inset: 0; overflow: hidden }
+  .module-table tbody tr { display: grid; gap: 5px; border-top: 1px solid var(--line); padding: 12px 0 }
+  .model-comparison .module-table tbody :is(th, td) { padding: 0; border: 0; overflow-wrap: anywhere }
+  .module-table td { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 12px }
+  .module-table td::before { content: attr(data-label); color: #48636f }
+}
+@media (max-width: 540px) {
+  .module-overview, .docs-previews { grid-template-columns: minmax(0, 1fr) }
+  .docs-previews img { height: 165px }
+  .model-grid { gap: 8px }
+  .model-card { padding: 10px; font-size: 14px }
+  .model-card img { height: 102px; margin-bottom: 13px }
+  .model-card strong { font-size: 16px }
+  .model-comparison .product-models tbody :is(td, th) { border: 0; padding: 0 }
+  .model-comparison .product-models thead th { position: absolute; inset: 0; overflow: hidden; white-space: nowrap }
+  .product-models tbody td:last-child { grid-column: 1/-1 }
+  .catalog-index { font-size: 14px }
 }

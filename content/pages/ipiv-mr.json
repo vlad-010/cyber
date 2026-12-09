@@ -21,28 +21,32 @@
       "model": "ИПИВ–5–ОПТИ/1AC/24В/МР",
       "amps": 5,
       "watts": 120,
-      "image": "/images/ipiv-mr/5a.webp"
+      "image": "/images/ipiv-mr/5a.webp",
+      "peak_amps": "7.5"
     },
     {
       "sku": "5299097",
       "model": "ИПИВ–10–ОПТИ/1AC/24В/МР",
       "amps": 10,
       "watts": 240,
-      "image": "/images/ipiv-mr/10a.webp"
+      "image": "/images/ipiv-mr/10a.webp",
+      "peak_amps": "15"
     },
     {
       "sku": "5299000",
       "model": "ИПИВ–20–ОПТИ/1AC/24В/МР",
       "amps": 20,
       "watts": 480,
-      "image": "/images/ipiv-mr/20a.webp"
+      "image": "/images/ipiv-mr/20a.webp",
+      "peak_amps": "30"
     },
     {
       "sku": "5299123",
       "model": "ИПИВ–40–ОПТИ/1AC/24В/МР",
       "amps": 40,
       "watts": 960,
-      "image": "/images/ipiv-mr/40a.webp"
+      "image": "/images/ipiv-mr/40a.webp",
+      "peak_amps": "60"
     }
   ],
   "sections": {
@@ -176,7 +180,467 @@
         "ru": "Судовые источники питания ИПИВ-МР",
         "en": "IPIV-MR marine power supplies",
         "zh": "ИПИВ-МР 船用电源"
+      },
+      "voltage": {
+        "ru": "24 В DC",
+        "en": "24 V DC",
+        "zh": "24 V DC"
+      },
+      "peak": {
+        "ru": "Макс. ток, 5 с",
+        "en": "Peak current, 5 s",
+        "zh": "峰值电流（5 秒）"
+      },
+      "catalog_intro": {
+        "ru": "Четыре однофазные модели на 24 В с типовым одобрением РМРС. Выберите исполнение по выходному току.",
+        "en": "Four RS type-approved, single-phase 24 V models. Choose a power supply by its output current.",
+        "zh": "四款单相 24 V 电源均获俄罗斯海事船级社型式认可。请按输出电流选择型号。"
+      },
+      "open": {
+        "ru": "Открыть каталог",
+        "en": "Explore the catalogue",
+        "zh": "查看产品目录"
+      }
+    },
+    "handbook": {
+      "system": {
+        "ru": "Модульная система питания",
+        "en": "Modular power system",
+        "zh": "模块化供电系统"
+      },
+      "system_text": {
+        "ru": "ПК «ОПТИ» разрабатывает и производит в России электротехническое оборудование для систем управления и автоматики. «КИБЕР НЕВА» — эксклюзивный поставщик сертифицированных морских решений производителя. В основе системы — вибростойкие импульсные источники ИПИВ-МР.",
+        "en": "PK OPTI designs and manufactures electrical equipment for control and automation systems in Russia. Cyber Neva is the exclusive supplier of its certified marine solutions. The IPIV-MR vibration-resistant switching power supplies form the core of this system.",
+        "zh": "ПК ОПТИ 在俄罗斯研发并生产控制与自动化系统用电气设备。赛博涅瓦是其已认证船用产品的独家供应商。该系统以 ИПИВ-МР 抗振开关电源为核心。"
+      },
+      "scheme": {
+        "ru": "Два ввода и резервное питание",
+        "en": "Two inputs and battery backup",
+        "zh": "双路输入与备用电源"
+      },
+      "scheme_text": {
+        "ru": "Каждый из двух вводов питает отдельный источник 220/24 В. Их выходы подключены к ИБП 24/24 В. Батарейный модуль 24 В поддерживает нагрузку при пропадании основного питания.",
+        "en": "Each input feeds a separate 220/24 V power supply. Both outputs connect to a 24/24 V UPS. A 24 V battery module supports the load when external power is lost.",
+        "zh": "两路输入分别为独立的 220/24 V 电源供电，输出接至 24/24 V 不间断电源。外部供电中断时，24 V 电池模块为负载提供后备电力。"
+      },
+      "source_site": {
+        "ru": "Сайт производителя",
+        "en": "Manufacturer’s website",
+        "zh": "制造商网站"
+      },
+      "scheme_alt": {
+        "ru": "Схема двух вводов, ИБП и батареи 24 В",
+        "en": "Diagram of both inputs, the UPS and the 24 V battery",
+        "zh": "双路输入、不间断电源和 24 V 电池的连接示意图"
+      },
+      "options": {
+        "ru": "Модули системы",
+        "en": "System modules",
+        "zh": "系统模块"
+      },
+      "status": {
+        "ru": "Свидетельство о типовом одобрении РМРС получено для четырёх источников ИПИВ-МР. По данным презентации, ИБП, батарейные модули, диодные развязки и другое оборудование готовятся к сертификации.",
+        "en": "The four IPIV-MR power supplies hold RS type approval. The presentation lists the UPS, battery modules, diode modules and other equipment as being prepared for certification.",
+        "zh": "四款 ИПИВ-МР 电源已取得俄罗斯海事船级社型式认可。根据产品资料，不间断电源、电池模块、二极管模块等配套设备正在准备认证。"
+      },
+      "protection": {
+        "ru": "Нагрузка и защита",
+        "en": "Load handling and protection",
+        "zh": "负载与保护"
+      },
+      "protection_text": {
+        "ru": "Для пуска тяжёлых нагрузок — 150–200% номинального тока до 7 с. В режиме Selective Fuse Breaking — до 600% на 15 мс. При коротком замыкании источник стабилизирует ток и подаёт звуковой сигнал. Предусмотрена защита от перегрузки, перегрева и пониженного входного напряжения.",
+        "en": "Heavy loads can draw 150–200% of rated current for up to 7 s at startup. Selective Fuse Breaking supplies up to 600% for 15 ms. During a short circuit, the supply regulates current and sounds an alarm. Protection also covers overload, overheating and low input voltage.",
+        "zh": "重载启动时可在最长 7 秒内提供额定电流的 150–200%。选择性熔断模式可在 15 毫秒内提供最高 600% 的额定电流。短路时电源稳流并发出声音报警，另具备过载、过热和输入欠压保护。"
+      },
+      "electrical": {
+        "ru": "Вход и параллельная работа",
+        "en": "Input and parallel operation",
+        "zh": "输入与并联运行"
+      },
+      "electrical_text": {
+        "ru": "Встроенный корректор коэффициента мощности (PFC). Гальваническая развязка входа и выхода — свыше 4000 В AC, пусковой ток — до 30 А. Выход с MOSFET ORing и клеммами Push-In допускает параллельное подключение без дополнительной диодной развязки.",
+        "en": "Built-in power factor correction (PFC). Input-to-output isolation exceeds 4,000 V AC; inrush current is up to 30 A. MOSFET ORing at the output and Push-In terminals allow parallel connection without a separate diode module.",
+        "zh": "内置功率因数校正（PFC）。输入与输出之间的电气隔离超过 4000 V AC，浪涌电流最高为 30 A。输出端配备 MOSFET ORing 和 Push-In 端子，可直接并联，无需另设二极管隔离模块。"
+      },
+      "cold": {
+        "ru": "Холодный пуск",
+        "en": "Cold start",
+        "zh": "低温启动"
+      },
+      "installation": {
+        "ru": "Монтаж и чертежи",
+        "en": "Mounting and drawings",
+        "zh": "安装与图纸"
+      },
+      "mount_text": {
+        "ru": "Съёмное крепление DIN-рейки можно переставить с задней стенки источника на левую или правую. Для панельного монтажа при ударных и вибрационных нагрузках предусмотрены монтажные пластины. Батарейный модуль крепится на панель за монтажные ушки или на DIN-рейку двумя зажимами.",
+        "en": "The removable DIN-rail clip can be moved from the rear of the power supply to either side. Mounting plates are available for panel installation under shock and vibration. The battery module can be fixed to a panel by its mounting lugs or to a DIN rail using two clips.",
+        "zh": "可拆卸的 DIN 导轨夹可从电源背面移至任一侧面。高冲击和振动环境下可使用安装板固定。电池模块可用安装耳固定在面板上，也可用两个卡夹固定在 DIN 导轨上。"
+      },
+      "drawing_a": {
+        "ru": "Монтажная пластина, чертёж 1",
+        "en": "Mounting plate, drawing 1",
+        "zh": "安装板图纸 1"
+      },
+      "drawing_b": {
+        "ru": "Монтажная пластина, чертёж 2",
+        "en": "Mounting plate, drawing 2",
+        "zh": "安装板图纸 2"
+      },
+      "documentation": {
+        "ru": "Документация для проектировщика",
+        "en": "Engineering documentation",
+        "zh": "工程设计资料"
+      },
+      "doc_text": {
+        "ru": "В презентации приведены образцы документов на русском языке: СТО РМРС, технические условия, паспорт изделия и протокол испытаний. Также показаны материалы ЕАС и ТР ТС, документы системы менеджмента качества, декларации и документы ТПП. Для изделий предусмотрена маркировка «Честный ЗНАК».",
+        "en": "The presentation shows Russian-language examples of the RS type approval, technical specifications, product passport and test report. It also shows EAC and Customs Union technical regulation documents, quality management records, declarations and Chamber of Commerce documentation. The products use Russia’s Chestny ZNAK marking system.",
+        "zh": "资料展示了俄文版船级社型式认可证书、技术条件、产品技术护照及试验报告样本，也包括 EAC、海关联盟技术法规、质量管理体系、声明及工商会文件。产品采用俄罗斯“Честный ЗНАК”标识。"
+      },
+      "approvals": {
+        "ru": "Сертификаты и декларации",
+        "en": "Certificates and declarations",
+        "zh": "证书与声明"
+      },
+      "engineering": {
+        "ru": "ТУ, паспорт и протокол испытаний",
+        "en": "Specifications, passport and test report",
+        "zh": "技术条件、技术护照与试验报告"
+      },
+      "support": {
+        "ru": "Заказ и техническая поддержка",
+        "en": "Orders and technical support",
+        "zh": "订购与技术支持"
+      },
+      "support_text": {
+        "ru": "Серия предназначена для замены ранее применявшихся импортных источников. Поставщик предлагает образцы для тестирования, складскую программу с короткими сроками поставки, техническое сопровождение и работу с рекламациями. Гарантия на источники питания — 3 года.",
+        "en": "The series can replace previously used imported supplies. The supplier offers samples for testing, a stock programme for short delivery times, technical support and claims handling. The power supplies carry a three-year warranty.",
+        "zh": "本系列可替代原用的进口电源。供应商提供测试样品、缩短交货期的备货计划、技术支持和售后问题处理。电源质保期为三年。"
+      },
+      "versions": {
+        "ru": "Исполнения и артикулы",
+        "en": "Variants and part numbers",
+        "zh": "规格与物料编号"
+      },
+      "catalog_nav": {
+        "ru": "Разделы каталога",
+        "en": "Catalogue sections",
+        "zh": "目录导航"
+      },
+      "models_short": {
+        "ru": "Источники питания",
+        "en": "Power supplies",
+        "zh": "电源型号"
+      },
+      "docs_short": {
+        "ru": "Документы",
+        "en": "Documents",
+        "zh": "资料"
+      },
+      "draw_short": {
+        "ru": "Монтаж",
+        "en": "Mounting",
+        "zh": "安装"
+      },
+      "docs_link": {
+        "ru": "Страница в PDF",
+        "en": "View in PDF",
+        "zh": "查看 PDF"
+      },
+      "ups_name": {
+        "ru": "ИБП на DIN-рейку",
+        "en": "DIN-rail UPS",
+        "zh": "DIN 导轨式不间断电源"
+      },
+      "ups_text": {
+        "ru": "ИБП-40-ОПТИ-МР 24/24 В следит за зарядом свинцово-кислотной батареи 7–135 А·ч. Ток заряда регулируется от 1 до 5 А. Время работы от батареи — от 0,5 до 30 минут или до полного разряда. Корпус из анодированного алюминия повторяет форм-фактор источников ИПИВ-МР. Клеммы Push-In, крепление на DIN-рейку или панель, рабочая температура −40…+70 °C.",
+        "en": "The 24/24 V ИБП-40-ОПТИ-МР monitors charging of 7–135 Ah lead-acid batteries. Charging current is adjustable from 1 to 5 A. Backup time can be set from 0.5 to 30 minutes or until full discharge. The anodised aluminium enclosure matches the IPIV-MR form factor. It has Push-In terminals, DIN-rail or panel mounting and a −40 to +70 °C operating range.",
+        "zh": "24/24 V 的 ИБП-40-ОПТИ-МР 可监测 7–135 Ah 铅酸电池的充电过程。充电电流可在 1–5 A 间调节，后备时间可设为 0.5–30 分钟或持续至放电结束。阳极氧化铝外壳与 ИПИВ-МР 电源外形一致，配 Push-In 端子，可安装在 DIN 导轨或面板上。工作温度为 −40 至 +70 °C。"
+      },
+      "battery_name": {
+        "ru": "Батарейные модули",
+        "en": "Battery modules",
+        "zh": "电池模块"
+      },
+      "battery_text": {
+        "ru": "Две последовательно соединённые батареи 12 В обеспечивают 24 В DC при отключении внешнего питания. Ёмкость — 7,2, 12 или 26 А·ч, максимальный выходной ток — 50 А. Коррозионностойкий металлический корпус крепится на поверхность или DIN-рейку. Рабочая температура −20…+40 °C.",
+        "en": "Two 12 V lead-acid batteries in series supply 24 V DC when external power fails. Available capacities are 7.2, 12 and 26 Ah, with a maximum output of 50 A. The corrosion-resistant metal enclosure mounts on a surface or DIN rail. Operating temperature is −20 to +40 °C.",
+        "zh": "外部电源中断时，两节串联的 12 V 铅酸电池提供 24 V 直流电。容量为 7.2、12 或 26 Ah，最大输出电流为 50 A。耐腐蚀金属外壳可表面安装或导轨安装。工作温度为 −20 至 +40 °C。"
+      },
+      "diode_name": {
+        "ru": "Диодные модули резервирования",
+        "en": "Redundancy diode modules",
+        "zh": "冗余二极管模块"
+      },
+      "diode_text": {
+        "ru": "Модули на диодах Шоттки или MOSFET объединяют два ввода питания. Для разных исполнений предусмотрены Push-In или винтовые клеммы, входы 2 × 10 или 2 × 20 А и выход 20 или 40 А. КПД достигает 98%. Корпус металлический.",
+        "en": "Schottky diode or MOSFET modules combine two power inputs. Variants use Push-In or screw terminals, with 2 × 10 or 2 × 20 A inputs and a 20 or 40 A output. Efficiency reaches 98%. The enclosures are metal.",
+        "zh": "采用肖特基二极管或 MOSFET 的模块可合并两路电源。不同型号配 Push-In 或螺钉端子，输入为 2 × 10 或 2 × 20 A，输出为 20 或 40 A。效率最高为 98%，采用金属外壳。"
+      },
+      "converter_name": {
+        "ru": "Преобразователи DC/DC серии ИППТ",
+        "en": "IPPT DC/DC converters",
+        "zh": "ИППТ 系列 DC/DC 转换器"
+      },
+      "converter_text": {
+        "ru": "Преобразователи в металлическом корпусе преобразуют 12 или 24 В в 24 В DC. В зависимости от исполнения вход составляет 9–36 В или 16,8–33,6 В DC, выход регулируется от 24 до 28 В. Диапазон токов — 0,63–20 А. Предусмотрены защита от перегрузки по току, выходного перенапряжения, перегрева, пониженного напряжения и обратной полярности входа. Светодиоды и релейные выходы позволяют контролировать состояние.",
+        "en": "Metal-enclosed converters deliver 24 V DC from a 12 or 24 V supply. Depending on the version, the input range is 9–36 V or 16.8–33.6 V DC. Output is adjustable from 24 to 28 V, with rated currents from 0.63 to 20 A. Protection covers overcurrent, output overvoltage, overheating, undervoltage and reversed input polarity. LEDs and relay outputs indicate status.",
+        "zh": "金属外壳转换器将 12 或 24 V 转换为 24 V 直流电。视型号而定，输入范围为 9–36 V 或 16.8–33.6 V DC。输出可在 24–28 V 之间调节，额定电流为 0.63–20 A。具备过流、输出过压、过热、欠压和输入反接保护，支持 LED 指示及继电器远程状态监测。"
+      },
+      "wiring": {
+        "ru": "Схема подключения",
+        "en": "Connection diagram",
+        "zh": "接线图"
+      },
+      "dimensions": {
+        "ru": "Габаритный чертёж",
+        "en": "Dimension drawing",
+        "zh": "外形尺寸图"
+      },
+      "part": {
+        "ru": "Артикул",
+        "en": "Part number",
+        "zh": "物料编号"
+      },
+      "model": {
+        "ru": "Наименование",
+        "en": "Model",
+        "zh": "型号"
+      },
+      "vin": {
+        "ru": "Вход, V DC",
+        "en": "Input, V DC",
+        "zh": "输入（V DC）"
+      },
+      "vout": {
+        "ru": "Выход, V DC",
+        "en": "Output, V DC",
+        "zh": "输出（V DC）"
+      },
+      "iout": {
+        "ru": "Выход, A",
+        "en": "Output, A",
+        "zh": "输出（A）"
+      },
+      "imax": {
+        "ru": "Макс. ток на 5 с, A",
+        "en": "Peak for 5 s, A",
+        "zh": "5 秒峰值（A）"
+      },
+      "cap": {
+        "ru": "Ёмкость, А·ч",
+        "en": "Capacity, Ah",
+        "zh": "容量（Ah）"
+      },
+      "charge": {
+        "ru": "Макс. ток заряда, A",
+        "en": "Max. charge, A",
+        "zh": "最大充电电流（A）"
+      },
+      "iin": {
+        "ru": "Входной ток, A",
+        "en": "Input current, A",
+        "zh": "输入电流（A）"
       }
     }
-  }
+  },
+  "modules": [
+    {
+      "key": "ups",
+      "image": "ups",
+      "page": 11,
+      "columns": [
+        "model",
+        "part",
+        "vin",
+        "vout",
+        "iout",
+        "imax"
+      ],
+      "rows": [
+        [
+          "ИБП-40-ОПТИ 24/24",
+          "4542418",
+          "24",
+          "24",
+          "40",
+          "60"
+        ]
+      ],
+      "drawings": []
+    },
+    {
+      "key": "battery",
+      "image": "battery",
+      "page": 12,
+      "columns": [
+        "model",
+        "part",
+        "cap",
+        "vin",
+        "vout",
+        "charge"
+      ],
+      "rows": [
+        [
+          "АКБ-24-ОПТИ 7,2 Ач",
+          "4542541",
+          "7.2",
+          "24",
+          "24",
+          "2"
+        ],
+        [
+          "АКБ-24-ОПТИ 12 Ач",
+          "4542544",
+          "12",
+          "24",
+          "24",
+          "2"
+        ],
+        [
+          "АКБ-24-ОПТИ 26 Ач",
+          "4742745",
+          "26",
+          "24",
+          "24",
+          "3"
+        ]
+      ],
+      "drawings": [
+        [
+          "dimensions",
+          "battery-drawing"
+        ]
+      ]
+    },
+    {
+      "key": "diode",
+      "image": "diode",
+      "page": 13,
+      "columns": [
+        "model",
+        "part",
+        "vin",
+        "iin",
+        "iout",
+        "imax"
+      ],
+      "rows": [
+        [
+          "ДМ–2Х20/24–ОПТИ",
+          "4542380",
+          "23–28.8",
+          "2×20 / 1×40",
+          "40",
+          "60"
+        ],
+        [
+          "ДМ–2Х20/24–ОПТИ/М",
+          "4542380-М",
+          "19–29",
+          "2×20 / 1×40",
+          "40",
+          "60"
+        ],
+        [
+          "ДМ–2Х20/48–ОПТИ/М",
+          "4542381-М",
+          "36–60",
+          "2×20 / 1×40",
+          "40",
+          "60"
+        ],
+        [
+          "ДМ–2Х20/12–ОПТИ/М",
+          "3431279-М",
+          "9–14",
+          "2×20 / 1×40",
+          "40",
+          "60"
+        ],
+        [
+          "ДМ–2Х10–ОПТИ/М",
+          "4542378-М",
+          "22–60",
+          "2×10 / 1×20",
+          "20",
+          "30"
+        ]
+      ],
+      "drawings": [
+        [
+          "wiring",
+          "diode-circuit"
+        ],
+        [
+          "dimensions",
+          "diode-drawing"
+        ]
+      ]
+    },
+    {
+      "key": "converter",
+      "image": "converters",
+      "page": 14,
+      "columns": [
+        "model",
+        "part",
+        "vin",
+        "vout",
+        "iout"
+      ],
+      "rows": [
+        [
+          "ИППТ-0.63-ОПТИ 24/24",
+          "3102914",
+          "24",
+          "24",
+          "0.63"
+        ],
+        [
+          "ИППТ-1.25-ОПТИ 24/24",
+          "3102920",
+          "24",
+          "24",
+          "1.25"
+        ],
+        [
+          "ИППТ-2.5-ОПТИ 24/24",
+          "3102931",
+          "24",
+          "24",
+          "2.5"
+        ],
+        [
+          "ИППТ-5-ОПТИ 24/24",
+          "3112915",
+          "24",
+          "24",
+          "5"
+        ],
+        [
+          "ИППТ-10-ОПТИ 24/24",
+          "3112921",
+          "24",
+          "24",
+          "10"
+        ],
+        [
+          "ИППТ-20-ОПТИ 24/24",
+          "3112932",
+          "24",
+          "24",
+          "20"
+        ]
+      ],
+      "drawings": [
+        [
+          "dimensions",
+          "converter-drawing"
+        ]
+      ]
+    }
+  ]
 }

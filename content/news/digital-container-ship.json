@@ -2,9 +2,9 @@
   "date": "2025-09-18",
   "translations": {
     "ru": {
-      "title": "Петробалт и КИБЕР НЕВА представят проект первого в России кибербезопасного \"цифрового\" контейнеровоза на \"НЕВА 2025",
+      "title": "«Петробалт» и «КИБЕР НЕВА» представят проект цифрового контейнеровоза PBCV2500 на «НЕВЕ 2025»",
       "summary": "Первый в России проект морского судна — контейнеровоза нового поколения представят на выставке \"НЕВА 2025\" ООО ПКБ \"Петробалт\" и ООО \"КИБЕР НЕВА\"",
-      "body": "",
+      "body": "<p>ПКБ «Петробалт» и «КИБЕР НЕВА» анонсировали совместную презентацию проекта PBCV2500 на выставке «НЕВА 2025». При проектировании контейнеровоза партнёры учитывают требования Российского морского регистра судоходства к классу CYBER.</p><p>Защита предусмотрена для трёх групп систем: навигации, управления движительной установкой и грузовых операций. На стенде F6-167 специалисты планировали показать, как требования части XXI правил Регистра переходят из эскизного проекта в выбор оборудования, программного обеспечения и программу сертификационных испытаний.</p><p>Выступление «КИБЕР НЕВА» было назначено на 24 сентября в 15:00.</p>",
       "image": "/news/892166c02-image.png",
       "route": "/tpost/digital-container-ship-ru",
       "source": "https://www.korabel.ru/news/comments/petrobalt_i_kiber_neva_predstavyat_proekt_pervogo_v_rossii_kiberbezopasnogo_cifrovogo_konteynerovoza_na_neva_2025.html",
@@ -13,9 +13,9 @@
       "imageAlt": ""
     },
     "en": {
-      "title": "Petrobaltic and CYBER NEVA will present the project of Russia's first cybersecure 'digital' container ship at 'NEVA 2025'",
+      "title": "Petrobalt and Cyber Neva to present the PBCV2500 digital container ship design at NEVA 2025",
       "summary": "The first project in Russia of a marine vessel — a new generation container ship will be presented at the 'NEVA 2025' exhibition by LLC PKB 'Petrobaltic' and LLC 'CYBER NEVA'",
-      "body": "",
+      "body": "<p>Petrobalt Design Bureau and Cyber Neva announced a joint presentation of the PBCV2500 container ship design at NEVA 2025. The partners are designing the vessel to meet the Russian Maritime Register of Shipping requirements for the CYBER class notation.</p><p>The design covers navigation, propulsion control and cargo handling. At stand F6-167, specialists planned to explain how Part XXI of the Register’s rules informs early design choices, equipment and software selection, and certification testing.</p><p>Cyber Neva’s presentation was scheduled for 24 September at 15:00.</p>",
       "image": "/news/892166c02-image.png",
       "route": "/tpost/digital-container-ship-en",
       "source": "https://www.korabel.ru/news/comments/petrobalt_i_kiber_neva_predstavyat_proekt_pervogo_v_rossii_kiberbezopasnogo_cifrovogo_konteynerovoza_na_neva_2025.html",
@@ -24,9 +24,9 @@
       "imageAlt": ""
     },
     "zh": {
-      "title": "彼得罗巴尔特公司与赛博涅瓦将在『涅瓦2025』展会上联合发布俄罗斯首艘具备网络安全防护的『数字化』集装箱船项目",
+      "title": "彼得罗巴尔特与赛博涅瓦将在“涅瓦 2025”展示 PBCV2500 数字化集装箱船设计",
       "summary": "俄罗斯首艘新一代数字化集装箱船项目将由彼得罗巴尔特海洋工程设计局与赛博涅瓦公司在『涅瓦2025』国际海事展联合发布。",
-      "body": "",
+      "body": "<p>彼得罗巴尔特设计局与赛博涅瓦宣布，将在“涅瓦 2025”展会上联合介绍 PBCV2500 集装箱船设计。双方在设计中考虑了俄罗斯海事船级社对 CYBER 船级附加标志的要求。</p><p>设计覆盖导航、推进控制和装卸货系统。双方计划在 F6-167 展位介绍如何从初步设计开始落实船级社规范第二十一篇，并据此选择设备、软件及安排认证试验。</p><p>赛博涅瓦的讲解定于 9 月 24 日 15:00 举行。</p>",
       "image": "/news/892166c02-image.png",
       "route": "/tpost/digital-container-ship-zh",
       "source": "https://www.korabel.ru/news/comments/petrobalt_i_kiber_neva_predstavyat_proekt_pervogo_v_rossii_kiberbezopasnogo_cifrovogo_konteynerovoza_na_neva_2025.html",

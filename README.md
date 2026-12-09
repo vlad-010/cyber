@@ -4,7 +4,7 @@
 
 ```sh
 python3 build.py
-python3 -m http.server 8080 --bind 127.0.0.1 --directory dist
+python3 serve.py
 ```
 
 Откройте [локальную копию](http://127.0.0.1:8080/). Правила добавления материалов и переводов описаны в [AGENTS.md](AGENTS.md).

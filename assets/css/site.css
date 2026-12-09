@@ -79,7 +79,7 @@ body:has(main .t-cover) .masthead{position:fixed;inset:0 0 auto;background:rgba(
 .t-rec:not(.t-screenmax-1200px):not(.t-screenmin-1200px){opacity:1}
 .t-card__btn,.t-card__btn-text{cursor:pointer;text-decoration:none}
 #allrecords .t-card__btn-text:hover,#allrecords .t-card__btn:hover{text-decoration:underline}
-/* Compact contact section shared by the home, service and equipment pages. */
+/* Shared contact section below the main content on every public page. */
 .contact-strip {
   position:relative; isolation:isolate; overflow:hidden;
   color:#f4fafc; background:#06273a; font:400 16px/1.45 var(--site-font);
@@ -99,8 +99,8 @@ body:has(main .t-cover) .masthead{position:fixed;inset:0 0 auto;background:rgba(
 .contact-top p { margin:4px 0 0; color:#c5d6df; font-size:15px }
 .contact-link { min-width:0; display:flex; flex-direction:column; justify-content:center; min-height:44px; text-decoration:none }
 .contact-link small { color:#c5d6df; font-size:14px }
-#allrecords .contact-link, .contact-strip .contact-link { color:white }
-#allrecords .contact-link:hover, .contact-strip .contact-link:hover { color:#ffabab }
+.contact-strip .contact-link { color:white }
+.contact-strip .contact-link:hover { color:#ffabab }
 .contact-link strong { font-size:clamp(17px,1.8vw,24px); font-weight:500; overflow-wrap:anywhere }
 .contact-register { margin-top:14px }
 .contact-register summary { display:flex; align-items:center; gap:9px; width:fit-content; min-height:44px; cursor:pointer; list-style:none; font-weight:500 }
@@ -124,9 +124,23 @@ body:has(main .t-cover) .masthead{position:fixed;inset:0 0 auto;background:rgba(
 .portal-screen h1{line-height:1.1}
 .t106 .t-text{overflow-wrap:anywhere}
 .t502__title, .t004 .t-text { overflow-wrap:anywhere }
-.catalog-related { padding:24px max(20px,calc((100% - 1160px)/2)); background:#002038; scroll-margin-top:82px }
-.catalog-related a { display:flex; justify-content:space-between; align-items:center; gap:20px; max-width:760px; padding:18px 22px; border:1px solid #ff9292; color:#fff; text-decoration:none; font:600 clamp(18px,2.5vw,28px)/1.3 var(--site-font) }
-.catalog-related a:hover { background:#12384e }
+#allrecords .home-supply-card {
+  display:grid; grid-template-columns:minmax(0,1.35fr) minmax(200px,.65fr); height:100%;
+  background:#001525; color:white; text-decoration:none; border-radius:10px; overflow:hidden;
+}
+.home-supply-copy { display:flex; flex-direction:column; align-items:start; padding:clamp(24px,3.5vw,48px) }
+.home-supply-copy h3 { margin:0; font:600 clamp(24px,3vw,38px)/1.15 var(--site-font) }
+.home-supply-copy p { margin:12px 0 22px; max-width:49ch; font:400 17px/1.5 var(--site-font) }
+.home-supply-copy > span { color:var(--coral); font:600 16px/1.4 var(--site-font) }
+.home-supply-card:hover .home-supply-copy > span { text-decoration:underline }
+.home-supply-card:focus-visible { outline:3px solid var(--coral); outline-offset:3px }
+.home-supply-photo { display:grid; place-items:center; background:#e3edef; padding:16px }
+.home-supply-photo img { display:block; width:100%; height:180px; object-fit:contain }
+@media (max-width:640px) {
+  #allrecords .home-supply-card { grid-template-columns:minmax(0,1fr) }
+  .home-supply-photo { grid-row:1 }
+  .home-supply-photo img { height:155px }
+}
 @media (min-width:981px) and (max-width:1199px) {
   .masthead { padding-inline:20px; gap:12px }
   .masthead-logo img { width:80px; height:auto }
