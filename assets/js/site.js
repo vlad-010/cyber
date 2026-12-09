@@ -39,7 +39,9 @@ if (covers.length && 'IntersectionObserver' in window && !matchMedia('(prefers-r
           behavior: { autoPlay: true, muted: true, loop: true, keyboard: false },
           ui: { controls: false }
         }).then(player => {
-          player.on(player.Events.Playing, () => target.classList.add('playing'));
+          player.on(player.Events.TimeUpdate, ({ data }) => {
+            if (data.currentTime > 0.3) target.classList.add('playing');
+          });
           player.on(player.Events.Error, () => target.classList.remove('playing'));
         }).catch(() => target.classList.remove('playing'));
       }

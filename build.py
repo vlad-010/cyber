@@ -186,6 +186,10 @@ def build(out):
     nav = read_json(ROOT/'content/navigation.json')
     ui = read_json(ROOT/'content/interface.json')
     catalogs = {lang: power_catalog(pages['ipiv-mr'], lang) for lang in LANGS}
+    contact_media = {
+        'home': ('5MCyCngUfBCXCPX6jRKWod', '/images/home-contact-poster.jpg'),
+        'inner': ('mySLSjYDDXof9mKwzBfELQ', '/images/inner-contact-poster.jpg'),
+    }
     portal_routes = {'ru':'/members/login','en':'/en/members/login','zh':'/zh/members/login'}
     localized = {r: page['routes'] for page in pages.values() for r in page['routes'].values()}
     written = set()
@@ -263,7 +267,8 @@ def build(out):
             values.update(catalogs[lang])
             values.update(home=path_url(pages['main']['routes'][lang]), portal=path_url(portal_routes[lang]),
                           language_links=language_links(routes,lang), stylesheet=key)
-            values['contact_block'] = render(layout('contact'),values)
+            video, poster = contact_media['home' if key == 'main' else 'inner']
+            values['contact_block'] = render(layout('contact'), dict(values, contact_video=video, contact_poster=poster))
             for i,l in enumerate(k for k in LANGS if k!=lang):
                 values['switch_url_'+str(i)]=path_url(routes[l])
                 values['switch_label_'+str(i)]=NAMES[l]
