@@ -1,9 +1,9 @@
 <form class="enquiry" action="mailto:projectmanager@cyberneva.ru" method="post" enctype="text/plain">
-  <label>{{name_label}}<input name="name" autocomplete="name" maxlength="120" required></label>
-  <label>{{email_label}}<input name="email" type="email" autocomplete="email" maxlength="254" required></label>
-  <label>{{phone_label}}<input name="phone" type="tel" autocomplete="tel" maxlength="40"></label>
-  <label>{{company_label}}<input name="company" autocomplete="organization" maxlength="180"></label>
-  <label class="full">{{message_label}}<textarea name="message" rows="3" maxlength="4000"></textarea></label>
+  <label><span class="field-name">{{name_label}}</span><input placeholder="{{name_label}}" name="name" autocomplete="name" maxlength="120" required></label>
+  <label><span class="field-name">{{email_label}}</span><input placeholder="{{email_label}}" name="email" type="email" autocomplete="email" maxlength="254" required></label>
+  <label><span class="field-name">{{phone_label}}</span><input placeholder="{{phone_label}}" name="phone" type="tel" autocomplete="tel" maxlength="40"></label>
+  <label><span class="field-name">{{company_label}}</span><input placeholder="{{company_label}}" name="company" autocomplete="organization" maxlength="180"></label>
+  <label class="full"><span class="field-name">{{message_label}}</span><textarea placeholder="{{message_label}}" name="message" rows="3" maxlength="4000"></textarea></label>
   <button type="submit">{{draft_label}}</button>
   <p class="mail-hint">{{draft_hint}}</p>
 </form>

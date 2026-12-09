@@ -15,8 +15,9 @@
 <link rel="stylesheet" href="/css/article.css">
 </head>
 <body>
-<header><a class="brand" href="{{home}}"><img src="/images/860b55326-frame_2899.svg" alt="Cyber Neva"></a><nav aria-label="{{language_label}}">{{language_links}}</nav></header>
-<main><a class="back" href="{{back_url}}">← {{back_label}}</a>
-<article>{{date_line}}<h1>{{page_title}}</h1>{{cover}}{{summary}}{{body}}{{byline}}{{source}}</article>
-</main>
+<header class="reading-bar">
+  <a href="{{back_url}}" class="back"><span aria-hidden="true">‹</span>{{back_label}}</a>
+  <nav aria-label="{{language_label}}">{{language_links}}</nav>
+</header>
+<main><article><h1>{{page_title}}</h1>{{date_line}}{{cover}}{{summary}}{{body}}{{byline}}{{source}}</article></main>
 </body></html>

@@ -23,7 +23,15 @@ body:has(main .t-cover) .masthead{position:fixed;inset:0 0 auto;background:rgba(
 .masthead details div a{display:block;padding:10px 16px}
 .portal-link{border:2px solid var(--coral);border-radius:10px;padding:9px 13px}
 .menu-toggle{display:none}
-.site-footer{padding-block:32px;flex-wrap:wrap}
+.site-footer { display:block; padding:0; background:#001525 }
+.footer-inner { max-width:1200px; margin:auto; padding:50px 15px; display:flex; align-items:flex-start; justify-content:space-between; gap:30px }
+.site-footer img { width:170px; height:auto; max-height:none }
+.site-footer nav { gap:14px; font-size:14px; font-weight:600 }
+.site-footer p { color:#91a0aa; font-size:14px; margin:10px 0 0 }
+@media (max-width:640px) {
+  .footer-inner { padding:32px 20px; gap:16px; flex-wrap:wrap }
+  .site-footer img { width:120px }
+}
 .partners-wrap { max-width:1200px; margin:auto; color:white }
 .partners-wrap h2 { color:white; margin:0 20px 105px }
 .partners-carousel { position:relative }
@@ -58,17 +66,36 @@ body:has(main .t-cover) .masthead{position:fixed;inset:0 0 auto;background:rgba(
 .t-cover:has(> .t997)>.t-cover__carrier, .t-cover:has(> .t712)>.t-cover__carrier,
 .t-cover:has(> .t997)>.t-cover__filter, .t-cover:has(> .t712)>.t-cover__filter{position:absolute;inset:0;height:100%!important}
 .t-cover>.t997>.t-container, .t-cover>.t712{position:relative}
-.contact-form-wrap{position:relative}
+.t712 .t712__formwrapper { isolation:isolate; background:rgb(0 21 37 / 80%); border-radius:10px }
+.t712__formwrapper>.t712__bg { display:none }
+.contact-form-wrap { position:relative; min-width:0 }
+.t712__descr a { overflow-wrap:anywhere }
+.t712 .t712__wrapper { padding-block:60px }
+@media (max-width:640px) { .t712 .t712__wrapper { padding-block:20px } }
+.t-cover__carrier[data-background-video] { container-type:size }
+.t-cover__carrier[data-background-video] iframe {
+  position:absolute; inset:50% auto auto 50%; transform:translate(-50%,-50%);
+  width:max(100cqw,177.778cqh)!important; height:max(100cqh,56.25cqw)!important;
+  max-width:none; max-height:none;
+}
 .t997__imgwrapper .t997__img{filter:brightness(0) invert(1)}
 .t-rec:not(.t-screenmax-1200px):not(.t-screenmin-1200px){opacity:1}
 .t-card__btn,.t-card__btn-text{cursor:pointer;text-decoration:none}
 #allrecords .t-card__btn-text:hover,#allrecords .t-card__btn:hover{text-decoration:underline}
-.enquiry{display:grid;grid-template-columns:1fr 1fr;gap:16px;text-align:left;margin:20px auto;color:white;font:16px/1.35 var(--site-font)}
-.enquiry label{display:flex;flex-direction:column;gap:5px}
-.enquiry input,.enquiry textarea{font:inherit;border:1px solid #bbcad4;border-radius:5px;background:#fff;color:#142c3b;padding:12px;min-width:0}
-.enquiry .full,.enquiry button,.enquiry .mail-hint{grid-column:1/-1}
-.enquiry button,.portal-screen button{font:600 16px var(--site-font);background:var(--coral);color:#102639;border:0;border-radius:6px;min-height:46px;padding:12px 22px;cursor:pointer}
-.enquiry .mail-hint{font-size:14px;line-height:1.45;margin:0}
+.enquiry { display:grid; grid-template-columns:minmax(0,1fr); gap:20px; width:100%; min-width:0; margin:0; text-align:left; color:white; font:16px/1.35 var(--site-font) }
+.enquiry label { display:block; min-width:0 }
+.enquiry .field-name { position:absolute; width:1px; height:1px; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap }
+.enquiry input, .enquiry textarea {
+  display:block; width:100%; min-width:0; max-width:100%; border:1px solid white; border-radius:0;
+  background:#4e5b64; color:white; padding:0 18px; height:50px; font:inherit;
+}
+.enquiry textarea { height:102px; padding-block:12px; resize:vertical }
+.enquiry input::placeholder, .enquiry textarea::placeholder { color:#fff; opacity:.92 }
+.enquiry input:focus-visible, .enquiry textarea:focus-visible, .enquiry button:focus-visible { outline:2px solid var(--coral); outline-offset:3px }
+.enquiry button { font:600 16px var(--site-font); cursor:pointer; background:transparent; color:white; border:1px solid white; min-height:50px; padding:12px 18px }
+.enquiry button:hover { background:rgba(255,255,255,.12) }
+.enquiry .mail-hint{font-size:14px;line-height:1.4;margin:0;overflow-wrap:anywhere}
+.portal-screen button{font:600 16px var(--site-font);background:var(--coral);color:#102639;border:0;border-radius:6px;min-height:46px;padding:12px 22px;cursor:pointer}
 .portal-screen{max-width:460px;padding:36px 24px;margin:6vh auto;background:white;color:var(--ink);font:17px/1.5 var(--site-font)}
 .portal-screen label,.portal-screen input{display:block;margin:10px 0;width:100%}
 .portal-screen input{min-height:43px;padding:8px;border:1px solid #a0acb4;border-radius:4px}

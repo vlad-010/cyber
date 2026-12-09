@@ -72,7 +72,7 @@ def article_html(routes, lang, item, home, day=None):
     if author and item.get('authorUrl'):
         author = f'<a href="{escape(item["authorUrl"])}">{author}</a>'
     cover = ''
-    if image and image not in body:
+    if image and not re.search(r'<(?:img|iframe|video)\b', body, re.I):
         cover = f'<img class="cover" src="{escape(image)}" alt="{escape(item.get("imageAlt") or item["title"])}">'
     nav = []
     for key in LANGS:
@@ -81,9 +81,9 @@ def article_html(routes, lang, item, home, day=None):
     data = page_meta(routes, lang, item['title'], item['summary'])
     data.update(home=home, back_url=home + ('#news' if day else ''), back_label=NEWS[lang] if day else HOME[lang],
                 language_label=LANG_LABEL[lang], language_links=''.join(nav),
-                date_line=f'<time datetime="{day}">{day}</time>' if day else '',
+                date_line=f'<time datetime="{day}">{date.fromisoformat(day):%d.%m.%Y}</time>' if day else '',
                 social_image=f'<meta property="og:image" content="{BASE}{escape(image)}">' if image else '',
-                cover=cover, summary='<div class="summary">'+item['summary']+'</div>' if item['summary'] else '',
+                cover=cover, summary='<div class="summary">'+item['summary']+'</div>' if item['summary'] and (not body or not day) else '',
                 body=body, byline=f'<p class="byline">{author}</p>' if author else '',
                 source=f'<p><a href="{escape(source)}">{SOURCE[lang]} · {escape(urlsplit(source).netloc)}</a></p>' if source else '')
     return render(layout('article'), data)
@@ -112,8 +112,8 @@ def news_card(item, day):
     image = item.get('image', '')
     media = f'<img src="{escape(image)}" alt="{escape(item.get("imageAlt") or "")}" loading="lazy">' if image else ''
     url = escape(path_url(item['route']))
-    return (f'<li><a href="{url}">{media}<time datetime="{day}">{day}</time>'
-            f'<h3>{title}</h3><p>{escape(plain(item["summary"]))}</p></a></li>')
+    return (f'<li><a href="{url}">{media}<div class="news-copy"><h3>{title}</h3>'
+            f'<p>{escape(plain(item["summary"]))}</p><time datetime="{day}">{date.fromisoformat(day):%d.%m.%Y}</time></div></a></li>')
 
 
 def xml(out, name, root):
