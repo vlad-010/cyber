@@ -1,0 +1,11 @@
+@font-face {
+  font-family: "Site Sans";
+  src: url("/fonts/site-sans.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 250 1000;
+  font-display: swap;
+}
+
+:root {
+  --site-font: "Site Sans", Arial, sans-serif;
+}

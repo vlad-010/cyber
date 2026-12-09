@@ -53,5 +53,15 @@
     "ru": "Вход по приглашению. По вопросам доступа напишите на",
     "en": "Access is by invitation. For access enquiries, email",
     "zh": "本系统仅限受邀用户使用。有关访问权限，请联系"
+  },
+  "previous_partners": {
+    "ru": "Предыдущие партнёры",
+    "en": "Previous partners",
+    "zh": "上一组合作伙伴"
+  },
+  "next_partners": {
+    "ru": "Следующие партнёры",
+    "en": "Next partners",
+    "zh": "下一组合作伙伴"
   }
 }

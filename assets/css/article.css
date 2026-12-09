@@ -1,5 +1,5 @@
 * { box-sizing: border-box; }
-body { margin: 0; color: #172935; background: #fff; font: 19px/1.55 Arial, sans-serif; }
+body { margin: 0; color: #172935; background: #fff; font: 19px/1.55 var(--site-font); }
 header { background: #002038; display: flex; align-items: center; justify-content: space-between; padding: 15px max(5vw, calc((100vw - 1180px) / 2)); gap: 2rem; }
 .brand img { width: min(180px, 32vw); display: block; }
 nav { display: flex; gap: 1rem; }
