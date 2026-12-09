@@ -54,7 +54,7 @@
 .model-card { display: flex; flex-direction: column; height: 100%; padding: clamp(14px, 1.8vw, 25px); border: 1px solid var(--line); border-radius: 6px; text-decoration: none }
 .model-card img { width: 100%; height: clamp(135px, 12vw, 180px); object-fit: contain; margin-bottom: 21px }
 .model-card strong { margin-bottom: .3em; font-size: clamp(17px, 1.5vw, 22px); line-height: 1.2 }
-.model-card small { color: #455e69; margin-top: 7px }
+.model-card small { color: #455e69; margin-top: 7px; font-size: 14px }
 .model-card:hover { background: #f3f7f7; border-color: #638697 }
 .model-comparison { padding-block: 3px; border-block: 1px solid var(--line) }
 .model-comparison summary { padding: 12px 0; cursor: pointer; font-size: 1.05em; font-weight: 600 }
@@ -64,13 +64,13 @@
 .model-comparison table thead { background: var(--pale) }
 .model-comparison table th, .model-comparison table td { padding: .72em; text-align: start; vertical-align: top; border-bottom: 1px solid var(--line) }
 .system-intro, .catalog-mounting { background: var(--pale) }
-.system-photo { width: 100%; max-height: 350px; object-fit: cover; border-radius: 5px }
+.system-photo { width: 100%; height: auto; max-height: 350px; object-fit: cover; border-radius: 5px }
 .system-scheme { margin-top: clamp(30px, 4vw, 62px) }
-.diagram-link, .docs-previews a { display: block; background: white; border: 1px solid var(--line); border-radius: 5px; overflow: hidden }
+.diagram-link { display: block; background: white; border: 1px solid var(--line); border-radius: 5px; overflow: hidden }
 .diagram-link { cursor: zoom-in }
 .diagram-link img { width: 100%; object-fit: contain }
-.system-scheme .diagram-link img { max-height: 365px }
-.catalog-specifications, .catalog-ordering { background: var(--navy); color: white }
+.system-scheme .diagram-link img { height: auto; max-height: 365px }
+.catalog-specifications { background: var(--navy); color: white }
 .catalog-specs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); margin: 26px 0 36px; gap: 16px 24px }
 .catalog-specs div { padding-top: 12px; border-top: 1px solid #516877 }
 .catalog-specs dt { font-size: .9em; color: #c3d4db }
@@ -83,19 +83,30 @@
 .module-photo img { width: 100%; height: clamp(140px, 13vw, 190px); object-fit: contain }
 .module-links, .document-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0 22px; margin-top: 15px }
 .module-links a { color: #195a70; font-size: .92em }
-.drawing-pair, .docs-previews { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px }
+.drawing-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px }
 .drawing-pair img { height: clamp(140px, 15vw, 230px) }
-.docs-previews { margin-top: 24px }
-.docs-previews img { width: 100%; height: clamp(120px, 17vw, 235px); object-fit: contain; padding: 10px; background: #f3f6f6 }
-.docs-previews strong { display: block; padding: 12px 16px; line-height: 1.3 }
-.document-actions { margin: 24px 0 8px }
-.catalog-ordering address { display: grid; gap: 15px; font-style: normal }
-.catalog-ordering address a { display: block; width: fit-content; overflow-wrap: anywhere }
+.docs-previews { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 24px; margin-top: 24px }
+.docs-previews a {
+  display: grid; grid-template-columns: minmax(90px, 35%) minmax(0, 1fr); align-items: center;
+  gap: clamp(12px, 1.5vw, 20px); padding: 14px; background: #f0f5f5; border-radius: 5px; text-decoration: none;
+}
+.docs-previews img { width: 100%; height: auto }
+.docs-previews strong { display: block; line-height: 1.25 }
+.docs-previews a:hover strong, .catalog-ordering a:hover strong { text-decoration: underline }
+.docs-previews small, .document-actions small, .catalog-ordering small { display: block; color: #405b69; font-size: 14px }
+.docs-previews small, .document-actions small { margin-top: 4px }
+.document-actions { margin: 24px 0 0; align-items: flex-start; gap: 10px 24px }
+.catalog-ordering { background: var(--pale) }
+.catalog-ordering .catalog-split { grid-template-columns: minmax(0, 1.35fr) minmax(0, .85fr); align-items: start }
+.catalog-ordering address { display: grid; align-content: start; gap: 14px; font-style: normal }
+.catalog-ordering address a { display: block; width: fit-content; max-width: 100%; min-height: 44px; overflow-wrap: anywhere; text-decoration: none }
+.catalog-ordering strong { font-size: clamp(19px, 1.8vw, 26px); line-height: 1.25; font-weight: 600 }
 @media (max-width: 950px) {
   .model-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) }
 }
 @media (max-width: 760px) {
-  .catalog-hero, .catalog-split, .catalog-columns { grid-template-columns: minmax(0, 1fr) }
+  .catalog-hero, .catalog-split, .catalog-columns, .catalog-ordering .catalog-split, .docs-previews { grid-template-columns: minmax(0, 1fr) }
+  .docs-previews a { grid-template-columns: minmax(76px, 24%) minmax(0, 1fr) }
   .catalog-viewer { max-width: 540px; width: 100%; justify-self: center }
   .catalog-figures img { height: 200px }
   .system-scheme > div { grid-row: 1 }
@@ -109,8 +120,8 @@
   .module-table td::before { content: attr(data-label); color: #48636f }
 }
 @media (max-width: 540px) {
-  .module-overview, .docs-previews { grid-template-columns: minmax(0, 1fr) }
-  .docs-previews img { height: 165px }
+  .module-overview { grid-template-columns: minmax(0, 1fr) }
+  .document-actions { flex-direction: column }
   .model-grid { gap: 8px }
   .model-card { padding: 10px; font-size: 14px }
   .model-card img { height: 102px; margin-bottom: 13px }

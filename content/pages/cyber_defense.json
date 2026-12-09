@@ -77,9 +77,9 @@
         "en": "List of solutions"
       },
       "item_title1": {
-        "zh": "<a href=\"/\" class=\"t-card__link\" id=\"cardtitle_1518393281\" aria-labelledby=\"cardtitle_1518393281 cardbtn_1518393281\">\nOT网络分段器与安全网关\n</a>",
-        "ru": "<a href=\"/\" class=\"t-card__link\" id=\"cardtitle_1133739896\" aria-labelledby=\"cardtitle_1133739896 cardbtn_1133739896\">\nСегментаторы и шлюзы OT-сетей\n</a>",
-        "en": "<a href=\"/\" class=\"t-card__link\" id=\"cardtitle_1333500741\" aria-labelledby=\"cardtitle_1333500741 cardbtn_1333500741\">\nOT network segmenters and gateways\n</a>"
+        "zh": "<a href=\"/segmentators_gateways_cn\" class=\"t-card__link\" id=\"cardtitle_1518393281\">\nOT网络分段器与安全网关\n</a>",
+        "ru": "<a href=\"/segmentators_gateways_ru\" class=\"t-card__link\" id=\"cardtitle_1133739896\">\nСегментаторы и шлюзы OT-сетей\n</a>",
+        "en": "<a href=\"/segmentators_gateways_en\" class=\"t-card__link\" id=\"cardtitle_1333500741\">\nOT network segmenters and gateways\n</a>"
       },
       "item_descr1": {
         "zh": "专为船舶关键基础设施防护设计的硬件解决方案，有效隔离与过滤IT与OT系统间流量，防止未经授权访问和内部威胁扩散，保障船载核心系统安全。",
@@ -87,9 +87,9 @@
         "en": "Hardware solutions for isolating and filtering traffic between IT and OT systems. Protects the vessel's critical infrastructure from unauthorized access and internal threat propagation. Designed for critical infrastructure protection onboard vessels."
       },
       "item_title2": {
-        "zh": "<a href=\"/\" class=\"t-card__link\" id=\"cardtitle_1518393281\" aria-labelledby=\"cardtitle_1518393281 cardbtn_1518393281\">\n认证级网络安全防火墙\n</a>",
-        "ru": "<a href=\"/\" class=\"t-card__link\" id=\"cardtitle_1133739896\" aria-labelledby=\"cardtitle_1133739896 cardbtn_1133739896\">\nКиберфайерволы (сертифицированные)\n</a>",
-        "en": "<a href=\"/\" class=\"t-card__link\" id=\"cardtitle_1333500741\" aria-labelledby=\"cardtitle_1333500741 cardbtn_1333500741\"> <strong>Cyber firewalls (Certified)</strong> </a>"
+        "zh": "<a href=\"/cyber_firewalls_cn\" class=\"t-card__link\" id=\"cardtitle_1518393281-2\">\n认证级网络安全防火墙\n</a>",
+        "ru": "<a href=\"/cyber_firewalls_ru\" class=\"t-card__link\" id=\"cardtitle_1133739896-2\">\nКиберфайерволы (сертифицированные)\n</a>",
+        "en": "<a href=\"/cyber_firewalls_en\" class=\"t-card__link\" id=\"cardtitle_1333500741-2\"> <strong>Cyber firewalls (Certified)</strong> </a>"
       },
       "item_descr2": {
         "zh": "工业级船用网络防火墙，配备深度包检测(DPI)、访问控制及日志记录功能，适用于船舶作业环境，符合IACS UR E26/E27统一规范和俄罗斯海事船级社(RMRS)要求。",
@@ -97,9 +97,9 @@
         "en": "Industrial-grade marine network firewalls with deep packet inspection (DPI), access control, and logging. Suitable for vessel operation. IACS UR E26/E27, RMRS (Russian Maritime Register of Shipping)"
       },
       "item_title3": {
-        "zh": "<a href=\"/\" class=\"t-card__link\" id=\"cardtitle_1518393281\" aria-labelledby=\"cardtitle_1518393281 cardbtn_1518393281\">\nVPN与安全远程接入\n</a>",
-        "ru": "<a href=\"/\" class=\"t-card__link\" id=\"cardtitle_1133739896\" aria-labelledby=\"cardtitle_1133739896 cardbtn_1133739896\">\nVPN и защищённый удалённый доступ\n</a>",
-        "en": "<a href=\"/\" class=\"t-card__link\" id=\"cardtitle_1333500741\" aria-labelledby=\"cardtitle_1333500741 cardbtn_1333500741\"> <strong>VPN and secure remote access</strong> </a>"
+        "zh": "<a href=\"/vpn_cn\" class=\"t-card__link\" id=\"cardtitle_1518393281-3\">\nVPN与安全远程接入\n</a>",
+        "ru": "<a href=\"/vpn_ru\" class=\"t-card__link\" id=\"cardtitle_1133739896-3\">\nVPN и защищённый удалённый доступ\n</a>",
+        "en": "<a href=\"/vpn_en\" class=\"t-card__link\" id=\"cardtitle_1333500741-3\"> <strong>VPN and secure remote access</strong> </a>"
       },
       "item_descr3": {
         "zh": "为船舶远程维护与管理提供安全通信信道，实现岸基至船舶导航及技术系统的可靠连接，确保远程接入无数据泄露或干扰风险。<br><br>",
@@ -107,9 +107,9 @@
         "en": "Secure communication channels for remote vessel maintenance and management. Enables safe shore-to-ship connections for navigation and technical systems. Secure remote access without data leakage or interference"
       },
       "item_title4": {
-        "zh": "<a href=\"/\" class=\"t-card__link\" id=\"cardtitle_1518393281\" aria-labelledby=\"cardtitle_1518393281 cardbtn_1518393281\">\nSIEM及全托管式SOC服务\n</a>",
-        "ru": "<a href=\"/\" class=\"t-card__link\" id=\"cardtitle_1133739896\" aria-labelledby=\"cardtitle_1133739896 cardbtn_1133739896\">\nSIEM / SOC-сервисы под ключ\n</a>",
-        "en": "<a href=\"/\" class=\"t-card__link\" id=\"cardtitle_1333500741\" aria-labelledby=\"cardtitle_1333500741 cardbtn_1333500741\"> <strong>SIEM / turnkey SOC services</strong> </a>"
+        "zh": "<a href=\"/siem_soc_cn\" class=\"t-card__link\" id=\"cardtitle_1518393281-4\">\nSIEM及全托管式SOC服务\n</a>",
+        "ru": "<a href=\"/siem_soc_ru\" class=\"t-card__link\" id=\"cardtitle_1133739896-4\">\nSIEM / SOC-сервисы под ключ\n</a>",
+        "en": "<a href=\"/siem_soc_en\" class=\"t-card__link\" id=\"cardtitle_1333500741-4\"> <strong>SIEM / turnkey SOC services</strong> </a>"
       },
       "item_descr4": {
         "zh": "集中式日志采集、事件分析与应急响应。提供本地化部署与云端7×24小时安全运营中心(SOC)两种模式，满足IMO/IACS标准及CYBER船级符号合规要求。",

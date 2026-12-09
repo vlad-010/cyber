@@ -190,16 +190,6 @@
         "ru": "Макс. ток, 5 с",
         "en": "Peak current, 5 s",
         "zh": "峰值电流（5 秒）"
-      },
-      "catalog_intro": {
-        "ru": "Четыре однофазные модели на 24 В с типовым одобрением РМРС. Выберите исполнение по выходному току.",
-        "en": "Four RS type-approved, single-phase 24 V models. Choose a power supply by its output current.",
-        "zh": "四款单相 24 V 电源均获俄罗斯海事船级社型式认可。请按输出电流选择型号。"
-      },
-      "open": {
-        "ru": "Открыть каталог",
-        "en": "Explore the catalogue",
-        "zh": "查看产品目录"
       }
     },
     "handbook": {
@@ -442,6 +432,11 @@
         "ru": "Входной ток, A",
         "en": "Input current, A",
         "zh": "输入电流（A）"
+      },
+      "document_page": {
+        "ru": "Презентация, стр.",
+        "en": "Presentation, p.",
+        "zh": "演示文稿页码"
       }
     }
   },

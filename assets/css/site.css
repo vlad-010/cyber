@@ -28,7 +28,7 @@ body:has(main .t-cover) .masthead{position:fixed;inset:0 0 auto;background:rgba(
 .portal-link{border:2px solid var(--coral);border-radius:10px;padding:9px 13px}
 .menu-toggle{display:none}
 .site-footer { display:block; padding:0; background:#001525 }
-.footer-inner { max-width:1200px; margin:auto; padding:50px 15px; display:flex; align-items:flex-start; justify-content:space-between; gap:30px }
+.footer-inner { max-width:1200px; margin:auto; padding:36px 20px; display:flex; align-items:flex-start; justify-content:space-between; gap:30px }
 .site-footer img { width:170px; height:auto; max-height:none }
 .site-footer nav { gap:14px; font-size:14px; font-weight:600 }
 .site-footer p { color:#91a0aa; font-size:14px; margin:10px 0 0 }
@@ -124,23 +124,6 @@ body:has(main .t-cover) .masthead{position:fixed;inset:0 0 auto;background:rgba(
 .portal-screen h1{line-height:1.1}
 .t106 .t-text{overflow-wrap:anywhere}
 .t502__title, .t004 .t-text { overflow-wrap:anywhere }
-#allrecords .home-supply-card {
-  display:grid; grid-template-columns:minmax(0,1.35fr) minmax(200px,.65fr); height:100%;
-  background:#001525; color:white; text-decoration:none; border-radius:10px; overflow:hidden;
-}
-.home-supply-copy { display:flex; flex-direction:column; align-items:start; padding:clamp(24px,3.5vw,48px) }
-.home-supply-copy h3 { margin:0; font:600 clamp(24px,3vw,38px)/1.15 var(--site-font) }
-.home-supply-copy p { margin:12px 0 22px; max-width:49ch; font:400 17px/1.5 var(--site-font) }
-.home-supply-copy > span { color:var(--coral); font:600 16px/1.4 var(--site-font) }
-.home-supply-card:hover .home-supply-copy > span { text-decoration:underline }
-.home-supply-card:focus-visible { outline:3px solid var(--coral); outline-offset:3px }
-.home-supply-photo { display:grid; place-items:center; background:#e3edef; padding:16px }
-.home-supply-photo img { display:block; width:100%; height:180px; object-fit:contain }
-@media (max-width:640px) {
-  #allrecords .home-supply-card { grid-template-columns:minmax(0,1fr) }
-  .home-supply-photo { grid-row:1 }
-  .home-supply-photo img { height:155px }
-}
 @media (min-width:981px) and (max-width:1199px) {
   .masthead { padding-inline:20px; gap:12px }
   .masthead-logo img { width:80px; height:auto }

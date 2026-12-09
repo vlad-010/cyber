@@ -208,7 +208,7 @@ def power_catalog(page, lang):
              ''.join(f'<th scope="col">{labels[k]}</th>' for k in ('sku', 'name', 'group', 'power', 'peak')) +
              '</tr></thead><tbody>' + ''.join(rows) + '</tbody></table>')
     return dict(model_table=table, model_choices=''.join(choices), model_figures=''.join(figures),
-                model_cards=''.join(cards), catalog_intro=labels['catalog_intro'], catalog_open=labels['open'],
+                model_cards=''.join(cards),
                 catalog_url=path_url(page['routes'][lang]), catalog_label=labels['catalog_link'],
                 catalog_pdf=page['document'])
 

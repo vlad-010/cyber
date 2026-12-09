@@ -23,10 +23,10 @@
   <section id="system" class="catalog-section system-intro">
     <div class="catalog-split">
       <div><h2>{{handbook.system}}</h2><p>{{handbook.system_text}}</p><a href="https://pk-opti.ru/">{{handbook.source_site}}</a></div>
-      <img class="system-photo" src="/images/ipiv-mr/bridge-delivery.webp" alt="" loading="lazy">
+      <img class="system-photo" src="/images/ipiv-mr/bridge-delivery.webp" alt="" width="1200" height="800" loading="lazy">
     </div>
     <div class="catalog-split system-scheme">
-      <a class="diagram-link" href="/images/ipiv-mr/system-diagram.webp"><img src="/images/ipiv-mr/system-diagram.webp" alt="{{handbook.scheme_alt}}" loading="lazy"></a>
+      <a class="diagram-link" href="/images/ipiv-mr/system-diagram.webp"><img src="/images/ipiv-mr/system-diagram.webp" alt="{{handbook.scheme_alt}}" width="745" height="524" loading="lazy"></a>
       <div><h3>{{handbook.scheme}}</h3><p>{{handbook.scheme_text}}</p></div>
     </div>
   </section>
@@ -58,15 +58,17 @@
   <section id="documents" class="catalog-section catalog-docs">
     <h2>{{handbook.documentation}}</h2><p>{{handbook.doc_text}}</p>
     <div class="docs-previews">
-      <a href="{{catalog_pdf}}#page=5"><img src="/images/ipiv-mr/conformity-docs.webp" alt="" loading="lazy"><strong>{{handbook.approvals}}</strong></a>
-      <a href="{{catalog_pdf}}#page=6"><img src="/images/ipiv-mr/engineering-docs.webp" alt="" loading="lazy"><strong>{{handbook.engineering}}</strong></a>
+      <a href="{{catalog_pdf}}#page=5"><img src="/images/ipiv-mr/conformity-docs.webp" alt="" width="900" height="507" loading="lazy"><span><strong>{{handbook.approvals}}</strong><small>{{handbook.document_page}} 5</small></span></a>
+      <a href="{{catalog_pdf}}#page=6"><img src="/images/ipiv-mr/engineering-docs.webp" alt="" width="900" height="507" loading="lazy"><span><strong>{{handbook.engineering}}</strong><small>{{handbook.document_page}} 6</small></span></a>
     </div>
-    <div class="document-actions"><a class="catalog-action" href="{{catalog_pdf}}" download hreflang="ru">{{catalog.pdf}} ↓</a><a href="/tpost/ipiv-mr-power-supplies-{{lang}}/">{{catalog.certificate}}</a></div><small>{{catalog.pdf_note}}</small>
+    <div class="document-actions"><div><a class="catalog-action" href="{{catalog_pdf}}" download hreflang="ru">{{catalog.pdf}} <span aria-hidden="true">↓</span></a><small>{{catalog.pdf_note}}</small></div><a href="/tpost/ipiv-mr-power-supplies-{{lang}}/">{{catalog.certificate}}</a></div>
   </section>
   <section id="ordering" class="catalog-section catalog-ordering"><div class="catalog-split">
     <div><h2>{{handbook.support}}</h2><p>{{handbook.support_text}}</p></div>
-    <address><div><a href="mailto:akarelskiy@cyberneva.ru">akarelskiy@cyberneva.ru</a><a href="tel:+79217433663">+7 (921) 743-36-63</a></div>
-      <div><a href="mailto:projectmanager@cyberneva.ru">projectmanager@cyberneva.ru</a><a href="tel:+79967953609">+7 (996) 795-36-09</a></div></address>
+    <address>
+      <a href="tel:+79217433663"><small>{{phone_label}}</small><strong>+7 (921) 743-36-63</strong></a>
+      <a href="mailto:akarelskiy@cyberneva.ru"><small>{{email_label}}</small><strong>akarelskiy@cyberneva.ru</strong></a>
+    </address>
   </div></section>
 </div>
 <script src="/js/power-catalog.js" defer></script>
