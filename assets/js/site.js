@@ -65,13 +65,14 @@ function observeBackgroundVideo(cover, motion) {
       frame.id = cover.id + '-video';
       frame.title = 'Background video';
       frame.tabIndex = -1;
+      frame.allow = 'autoplay';
       frame.setAttribute('aria-hidden', 'true');
       cover.append(frame);
       player = await factory.create(frame.id, {
         url: 'https://kinescope.io/' + encodeURIComponent(cover.dataset.backgroundVideo),
         size: { width: '100%', height: '100%' },
-        behavior: { autoPlay: false, muted: true, loop: true, keyboard: false },
-        ui: { controls: false }
+        behavior: { autoPlay: true, muted: true, playsInline: true, loop: true, keyboard: false },
+        ui: { controls: false, mainPlayButton: false }
       });
       player.on(player.Events.TimeUpdate, ({ data }) => {
         if (active() && data.currentTime > 0.3) cover.classList.add('playing');
