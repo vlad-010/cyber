@@ -14,6 +14,10 @@ body:has(main .t-cover) .masthead{position:fixed;inset:0 0 auto;background:rgba(
 .masthead nav{flex:1;font-size:16px;font-weight:600;justify-content:center;column-gap:clamp(12px,2vw,30px)}
 .masthead nav>.portal-link{margin-inline-start:auto;text-align:center;min-width:148px}
 .masthead nav>a:first-child{margin-inline-start:auto}
+@media (min-width:981px) {
+  .masthead .lang-links a[aria-current] { display:none }
+  body:has(.t997) .masthead nav>a:first-child { color:var(--coral) }
+}
 .masthead summary{list-style:none}
 .masthead summary::-webkit-details-marker{display:none}
 .masthead a,.masthead summary,.site-footer a{color:white;text-decoration:none;cursor:pointer}
