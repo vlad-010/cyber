@@ -1,6 +1,7 @@
 """Build the multilingual Cyber Neva site using only the Python standard library."""
 from datetime import date, datetime, timezone, timedelta
 from email.utils import format_datetime
+from hashlib import sha256
 from html import escape, unescape
 import json
 import os
@@ -115,7 +116,11 @@ def migrated_links(s, lang, localized):
 def news_card(item, day):
     title = escape(item['title'])
     image = item.get('image', '')
-    media = f'<img src="{escape(image)}" alt="{escape(item.get("imageAlt") or "")}" loading="lazy">' if image else ''
+    if image:
+        thumbnail = '/news/thumbs/' + PurePosixPath(image).stem + '.webp'
+        if (ROOT / 'assets' / thumbnail.lstrip('/')).is_file():
+            image = thumbnail
+    media = f'<img src="{escape(image)}" alt="{escape(item.get("imageAlt") or "")}" loading="lazy" decoding="async">' if image else ''
     url = escape(path_url(item['route']))
     return (f'<li><a href="{url}">{media}<div class="news-copy"><h3>{title}</h3>'
             f'<p>{escape(plain(item["summary"]))}</p><time datetime="{day}">{date.fromisoformat(day):%d.%m.%Y}</time></div></a></li>')
@@ -137,6 +142,32 @@ def sitemap(out, name, routes, index=False):
 def public_assets(out):
     shutil.copytree(ROOT/'assets', out, dirs_exist_ok=True)
     write_text(out, 'robots.txt', f'User-agent: *\nDisallow: /members/\nSitemap: {BASE}/sitemap.xml\nSitemap: {BASE}/sitemap-feeds.xml\n')
+
+
+def version_frontend_assets(out):
+    # HTML from each deployment must use the matching styles and scripts.
+    urls = {}
+
+    def version(url):
+        if url not in urls:
+            source = out / url.lstrip('/')
+            content = source.read_text(encoding='utf-8')
+            if source.suffix == '.css':
+                content = re.sub(r'@import url\("(/css/[\w-]+\.css)"\);',
+                                 lambda m: f'@import url("{version(m[1])}");', content)
+            digest = sha256(content.encode('utf-8')).hexdigest()[:16]
+            name = f'_static/{source.stem}.{digest}{source.suffix}'
+            write_text(out, name, content)
+            urls[url] = '/' + name
+        return urls[url]
+
+    reference = re.compile(r'\b(href|src)="(/(?:css/[\w-]+\.css|js/[\w-]+\.js))"')
+    for page in out.rglob('*.html'):
+        html = page.read_text(encoding='utf-8')
+        updated = reference.sub(lambda m: f'{m[1]}="{version(m[2])}"', html)
+        if updated != html:
+            page.write_text(updated, encoding='utf-8')
+    write_text(out, '_headers', '/_static/*\n  Cache-Control: public, max-age=31536000, immutable\n')
 
 
 def language_links(routes, current):
@@ -351,6 +382,7 @@ def build(out):
         write_text(out,old,'<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=/"><a href="/">Cyber Neva</a>')
     sitemap(out,'sitemap.xml',[path_url(r) for page in pages.values() for r in page['routes'].values()])
     write_text(out,'_redirects','\n'.join(redirects)+'\n')
+    version_frontend_assets(out)
     print(f'{len(pages)} pages, {len(articles)} news items, {len(written)} language routes')
 
 

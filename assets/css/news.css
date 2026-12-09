@@ -3,7 +3,7 @@
 .company-news h2 { margin: 0; color: #fff; }
 .company-news__controls { display: flex; gap: 8px; }
 .company-news__controls[hidden] { display: none; }
-.company-news button { cursor: pointer; color: #fff; background: transparent; border: 1px solid #91a8b8; border-radius: 50%; width: 44px; height: 44px; font-size: 21px; }
+.company-news__controls button { color:#fff; background:transparent; border:1px solid #91a8b8 }
 .company-news button:disabled { opacity: .38; cursor: default; }
 #news-list { margin: 0; padding: 2px 1px 15px; list-style: none; display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 80px) / 3); gap: 40px; overflow-x: auto; overscroll-behavior-inline: contain; scroll-snap-type: x mandatory; scrollbar-width: thin; scrollbar-color: #8ca7b8 #002038; }
 #news-list li { min-width:0; scroll-snap-align:start; background:#001525; border-radius:10px }

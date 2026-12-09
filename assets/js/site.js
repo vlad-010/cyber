@@ -19,37 +19,84 @@ if (portalButton) portalButton.addEventListener('click', () => {
   const note = document.getElementById('access-note');
   note.hidden = false; note.focus();
 });
-// Reveal a background player only after playback starts. The local photo remains visible offline.
-const covers = document.querySelectorAll('[data-background-video]');
-if (covers.length && 'IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  window.onKinescopeIframeAPIReady = factory => {
-    const observer = new IntersectionObserver(entries => {
-      for (const {target, isIntersecting} of entries) {
-        if (!isIntersecting || !target.offsetWidth) continue;
-        observer.unobserve(target);
-        const frame = document.createElement('iframe');
-        frame.id = target.id + '-video';
-        frame.title = 'Background video';
-        frame.tabIndex = -1;
-        frame.setAttribute('aria-hidden', 'true');
-        target.append(frame);
-        factory.create(frame.id, {
-          url: 'https://kinescope.io/' + encodeURIComponent(target.dataset.backgroundVideo),
-          size: { width: '100%', height: '100%' },
-          behavior: { autoPlay: true, muted: true, loop: true, keyboard: false },
-          ui: { controls: false }
-        }).then(player => {
-          player.on(player.Events.TimeUpdate, ({ data }) => {
-            if (data.currentTime > 0.3) target.classList.add('playing');
-          });
-          player.on(player.Events.Error, () => target.classList.remove('playing'));
-        }).catch(() => target.classList.remove('playing'));
-      }
+// The poster is always available. Load the shared SDK only for a visible video.
+let videoFactory;
+function loadVideoFactory() {
+  if (!videoFactory) {
+    videoFactory = new Promise((resolve, reject) => {
+      window.onKinescopeIframeAPIReady = resolve;
+      const sdk = document.createElement('script');
+      sdk.src = 'https://player.kinescope.io/latest/iframe.player.js';
+      sdk.async = true;
+      sdk.onerror = () => {
+        videoFactory = undefined;
+        sdk.remove();
+        reject(new Error('Video player unavailable'));
+      };
+      document.head.append(sdk);
     });
-    covers.forEach(cover => observer.observe(cover));
-  };
-  const sdk = document.createElement('script');
-  sdk.src = 'https://player.kinescope.io/latest/iframe.player.js';
-  sdk.async = true;
-  document.head.append(sdk);
+  }
+  return videoFactory;
+}
+
+function observeBackgroundVideo(cover, motion) {
+  let visible = false;
+  let player;
+  let loading = false;
+  const active = () => visible && !document.hidden && !motion.matches;
+
+  async function syncPlayback() {
+    if (player) {
+      try {
+        if (active()) await player.play();
+        else await player.pause();
+      } catch {
+        cover.classList.remove('playing');
+      }
+      return;
+    }
+    if (!active() || loading) return;
+    loading = true;
+    let frame;
+    try {
+      const factory = await loadVideoFactory();
+      if (!active()) return;
+      frame = document.createElement('iframe');
+      frame.id = cover.id + '-video';
+      frame.title = 'Background video';
+      frame.tabIndex = -1;
+      frame.setAttribute('aria-hidden', 'true');
+      cover.append(frame);
+      player = await factory.create(frame.id, {
+        url: 'https://kinescope.io/' + encodeURIComponent(cover.dataset.backgroundVideo),
+        size: { width: '100%', height: '100%' },
+        behavior: { autoPlay: false, muted: true, loop: true, keyboard: false },
+        ui: { controls: false }
+      });
+      player.on(player.Events.TimeUpdate, ({ data }) => {
+        if (active() && data.currentTime > 0.3) cover.classList.add('playing');
+      });
+      player.on(player.Events.Error, () => cover.classList.remove('playing'));
+      await syncPlayback();
+    } catch {
+      frame?.remove();
+      cover.classList.remove('playing');
+    } finally {
+      loading = false;
+    }
+  }
+  new IntersectionObserver(([entry]) => {
+    visible = entry.isIntersecting && entry.intersectionRect.width > 0 && entry.intersectionRect.height > 0;
+    syncPlayback();
+  }).observe(cover);
+  document.addEventListener('visibilitychange', syncPlayback);
+  motion.addEventListener('change', () => {
+    if (motion.matches) cover.classList.remove('playing');
+    syncPlayback();
+  });
+}
+
+if ('IntersectionObserver' in window) {
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  document.querySelectorAll('[data-background-video]').forEach(cover => observeBackgroundVideo(cover, motion));
 }

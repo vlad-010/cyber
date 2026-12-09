@@ -1,7 +1,7 @@
 .not-found {
   color:#f4fafc;
   background-color:#031e31;
-  background-image:linear-gradient(100deg, rgb(0 24 43 / 94%), rgb(0 27 48 / 35%)), url("/images/hero-video-poster.jpg");
+  background-image:linear-gradient(100deg, rgb(0 24 43 / 94%), rgb(0 27 48 / 35%)), url("/images/hero-video-poster.webp");
   background-position:center;
   background-size:cover;
 }
