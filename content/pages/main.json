@@ -35,19 +35,19 @@
     "ru": {}
   },
   "title": {
-    "en": "CyberNeva",
-    "zh": "赛博 涅瓦",
-    "ru": "КИБЕР НЕВА"
+    "en": "Maritime cybersecurity for ships and shore systems | Cyber Neva",
+    "zh": "船舶与岸基设施网络安全 | 赛博涅瓦",
+    "ru": "Кибербезопасность судов и морской инфраструктуры | КИБЕР НЕВА"
   },
   "description": {
-    "en": "Protection of shipboard IT and OT systems in accordance with international standards IMO, IACS, and RMRS. Audit, implementation, and ongoing support.",
-    "zh": "依据国际海事组织（IMO）、国际船级社协会（IACS）及俄罗斯海事船级社（RMRS）标准，为船舶信息技术（IT）与运营技术（OT）系统提供全面保护，涵盖系统审计、方案实施与持续技术支持。",
-    "ru": "Комплексная кибербезопасность судов и судовых систем "
+    "en": "Cyber Neva helps shipowners protect onboard IT and OT systems through cyber risk assessments, network protection, crew training and monitoring aligned with IMO, IACS and RS requirements.",
+    "zh": "赛博涅瓦为船东提供船舶 IT 与 OT 系统风险评估、船载网络防护、船员培训和安全监控服务，协助满足 IMO、IACS 及俄罗斯海事船级社的要求。",
+    "ru": "КИБЕР НЕВА защищает судовые ИТ- и ОТ-системы. Аудит киберрисков, защита бортовых сетей, обучение экипажа и мониторинг с учётом требований IMO, IACS и РМРС."
   },
   "sections": {
     "hero": {
       "title": {
-        "en": "Comprehensive Cybersecurity for Vessels and Maritime lnfrastructure",
+        "en": "Comprehensive Cybersecurity for Vessels and Maritime Infrastructure",
         "zh": "船舶与海事基础设施综合网络安全防护",
         "ru": "Комплексная кибербезопасность судов и морской инфраструктуры"
       },
@@ -95,11 +95,6 @@
         "en": "Client portal",
         "zh": "客户专区",
         "ru": "Личный кабинет"
-      },
-      "title_mobile": {
-        "en": "Comprehensive Cybersecurity for Vessels and Maritime lnfrastructure",
-        "zh": "船舶与海事基础设施综合网络安全防护<br><br>",
-        "ru": "Комплексная кибербезопасность судов и морской инфраструктуры"
       }
     },
     "intro": {

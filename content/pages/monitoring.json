@@ -29,14 +29,14 @@
     }
   },
   "title": {
-    "en": "24/7 support and monitoring",
-    "ru": "Сопровождение и мониторинг 24/7",
-    "zh": "7×24小时支持与监控服务"
+    "en": "24/7 monitoring and support for shipboard networks | Cyber Neva",
+    "ru": "Мониторинг судовых сетей и поддержка 24/7 | КИБЕР НЕВА",
+    "zh": "船载网络全天候监控与技术支持 | 赛博涅瓦"
   },
   "description": {
-    "en": "Event Control, Updates, Reporting",
-    "ru": "Контроль событий, обновления, отчётность",
-    "zh": "事件管控、系统更新与合规报告"
+    "en": "Round-the-clock monitoring of shipboard IT and OT systems, incident response, update management and reporting for shipowners.",
+    "ru": "Круглосуточный мониторинг событий в судовых ИТ- и ОТ-системах, реагирование на инциденты, управление обновлениями и отчётность для судовладельца.",
+    "zh": "为船东提供全天候船载 IT 与 OT 系统安全事件监控、事件响应、更新管理和运行报告。"
   },
   "sections": {
     "hero": {

@@ -29,14 +29,14 @@
     }
   },
   "title": {
-    "zh": "船东IT/OT系统集成",
-    "ru": "Интеграция с ИТ/ОТ системами судовладельца",
-    "en": "Integration with shipowner's IT/OT systems"
+    "zh": "船载 IT 与 OT 系统集成 | 赛博涅瓦",
+    "ru": "Интеграция судовых ИТ- и ОТ-систем | КИБЕР НЕВА",
+    "en": "Shipboard IT and OT systems integration | Cyber Neva"
   },
   "description": {
-    "zh": "培训演练、钓鱼模拟与资格认证",
-    "ru": "Тренинги, фишинг-симуляции, сертификация",
-    "en": "Training, phishing simulations, certification"
+    "zh": "连接船东的船载和岸基系统，建立安全的数据交换通道，接入船载传感器，并与 ERP、CRM 平台集成。",
+    "ru": "Объединяем бортовые и береговые системы судовладельца. Настраиваем защищённый обмен данными, подключение датчиков и интеграцию с ERP и CRM.",
+    "en": "Connect shipboard and shore-based systems with secure data exchange, onboard sensor integration and links to the shipowner’s ERP and CRM platforms."
   },
   "sections": {
     "hero": {

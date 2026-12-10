@@ -71,6 +71,11 @@ body:has(main .t-cover) .masthead{position:fixed;inset:0 0 auto;background:rgba(
 .t-cover:has(> .t997){height:auto!important}
 .t-cover:has(> .t997)>.t-cover__carrier, .t-cover:has(> .t997)>.t-cover__filter{position:absolute;inset:0;height:100%!important}
 .t-cover>.t997>.t-container{position:relative}
+@media (max-width:1200px) {
+  .home-hero { padding-top:45px }
+  html:lang(zh) .home-hero h1 { padding-bottom:1lh }
+}
+.t004 .policy-heading { font:inherit; font-weight:bold }
 .t-cover__carrier[data-background-video] { container-type:size }
 .t-cover__carrier[data-background-video] iframe {
   position:absolute; inset:50% auto auto 50%; transform:translate(-50%,-50%);

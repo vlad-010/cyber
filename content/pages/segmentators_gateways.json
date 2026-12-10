@@ -29,14 +29,14 @@
     }
   },
   "title": {
-    "zh": "OT网络分段器与安全网关",
-    "ru": "Сегментаторы и шлюзы OT-сетей",
-    "en": "OT network segmenters and gateways"
+    "zh": "船载 OT 网络分段设备与安全网关 | 赛博涅瓦",
+    "ru": "Сегментаторы и шлюзы для судовых OT-сетей | КИБЕР НЕВА",
+    "en": "Network segmenters and gateways for shipboard OT | Cyber Neva"
   },
   "description": {
-    "zh": "用于隔离和过滤IT与OT系统间流量的硬件解决方案，可保护船舶关键基础设施免受未经授权的访问及船载网络内部威胁传播。",
-    "ru": "Аппаратные решения для изоляции и фильтрации трафика между ИТ и ОТ-системами. Защита критической инфраструктуры судна от несанкционированного доступа и распространения угроз внутри бортовой сети.",
-    "en": "Hardware solutions for isolating and filtering traffic between IT and OT systems. Protects the vessel’s critical infrastructure from unauthorized access and internal threat propagation within the onboard network."
+    "zh": "通过硬件分段设备和安全网关隔离船载网络，过滤 IT 与 OT 系统之间的流量。了解这些设备的功能及其船上应用。",
+    "ru": "Аппаратные сегментаторы и шлюзы изолируют судовые сети и фильтруют обмен данными между ИТ- и ОТ-системами. Назначение оборудования и варианты применения на борту.",
+    "en": "Hardware segmenters and gateways isolate shipboard networks and filter traffic between IT and OT systems. Explore their functions and onboard applications."
   },
   "sections": {
     "hero": {

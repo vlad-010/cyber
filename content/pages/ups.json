@@ -29,14 +29,14 @@
     }
   },
   "title": {
-    "ru": "Источники бесперебойного питания (ИБП) морского исполнения ",
-    "en": "Uninterruptible power supply (UPS) systems for marine applications",
-    "zh": "船用级不间断电源(UPS)"
+    "ru": "Судовые источники бесперебойного питания (ИБП) | КИБЕР НЕВА",
+    "en": "Marine uninterruptible power supplies (UPS) | Cyber Neva",
+    "zh": "船用不间断电源（UPS） | 赛博涅瓦"
   },
   "description": {
-    "ru": "Обеспечение надежного электропитания для судовых и портовых систем",
-    "en": "ensuring reliable power supply for shipboard and port systems",
-    "zh": "为船舶及港口系统提供可靠电力保障"
+    "ru": "Однофазные судовые ИБП мощностью 1–10 кВА и трёхфазные модели на 10–200 кВА. Характеристики источников бесперебойного питания для судов и портовых систем.",
+    "en": "Single-phase marine UPS systems rated 1–10 kVA and three-phase units rated 10–200 kVA. Explore uninterruptible power options for onboard and port equipment.",
+    "zh": "了解适用于船舶及港口设备的不间断电源，包括 1–10 kVA 单相船用 UPS 和 10–200 kVA 三相型号。"
   },
   "sections": {
     "hero": {

@@ -29,14 +29,14 @@
     }
   },
   "title": {
-    "ru": "Обучение экипажа и ИТ-команд",
-    "en": "Crew and IT team training",
-    "zh": "船员与IT团队培训"
+    "ru": "Обучение экипажа и ИТ-команд кибербезопасности | КИБЕР НЕВА",
+    "en": "Maritime cybersecurity training for crews and IT teams | Cyber Neva",
+    "zh": "船员与 IT 团队网络安全培训 | 赛博涅瓦"
   },
   "description": {
-    "ru": "Тренинги, фишинг-симуляции, сертификация",
-    "en": "Training, phishing simulations, certification",
-    "zh": "培训、钓鱼模拟、认证"
+    "ru": "Практические занятия по судовой кибербезопасности для экипажа и ИТ-специалистов. Участники распознают фишинговые письма и отрабатывают действия при инцидентах.",
+    "en": "Practical maritime cybersecurity training for seafarers and IT staff. Participants learn to spot phishing emails and practise responding to onboard incidents.",
+    "zh": "面向船员和 IT 人员的船舶网络安全实训，通过模拟钓鱼邮件和船上安全事件，练习识别威胁与应急处置。"
   },
   "sections": {
     "hero": {

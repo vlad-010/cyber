@@ -36,10 +36,10 @@ def render(template, values):
     return TOKENS.sub(lambda m: values[m[1]], template)
 
 
-def translated(mapping, field, allow_empty=False):
+def translated(mapping, field):
     if set(mapping) != set(LANGS):
         raise ValueError(f'{field} must contain ru, en and zh')
-    if not allow_empty and any(not str(v).strip() for v in mapping.values()):
+    if any(not str(v).strip() for v in mapping.values()):
         raise ValueError(f'Empty translation in {field}')
     return mapping
 
@@ -54,12 +54,17 @@ def plain(markup):
     return ' '.join(unescape(re.sub('<[^>]+>', ' ', markup)).split())
 
 
+def schema_script(data):
+    payload = json.dumps({'@context': 'https://schema.org', **data}, ensure_ascii=False)
+    return '<script type="application/ld+json">' + payload.replace('<', r'\u003c') + '</script>'
+
+
 def page_meta(routes, lang, title, description):
     links = ''.join(f'<link rel="alternate" hreflang="{key}" href="{BASE}{quote(path_url(routes[key]))}">' for key in LANGS)
     links += f'<link rel="alternate" hreflang="x-default" href="{BASE}{quote(path_url(routes["ru"]))}">'
     brand = {'ru': 'Логотип КИБЕР НЕВА', 'en': 'Cyber Neva logo', 'zh': '赛博涅瓦标志'}
     share = render(layout('share'), {'share_url': BASE + '/images/cyber-neva-share.jpg', 'share_alt': brand[lang]})
-    return dict(lang=lang, page_title=escape(title), meta_description=escape(plain(description)), social_image=share, robots_meta='',
+    return dict(lang=lang, page_title=escape(title), meta_description=escape(plain(description)), social_image=share, robots_meta='', structured_data='',
                 canonical=BASE + quote(path_url(routes[lang])), alternates=links)
 
 
@@ -69,7 +74,18 @@ def write_text(out, name, text):
     target.write_text(text, encoding='utf-8')
 
 
-def article_html(routes, lang, item, home, contact_block, day=None):
+def legacy_redirect(out, rules, filename, target, label):
+    # Pages also serves a static HTML file at its extensionless address.
+    for alias in (filename, PurePosixPath(filename).stem):
+        rules.append(f'/{alias} {target} 301')
+    write_text(out, filename, '<!doctype html><meta charset="utf-8">'
+               f'<link rel="canonical" href="{BASE}{quote(target)}">'
+               f'<meta http-equiv="refresh" content="0;url={escape(target)}">'
+               f'<a href="{escape(target)}">{escape(label)}</a>'
+               f'<script>location.replace({json.dumps(target)}+location.search+location.hash)</script>')
+
+
+def article_html(routes, lang, item, home, contact_block, day=None, publisher=None):
     image = item.get('image', '')
     body = item.get('body', '')
     source = item.get('source', '')
@@ -86,6 +102,21 @@ def article_html(routes, lang, item, home, contact_block, day=None):
         current = ' aria-current="page"' if key == lang else ''
         nav.append(f'<a href="{escape(path_url(routes[key]))}" lang="{key}" hreflang="{key}"{current}>{NAMES[key]}</a>')
     data = page_meta(routes, lang, item['title'], item['summary'])
+    if day:
+        article = {
+            '@type': 'NewsArticle', 'mainEntityOfPage': data['canonical'],
+            'headline': plain(item['title']), 'description': plain(item['summary']),
+            'datePublished': day, 'inLanguage': lang, 'image': BASE + quote(image),
+            'publisher': publisher,
+        }
+        if source:
+            article['citation'] = source
+        if item.get('author'):
+            article['author'] = {'@type': item.get('authorType', 'Person'),
+                                 'name': item['author']}
+            if item.get('authorUrl'):
+                article['author']['url'] = item['authorUrl']
+        data['structured_data'] = schema_script(article)
     data.update(home=home, contact_block=contact_block, back_url=home + ('#news' if day else ''), back_label=NEWS[lang] if day else HOME[lang],
                 language_label=LANG_LABEL[lang], language_links=''.join(nav),
                 date_line=f'<time datetime="{day}">{date.fromisoformat(day):%d.%m.%Y}</time>' if day else '',
@@ -141,7 +172,7 @@ def sitemap(out, name, routes, index=False):
 
 def public_assets(out):
     shutil.copytree(ROOT/'assets', out, dirs_exist_ok=True)
-    write_text(out, 'robots.txt', f'User-agent: *\nDisallow: /members/\nSitemap: {BASE}/sitemap.xml\nSitemap: {BASE}/sitemap-feeds.xml\n')
+    write_text(out, 'robots.txt', f'User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n')
 
 
 def version_frontend_assets(out):
@@ -256,6 +287,11 @@ def build(out):
     }
     contact_template = layout('contact')
     contacts = {lang: render(contact_template, interface[lang]) for lang in LANGS}
+    publishers = {
+        lang: {'@type': 'Organization', '@id': BASE + '/#organization', 'url': BASE + '/',
+               'name': interface[lang]['company_name'], 'logo': BASE + '/images/cyber-neva-share.jpg'}
+        for lang in LANGS
+    }
     error_routes = {'ru':'/404.html', 'en':'/en/404.html', 'zh':'/zh/404.html'}
     portal_routes = {'ru':'/members/login','en':'/en/members/login','zh':'/zh/members/login'}
     localized = {r: page['routes'] for page in pages.values() for r in page['routes'].values()}
@@ -294,7 +330,7 @@ def build(out):
             for image in [item.get('image',''), *re.findall(r'<img\b[^>]*\bsrc="([^"]+)"',item.get('body',''))]:
                 if image and (not image.startswith('/') or not (out/image[1:]).is_file()):
                     raise ValueError(f'{key}/{lang}: missing local image {image}')
-            publish(routes[lang],article_html(routes,lang,item,path_url(pages['main']['routes'][lang]),contacts[lang],day),lang)
+            publish(routes[lang],article_html(routes,lang,item,path_url(pages['main']['routes'][lang]),contacts[lang],day,publishers[lang]),lang)
             url=path_url(routes[lang])
             feed_maps[lang].append(url)
             cards[lang].append(news_card(item,day))
@@ -309,7 +345,8 @@ def build(out):
     for lang,posts in cards.items():
         sitemap(out,'sitemap-feed-'+FEEDS[lang]+'.xml',feed_maps[lang])
         xml(out,'rss-feed-'+FEEDS[lang]+'.xml',rss[lang][0])
-    sitemap(out,'sitemap-feeds.xml',['/sitemap-feed-'+id+'.xml' for id in FEEDS.values()],True)
+    news_maps = ['/sitemap-feed-' + feed_id + '.xml' for feed_id in FEEDS.values()]
+    sitemap(out,'sitemap-feeds.xml',news_maps,True)
     redirects=[]
     for key,page in pages.items():
         routes=translated(page['routes'],key+'.routes')
@@ -323,7 +360,7 @@ def build(out):
         template=layout(key)
         fields={section+'.'+k:translated(v,key+'.'+section+'.'+k) for section,values in page['sections'].items() for k,v in values.items()}
         translated(page['title'],key+'.title')
-        translated(page['description'],key+'.description',allow_empty=True)
+        translated(page['description'],key+'.description')
         for lang in LANGS:
             values={k:migrated_links(v[lang],lang,localized) for k,v in fields.items()}
             values.update({k:translated(v,k)[lang] for k,v in nav.items()})
@@ -340,6 +377,12 @@ def build(out):
                 values['switch_url_'+str(i)]=path_url(routes[l])
                 values['switch_label_'+str(i)]=NAMES[l]
             if key == 'main':
+                values['structured_data'] = schema_script({'@graph': [
+                    publishers[lang],
+                    {'@type': 'WebSite', '@id': BASE + '/#website', 'url': BASE + '/',
+                     'name': 'КИБЕР НЕВА', 'alternateName': ['Cyber Neva', '赛博涅瓦'],
+                     'inLanguage': list(LANGS), 'publisher': {'@id': publishers[lang]['@id']}},
+                ]})
                 previous = {'ru':'Предыдущая новость','en':'Previous news item','zh':'上一条新闻'}
                 following = {'ru':'Следующая новость','en':'Next news item','zh':'下一条新闻'}
                 values['news_block'] = render(layout('news'), dict(
@@ -352,13 +395,11 @@ def build(out):
             doc=render(layout('shell'),values)
             publish(routes[lang],doc,lang)
             if lang in page.get('legacyPages',{}):
-                old=page['legacyPages'][lang]
-                u=path_url(routes[lang])
-                redirects.append(f'/{old} {u} 301')
-                write_text(out,old,'<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url='+escape(u)+'"><a href="'+escape(u)+'">'+escape(page['title'][lang])+'</a><script>location.replace('+json.dumps(u)+'+location.search+location.hash)</script>')
+                legacy_redirect(out, redirects, page['legacyPages'][lang], path_url(routes[lang]), page['title'][lang])
     for lang in LANGS:
         values={**interface[lang], **{k:translated(v,k)[lang] for k,v in nav.items()}}
         values.update(page_meta(portal_routes,lang,nav['menu_16'][lang],ui['invite'][lang]))
+        values['robots_meta'] = '<meta name="robots" content="noindex">'
         values.update(navbar(pages,lang,nav))
         values.update(home=path_url(pages['main']['routes'][lang]),portal=path_url(portal_routes[lang]),
                       stylesheet='main',language_links=language_links(portal_routes,lang),contact_block=contacts[lang])
@@ -378,9 +419,9 @@ def build(out):
                 if page_lang == lang and not name.startswith(lang + '/'):
                     write_text(out, PurePosixPath(name).parent/'404.html', error_page)
     for old in ('page71604185.html','page71604197.html'):
-        redirects.append(f'/{old} / 301')
-        write_text(out,old,'<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=/"><a href="/">Cyber Neva</a>')
-    sitemap(out,'sitemap.xml',[path_url(r) for page in pages.values() for r in page['routes'].values()])
+        legacy_redirect(out, redirects, old, '/', 'Cyber Neva')
+    sitemap(out,'sitemap-pages.xml',[path_url(r) for page in pages.values() for r in page['routes'].values()])
+    sitemap(out,'sitemap.xml',['/sitemap-pages.xml', *news_maps],True)
     write_text(out,'_redirects','\n'.join(redirects)+'\n')
     version_frontend_assets(out)
     print(f'{len(pages)} pages, {len(articles)} news items, {len(written)} language routes')

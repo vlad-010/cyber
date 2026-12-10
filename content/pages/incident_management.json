@@ -29,14 +29,14 @@
     "ru": {}
   },
   "title": {
-    "zh": "事件应急管理",
-    "en": "Incident management",
-    "ru": "Инцидент-менеджмент"
+    "zh": "船舶网络安全事件响应 | 赛博涅瓦",
+    "en": "Cyber incident response for ships | Cyber Neva",
+    "ru": "Реагирование на киберинциденты на судах | КИБЕР НЕВА"
   },
   "description": {
-    "zh": "攻击取证分析、系统恢复及船级社认证文档编制",
-    "en": "Analysis of attacks, recovery, and documentation for class certification.",
-    "ru": "Разбор атак, восстановление, документация для классов"
+    "zh": "调查船载网络安全事件，恢复受影响的系统，并协助船东准备事件记录和船级社所需的报告。",
+    "en": "Investigation of cyber incidents on shipboard networks, recovery of affected systems and preparation of incident documentation for shipowners and classification societies.",
+    "ru": "Разбор киберинцидентов в судовых сетях, восстановление затронутых систем и подготовка документации для судовладельца и классификационного общества."
   },
   "sections": {
     "hero": {

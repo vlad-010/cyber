@@ -27,14 +27,14 @@
     }
   },
   "title": {
-    "ru": "VPN и защищённый удалённый доступ",
-    "en": "VPN and secure remote access",
-    "zh": "VPN与安全远程接入"
+    "ru": "VPN и защищённый удалённый доступ к судовым системам | КИБЕР НЕВА",
+    "en": "VPN and secure remote access to shipboard systems | Cyber Neva",
+    "zh": "船舶 VPN 与船载系统安全远程访问 | 赛博涅瓦"
   },
   "description": {
-    "ru": "Безопасные каналы связи для обслуживания судов и удалённого управления. Используются для подключения с берега к навигационным и техническим системам без риска утечки или вмешательства.",
-    "en": "Secure communication channels for vessel maintenance and remote management. Used for shore-based connections to navigation and technical systems without risk of data leakage or interference.",
-    "zh": "用于船舶维护和远程管理的安全通信通道。实现岸基与导航及技术系统的连接，同时确保无数据泄露或干扰风险。"
+    "ru": "Защищённые каналы между судном и берегом для удалённого обслуживания. Оборудование и сценарии подключения к судовым техническим и навигационным системам.",
+    "en": "Secure ship-to-shore channels for remote maintenance. Explore VPN equipment and access options for onboard engineering and navigation systems.",
+    "zh": "在船舶与岸基之间建立安全通信通道以开展远程维护，了解用于船载技术系统和导航系统的 VPN 设备与接入方式。"
   },
   "sections": {
     "hero": {

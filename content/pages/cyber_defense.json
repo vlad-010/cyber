@@ -31,14 +31,14 @@
     }
   },
   "title": {
-    "zh": "网络安全防护系统实施",
-    "ru": "Внедрение систем киберзащиты",
-    "en": "Implementation of cyber protection systems"
+    "zh": "船载网络安全防护系统部署 | 赛博涅瓦",
+    "ru": "Внедрение систем киберзащиты на судах | КИБЕР НЕВА",
+    "en": "Cybersecurity implementation for shipboard networks | Cyber Neva"
   },
   "description": {
-    "zh": "防火墙、深度包检测(DPI)、网络分段器、虚拟专用网络(VPN)及安全信息事件管理(SIEM)系统",
-    "ru": "Firewall, DPI, сегментаторы, VPN, SIEM",
-    "en": "Firewall, DPI, segmentation devices, VPN, SIEM"
+    "zh": "为船载网络设计和部署防护系统，使用防火墙和网络分段隔离 IT 与 OT 系统，并通过深度包检测和 SIEM 分析流量与安全事件。",
+    "ru": "Проектирование и внедрение защиты бортовых сетей. Межсетевые экраны и сегментация разделяют ИТ и ОТ, а DPI и SIEM помогают анализировать трафик и события.",
+    "en": "Design and implementation of shipboard network protection. Firewalls and segmentation separate IT and OT systems, while DPI and SIEM support traffic and event analysis."
   },
   "sections": {
     "hero": {

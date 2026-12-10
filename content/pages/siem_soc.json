@@ -29,14 +29,14 @@
     }
   },
   "title": {
-    "en": "SIEM / Turnkey SOC Services",
-    "ru": "SIEM / SOC-сервисы под ключ",
-    "zh": "SIEM（安全信息与事件管理）与交钥匙SOC（安全运营中心）服务"
+    "en": "SIEM and SOC services for shipboard networks | Cyber Neva",
+    "ru": "SIEM и услуги SOC для судовых сетей | КИБЕР НЕВА",
+    "zh": "船载网络 SIEM 与 SOC 安全运营服务 | 赛博涅瓦"
   },
   "description": {
-    "en": "Centralized log collection, event analysis, and incident response. Options include on-premise deployments and 24/7 cloud-based Security Operations Center (SOC) services. Helps meet CYBER-class requirements and IMO/IACS standards.",
-    "ru": "Централизованный сбор логов, анализ событий и реагирование на инциденты. Варианты: локальные установки и облачный SOC 24/7. Помогают соответствовать требованиям CYBER-классов и стандартов IMO/IACS.",
-    "zh": "集中式日志采集、事件分析与应急响应。提供本地化部署与7×24小时云端安全运营中心（SOC）服务双选项，助力满足CYBER船级符号及IMO/IACS标准合规要求。"
+    "en": "Collect and correlate shipboard security events, analyse logs and respond to incidents. Options include on-premises SIEM and a cloud-based 24/7 security operations centre.",
+    "ru": "Сбор и сопоставление событий из судовых систем, анализ журналов и реагирование на инциденты. Доступны локальное развёртывание SIEM и облачный SOC 24/7.",
+    "zh": "集中收集船载系统的安全事件，关联分析日志并响应事件，可选本地部署 SIEM 或全天候云端安全运营中心。"
   },
   "sections": {
     "hero": {

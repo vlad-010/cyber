@@ -29,14 +29,14 @@
     }
   },
   "title": {
-    "ru": "Киберфайерволы",
-    "zh": "网络防火墙",
-    "en": "Cyber firewalls"
+    "ru": "Судовые межсетевые экраны | КИБЕР НЕВА",
+    "zh": "船用工业防火墙 | 赛博涅瓦",
+    "en": "Marine firewalls for shipboard networks | Cyber Neva"
   },
   "description": {
-    "ru": "Морские сетевые экраны промышленного уровня. Глубокая фильтрация трафика, DPI, контроль доступа и журналирование. Подходят для эксплуатации на судах, соответствуют требованиям IACS UR E26/E27 и РМРС.",
-    "zh": "工业级船用网络防火墙。具备深度流量过滤、深度包检测（DPI）、访问控制及日志记录功能。专为船舶运营设计，符合国际船级社协会（IACS）统一要求UR E26/E27及俄罗斯海事船级社（RMRS）规范。",
-    "en": "Industrial-grade marine network firewalls. Featuring deep traffic filtering, DPI, access control, and logging. Designed for vessel operation, compliant with IACS UR E26/E27 and RMRS requirements."
+    "ru": "Промышленные межсетевые экраны для судовых ИТ- и ОТ-сетей. Глубокая проверка пакетов (DPI), фильтрация трафика, контроль доступа и журналирование событий.",
+    "zh": "用于船载 IT 与 OT 网络的工业防火墙，支持深度包检测（DPI）、流量过滤、访问控制和事件日志记录。",
+    "en": "Industrial firewalls for shipboard IT and OT networks with deep packet inspection (DPI), traffic filtering, access control and event logging."
   },
   "sections": {
     "hero": {

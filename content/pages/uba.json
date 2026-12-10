@@ -29,14 +29,14 @@
     }
   },
   "title": {
-    "en": "UBA and behavioral auditing",
-    "ru": "UBA и поведенческий аудит",
-    "zh": "用户行为分析（UBA）与行为审计"
+    "en": "User behaviour analytics for shipboard systems | Cyber Neva",
+    "ru": "UBA и анализ поведения пользователей судовых систем | КИБЕР НЕВА",
+    "zh": "船载系统用户行为分析（UBA） | 赛博涅瓦"
   },
   "description": {
-    "en": "Systems for analyzing user and crew behavior. Detection of anomalies, deviations from standard operations, and unauthorized access attempts. An effective tool for identifying internal threats.",
-    "ru": "Системы анализа поведения пользователей и экипажа. Обнаружение аномалий, отклонений от штатных действий, попыток несанкционированного доступа. Эффективный инструмент выявления внутренних угроз.",
-    "zh": "用户及船员行为分析系统。能够检测异常行为、标准操作偏差及未授权访问尝试。是识别内部威胁的有效工具。"
+    "en": "Analyse crew and user activity across onboard systems. User behaviour analytics helps identify unusual activity, unauthorised access attempts and insider threats.",
+    "ru": "Поведенческий аудит действий экипажа и пользователей судовых систем. UBA помогает выявлять аномалии, попытки несанкционированного доступа и внутренние угрозы.",
+    "zh": "分析船员及其他用户在船载系统中的操作，通过用户行为分析识别异常活动、未经授权的访问尝试和内部威胁。"
   },
   "sections": {
     "hero": {

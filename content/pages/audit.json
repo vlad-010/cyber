@@ -29,14 +29,14 @@
     }
   },
   "title": {
-    "en": "Audit and cyber risk assessment",
-    "ru": "Аудит и оценка киберрисков",
-    "zh": "审计与网络风险评估"
+    "en": "Ship cybersecurity audits and risk assessments | Cyber Neva",
+    "ru": "Аудит кибербезопасности судов и оценка рисков | КИБЕР НЕВА",
+    "zh": "船舶网络安全审计与风险评估 | 赛博涅瓦"
   },
   "description": {
-    "en": "Comprehensive analysis of IT/OT infrastructure for compliance with IMO, IACS, and RMRS standards",
-    "ru": "Комплексный анализ ИТ/ОТ‑инфраструктуры на соответствие стандартам IMO, IACS и РМРС",
-    "zh": "基于IMO、IACS及RMRS标准的IT/OT基础设施合规性综合分析"
+    "en": "The audit maps onboard hardware, software and connections between IT and OT systems. Shipowners receive a cyber risk assessment and a prioritised protection plan.",
+    "ru": "Инвентаризация судового оборудования и ПО, анализ связей между ИТ- и ОТ-системами и оценка киберрисков. По итогам аудита судовладелец получает план защиты.",
+    "zh": "盘点船载硬件和软件，梳理 IT 与 OT 系统之间的连接，评估网络风险，并为船东制定有优先顺序的防护计划。"
   },
   "sections": {
     "hero": {
